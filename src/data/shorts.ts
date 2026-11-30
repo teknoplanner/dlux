@@ -23,10 +23,21 @@ export const youtubeChannel = {
 
 export const shorts: ShortVideo[] = [
   {
+    "id": "gcI96QS7Bcs",
+    "title": "Kompasku di Roblox Mati Total… Sampai Badai Datang! 🧭",
+    "views": "1 rb x ditonton",
+    "thumbnail": "https://i.ytimg.com/vi/gcI96QS7Bcs/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCKq2DsNvjrLzAkVbQ6Y4P-657kxg",
+    "category": "trivia",
+    "tags": [
+      "Roblox"
+    ],
+    "youtubeUrl": "https://www.youtube.com/shorts/gcI96QS7Bcs"
+  },
+  {
     "id": "CtY-GfWko2s",
     "title": "Lenteraku Mati Total di Kota Gelap Roblox! 🏮",
-    "views": "Belum ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/CtY-GfWko2s/hq3.jpg?sqp=-oaymwEdCMoBEOgCSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLDBeNqJrXaVY2G-63JdVjQGR5U4ow",
+    "views": "1,1 rb x ditonton",
+    "thumbnail": "https://i.ytimg.com/vi/CtY-GfWko2s/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBLls2lgi_uowoBt8F09umwZO0Uyg",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -36,8 +47,8 @@ export const shorts: ShortVideo[] = [
   {
     "id": "wv51KJjoHog",
     "title": "Apa jadinya kalau Sulfur Cube Minecraft masuk rumahmu? 🟡",
-    "views": "1,1 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/wv51KJjoHog/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCa1AB4T5goPq7n-2-ff6zxHCsO8A",
+    "views": "1,4 rb x ditonton",
+    "thumbnail": "https://i.ytimg.com/vi/wv51KJjoHog/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAIk5tkmwoHt3qEzGiCPd_mWXMIlw",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -48,7 +59,7 @@ export const shorts: ShortVideo[] = [
     "id": "Z6zMU3k_QbI",
     "title": "Apa jadinya kalau kentangmu kayak Sell Fries Roblox? 🍟",
     "views": "1,1 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/Z6zMU3k_QbI/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDNkYMeTlSepPKgRJRyMIdaIjoC_g",
+    "thumbnail": "https://i.ytimg.com/vi/Z6zMU3k_QbI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBfuVqFHIzAUQcrCm4bGwcw0sUeZA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -59,7 +70,7 @@ export const shorts: ShortVideo[] = [
     "id": "WoJvKzuW6q8",
     "title": "Apa jadinya kalau semut kayak Ant Evolution Roblox? 🐜",
     "views": "1,1 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/WoJvKzuW6q8/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCBU92JnFcl651UjnOm2TmaxBSTcA",
+    "thumbnail": "https://i.ytimg.com/vi/WoJvKzuW6q8/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCRBRbKoTe7npbfY5RhgGu-sPYKRA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -69,7 +80,7 @@ export const shorts: ShortVideo[] = [
   {
     "id": "qnCpuXRLvKY",
     "title": "Apa jadinya kalau kentutmu kayak Fart Obby Roblox? 💨",
-    "views": "1,6 rb x ditonton",
+    "views": "1,7 rb x ditonton",
     "thumbnail": "https://i.ytimg.com/vi/qnCpuXRLvKY/hq720_2.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLD2JWcmQuyu1p5yqRxaFJYPE56vUg",
     "category": "trivia",
     "tags": [
@@ -81,7 +92,7 @@ export const shorts: ShortVideo[] = [
     "id": "VZ1c3PqTMSA",
     "title": "Apa jadinya kalau Name Tag Minecraft nempel di kamu? 🏷️",
     "views": "1,9 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/VZ1c3PqTMSA/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAf2QHFBjUekQ_KuoVpKyVAgvjXmg",
+    "thumbnail": "https://i.ytimg.com/vi/VZ1c3PqTMSA/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDaxi3wU59Q3mMV3nynKZ-oJhttcQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -92,7 +103,7 @@ export const shorts: ShortVideo[] = [
     "id": "S3XvhU0Ihqg",
     "title": "Apa  jadinya kalau badanmu radgoll Roblox beneran ?",
     "views": "1 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/S3XvhU0Ihqg/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBBi1rsYqBDcSGep3XIIqwEA6Hxlw",
+    "thumbnail": "https://i.ytimg.com/vi/S3XvhU0Ihqg/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDMCEMIa91A65dJx_Dzd6AgdaI2CQ",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -103,7 +114,7 @@ export const shorts: ShortVideo[] = [
     "id": "Lsk2YaAplQs",
     "title": "Apa jadinya kalau trow food for animal Roblox beneran ?",
     "views": "1,7 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/Lsk2YaAplQs/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAPdrkgor5cEGmvkPgwUa6AyXcnLw",
+    "thumbnail": "https://i.ytimg.com/vi/Lsk2YaAplQs/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCsfW0lRx4XUXxiGe77IjUvIeSjmQ",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -114,7 +125,7 @@ export const shorts: ShortVideo[] = [
     "id": "btFGdoam_OI",
     "title": "Apa jadinya Spider Arm Roblox Beneran Ada",
     "views": "2,2 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/btFGdoam_OI/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAkXeSQRmrKaGp0kt04oAY0DJh6_Q",
+    "thumbnail": "https://i.ytimg.com/vi/btFGdoam_OI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAXE3KS_hfbnt7pIMz_KlEt3Ogqmw",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -125,7 +136,7 @@ export const shorts: ShortVideo[] = [
     "id": "DH2ldCLBzcs",
     "title": "Apa jadinya kalau kamu muncak di gunung Roblox ?",
     "views": "1,6 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/DH2ldCLBzcs/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD952-Uo4fyQj4ohl4SrVKYE1_c7A",
+    "thumbnail": "https://i.ytimg.com/vi/DH2ldCLBzcs/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBNC29IjrGlAaYTTEGfk6yQ101WRg",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -136,7 +147,7 @@ export const shorts: ShortVideo[] = [
     "id": "Sum_hxLZfq0",
     "title": "Apa jadinya kalau ada steal an egg Roblox di dapurmu ?",
     "views": "2,1 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/Sum_hxLZfq0/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDUwNo7dZjHknQnYEXOHAEzRHmYXg",
+    "thumbnail": "https://i.ytimg.com/vi/Sum_hxLZfq0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDf3f7u0vK-DpPMtucKDj74Wls4Xg",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -147,7 +158,7 @@ export const shorts: ShortVideo[] = [
     "id": "BjPLzMYcR6M",
     "title": "Apa jadinya kalau adikmu tumbuh 20 menit? bayi minecraft",
     "views": "2,2 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/BjPLzMYcR6M/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLA391A4RZt95qpMWAIDsMQddyMjVA",
+    "thumbnail": "https://i.ytimg.com/vi/BjPLzMYcR6M/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB9u-HwgGUNMbEghu1no5fzKHWGFQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -158,7 +169,7 @@ export const shorts: ShortVideo[] = [
     "id": "DToqtcBKqZg",
     "title": "Ice Cave Minecraft: apa jadinya kalau sekolahmu membeku? 🧊Ice Cave Minecraft dari update mu",
     "views": "1,9 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/DToqtcBKqZg/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB51douhbzm916vvC3GUwmkTom9QQ",
+    "thumbnail": "https://i.ytimg.com/vi/DToqtcBKqZg/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLA4cACcIcN0zYQheD4DvbTGW439Pg",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -180,7 +191,7 @@ export const shorts: ShortVideo[] = [
     "id": "eW5p58PQBMg",
     "title": "Apa jadinya kalau tetanggamu villager Minecraft? 🗣️",
     "views": "1,3 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/eW5p58PQBMg/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCc6UyKf1SEWVTl1MoQpCdXVMVt3w",
+    "thumbnail": "https://i.ytimg.com/vi/eW5p58PQBMg/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBPpnZVDEUZUnpzfvpksmTv_MOc-A",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -190,8 +201,8 @@ export const shorts: ShortVideo[] = [
   {
     "id": "yznxAreIUQA",
     "title": "Apa jadinya kalau kamu gerak kayak avatar Roblox? 🏃",
-    "views": "1,9 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/yznxAreIUQA/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCNZCRTvOy0v_uMJ_AjKIKAFvrZ4Q",
+    "views": "2 rb x ditonton",
+    "thumbnail": "https://i.ytimg.com/vi/yznxAreIUQA/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDV4XPhqT61RJNbPWbFiPCL5tFdLw",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -213,7 +224,7 @@ export const shorts: ShortVideo[] = [
     "id": "1-R8n_DDyLg",
     "title": "Apa jadinya kalau ayammu kayak ayam Minecraft? 🥚",
     "views": "1,3 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/1-R8n_DDyLg/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB9ZdVqelYofWk4cLs0td17OOwhdA",
+    "thumbnail": "https://i.ytimg.com/vi/1-R8n_DDyLg/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBZ-LWWpN9mG9wj7SPSwwenS35QmA",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -224,7 +235,7 @@ export const shorts: ShortVideo[] = [
     "id": "E_RVXyuj21M",
     "title": "Apa jadinya kalau Ender Pearl Minecraft beneran ada? 🟣",
     "views": "2,5 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/E_RVXyuj21M/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCck8Mg358E4nW_dKC-JXfmjHeAPw",
+    "thumbnail": "https://i.ytimg.com/vi/E_RVXyuj21M/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDjRt_5p3zaa2u0qLG2hLQDREQ-wQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -235,7 +246,7 @@ export const shorts: ShortVideo[] = [
     "id": "bw5n3oMqvO8",
     "title": "Apa jadinya kalau satpammu Iron Golem Minecraft? 🛡️",
     "views": "3,7 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/bw5n3oMqvO8/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBWL3JhoDpX1Ss629tKbvJzZDdulw",
+    "thumbnail": "https://i.ytimg.com/vi/bw5n3oMqvO8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLA3VSz1dkAJcJzF5IkC69-hyoMSUQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -246,7 +257,7 @@ export const shorts: ShortVideo[] = [
     "id": "BjZEWitCz_w",
     "title": "Apa jadinya kalau gravitasi kayak di Minecraft? 🏠",
     "views": "4,6 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/BjZEWitCz_w/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAsJze408EORIMltGeS8w6brrG36Q",
+    "thumbnail": "https://i.ytimg.com/vi/BjZEWitCz_w/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBK6Mh8F5rAtiDny4yjyCARI0hd_Q",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -257,7 +268,7 @@ export const shorts: ShortVideo[] = [
     "id": "X8vYMC-bQlc",
     "title": "Apa jadinya kalau laparmu kayak bar lapar Minecraft? 🍗",
     "views": "3,5 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/X8vYMC-bQlc/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCoBtb-N6sNzghdYl6ziuyjXigPZQ",
+    "thumbnail": "https://i.ytimg.com/vi/X8vYMC-bQlc/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDOs8mfeFr1x2fN0_S5ve2olNZp_A",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -268,7 +279,7 @@ export const shorts: ShortVideo[] = [
     "id": "a4RXz1ddAac",
     "title": "Apa jadinya kalau hujan kayak di Minecraft? ⚡",
     "views": "1,7 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/a4RXz1ddAac/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBqamrT5YZtxLkBw4eqbrKSTLR9ag",
+    "thumbnail": "https://i.ytimg.com/vi/a4RXz1ddAac/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC5hdWEKQdTJBpkWu2xgtVSDRv6JA",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -279,7 +290,7 @@ export const shorts: ShortVideo[] = [
     "id": "B7lmQpsdwf0",
     "title": "Apa jadinya kalau barangmu jatuh kayak di Minecraft? 📱",
     "views": "2,1 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/B7lmQpsdwf0/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBg3RIUeuSB7tvDrvC_3sGeksAi-A",
+    "thumbnail": "https://i.ytimg.com/vi/B7lmQpsdwf0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCmVMNRvRDHWJi5LxxZfIAG55VEbQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -290,7 +301,7 @@ export const shorts: ShortVideo[] = [
     "id": "x9MIT0qJKAQ",
     "title": "Apa jadinya kalau mati lampu kayak di Minecraft? 🔦",
     "views": "1,4 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/x9MIT0qJKAQ/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCTvwU7LdwBxoSEhHw72_4n9s4Qdg",
+    "thumbnail": "https://i.ytimg.com/vi/x9MIT0qJKAQ/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBBoH3od-0G29VEp3KtLjTEUQoTIQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -301,7 +312,7 @@ export const shorts: ShortVideo[] = [
     "id": "AdA1VLZrSRY",
     "title": "Apa jadinya kalau tasmu jadi inventory Minecraft? 🎒",
     "views": "2,9 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/AdA1VLZrSRY/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAL2MANAp5YlT679YUWUJvEzaxZ-g",
+    "thumbnail": "https://i.ytimg.com/vi/AdA1VLZrSRY/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDYOywnbTE1iHsW4mvLUcDzRzroMA",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -312,7 +323,7 @@ export const shorts: ShortVideo[] = [
     "id": "lD8f8o2-6L0",
     "title": "Apa jadinya kalau Roblox mati 3 hari penuh? 😱",
     "views": "1,5 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/lD8f8o2-6L0/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCHJ6f7QUw6XPxx6bQwY5dldBEXUA",
+    "thumbnail": "https://i.ytimg.com/vi/lD8f8o2-6L0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCBAZ6PkOrl4MWwKFqk8fHnIn1YWg",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -378,7 +389,7 @@ export const shorts: ShortVideo[] = [
     "id": "L0S8Wl83RUo",
     "title": "Dunia Minecraft-mu Bisa Kembar? Jawabannya Bikin Kaget! 🌍 #shorts",
     "views": "1,2 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/L0S8Wl83RUo/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCNcdpQ1Nij0maKatT9UVtgBs8FcA",
+    "thumbnail": "https://i.ytimg.com/vi/L0S8Wl83RUo/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAcq5bSIweAV7VK4_o9FV-6n_qZCA",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -389,7 +400,7 @@ export const shorts: ShortVideo[] = [
     "id": "qobE6uIf8yo",
     "title": "Sehari di Minecraft Itu 24 Jam? Ternyata Cuma 20 Menit! ☀️ #shorts",
     "views": "1,8 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/qobE6uIf8yo/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCxZWZHKNzDUhNZe7XMHTYzDPCs7Q",
+    "thumbnail": "https://i.ytimg.com/vi/qobE6uIf8yo/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD-2emu8Zw_LSsXY-IPlTdRvRyppA",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -400,7 +411,7 @@ export const shorts: ShortVideo[] = [
     "id": "d_WZOE0lsJ0",
     "title": "Kapan Sampai Ujung Dunia Minecraft? Jawabannya Bikin Kaget! 🌍 #shorts",
     "views": "1,6 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/d_WZOE0lsJ0/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCtNy7Z8tIi0UKLgmYKzuEEPyXcHw",
+    "thumbnail": "https://i.ytimg.com/vi/d_WZOE0lsJ0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC8VdG2Vp6ajS5aIXjwKycaR_84SQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -411,7 +422,7 @@ export const shorts: ShortVideo[] = [
     "id": "NnxDNNxr3_M",
     "title": "Naik perahu di atas es, kok bisa secepat peluru? Rahasia Blue Ice Minecraft! 🚤⚡ #shorts",
     "views": "1,2 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/NnxDNNxr3_M/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCV7S-GeyIH4hJhRGMzor5WTMhfLw",
+    "thumbnail": "https://i.ytimg.com/vi/NnxDNNxr3_M/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAluEjL3mqSVK8SJjh7y8VJ4DdPTQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -422,7 +433,7 @@ export const shorts: ShortVideo[] = [
     "id": "rcV3yd_xlSI",
     "title": "Kenapa Tumpukan Minecraft Cuma 64? Ini Rahasia Hitungan Komputer! 🧱 #shorts",
     "views": "1,8 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/rcV3yd_xlSI/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBt69zwoDtQjlSCICzYgOH-JdqL5w",
+    "thumbnail": "https://i.ytimg.com/vi/rcV3yd_xlSI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC32qJn3c9rEGCsyIxM-_g32eG6tg",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -433,7 +444,7 @@ export const shorts: ShortVideo[] = [
     "id": "jElbTzSWRRI",
     "title": "Level ratusan tapi paron nulis Too Expensive? Rahasia batasan Anvil Minecraft! ⚔️ #shorts",
     "views": "1,3 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/jElbTzSWRRI/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDtyoj3qMJjVpe56XouHpyBkYLyNw",
+    "thumbnail": "https://i.ytimg.com/vi/jElbTzSWRRI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBe7fAdP9xk44D2O1kg3W8ezRA7WA",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -443,7 +454,7 @@ export const shorts: ShortVideo[] = [
   {
     "id": "LQ20f4qosH8",
     "title": "Monster Math: Brain Training New",
-    "views": "65 x ditonton",
+    "views": "66 x ditonton",
     "thumbnail": "https://i.ytimg.com/vi/LQ20f4qosH8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCSNmSH-32FoEk5du9UpkNEol9tuw",
     "category": "trivia",
     "tags": [
@@ -455,7 +466,7 @@ export const shorts: ShortVideo[] = [
     "id": "gOrIY1iD6cM",
     "title": "Beliung Emas Katanya Paling Lemah? Ini Rahasia Angka Minecraft! ⛏️ #shorts",
     "views": "2 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/gOrIY1iD6cM/hq720_3.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLAieeVn5L6Mm6gnJptCGWGfLvimzg",
+    "thumbnail": "https://i.ytimg.com/vi/gOrIY1iD6cM/hq720_2.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLAwgOKxpifkOAjqFFbHZmRKGpYw9A",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -466,7 +477,7 @@ export const shorts: ShortVideo[] = [
     "id": "JSi0w3ahC6Y",
     "title": "Kabel Redstone cuma nyala 15 blok? Ternyata ini rahasia memori 4-bit Minecraft! 🔴 #shorts",
     "views": "1,3 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/JSi0w3ahC6Y/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBk_32kfKNuPw6LJvgVyy2eQNJC9g",
+    "thumbnail": "https://i.ytimg.com/vi/JSi0w3ahC6Y/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCmql5DowMn6-sPjE95kC2L7tPZcA",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -477,7 +488,7 @@ export const shorts: ShortVideo[] = [
     "id": "UInY1xOk7aQ",
     "title": "Dua Ember di Gurun, Kok Air Minecraft Nggak Habis? Rahasia Air Abadi! 💧 #shorts",
     "views": "2 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/UInY1xOk7aQ/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBp8U9PbqgcEJm8-6oghf5dnhc2sw",
+    "thumbnail": "https://i.ytimg.com/vi/UInY1xOk7aQ/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCf4nhrkynli2u9zMyToLlc4sw1bg",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -488,7 +499,7 @@ export const shorts: ShortVideo[] = [
     "id": "FN5pvEbNaN8",
     "title": "Mau jalan 10.000 blok di Minecraft tapi mager? Ini rahasia koordinat Nether! 🎮 #shorts",
     "views": "1,8 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/FN5pvEbNaN8/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC0M1wpD6LiaGgsysOs8z2qlmlrOw",
+    "thumbnail": "https://i.ytimg.com/vi/FN5pvEbNaN8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCr9dUPuglr7wpJa_2yuC7heoBNag",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -499,7 +510,7 @@ export const shorts: ShortVideo[] = [
     "id": "0hR-rH5AOmY",
     "title": "Lava Nether Kok Larinya Jauh Banget? Ini Rahasia Aturan Minecraft! 🌋 #shorts",
     "views": "1,5 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/0hR-rH5AOmY/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAFZnxdeQWNQJ0ifJrkN6UeSPqfUA",
+    "thumbnail": "https://i.ytimg.com/vi/0hR-rH5AOmY/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD1B7jrDbq6N5BSM24jM6gfGkPSdA",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -510,7 +521,7 @@ export const shorts: ShortVideo[] = [
     "id": "P9AwOICNNjY",
     "title": "Karakter jalan sendiri bukan hantu, ini penyebab analog drift! 🎮 #shorts",
     "views": "1,3 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/P9AwOICNNjY/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDbnMhvmrfcq7w8B-WEFYOnMul2lQ",
+    "thumbnail": "https://i.ytimg.com/vi/P9AwOICNNjY/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB5dmzaVlrJTA2559ojf5zwvbBEYg",
     "category": "trivia",
     "tags": [
       "Gaming"
@@ -521,7 +532,7 @@ export const shorts: ShortVideo[] = [
     "id": "FyjY5uWUqrc",
     "title": "Jatuh dari 100 Blok Minecraft, Kok Bisa Selamat? Rahasia Water Bucket Clutch! 🪣⚡ #shorts",
     "views": "4,9 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/FyjY5uWUqrc/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAgg1f627Xe4-mRJJm_piL-h2akWQ",
+    "thumbnail": "https://i.ytimg.com/vi/FyjY5uWUqrc/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBcErvCMivWmtOKmmcC_GHbGnm-iw",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -538,16 +549,5 @@ export const shorts: ShortVideo[] = [
       "Gaming"
     ],
     "youtubeUrl": "https://www.youtube.com/shorts/ooJE1cLoSUk"
-  },
-  {
-    "id": "3Zxu6yn3cdg",
-    "title": "Jalan miring di game ternyata lebih cepat 41%! 🎮 #shorts",
-    "views": "1,2 rb x ditonton",
-    "thumbnail": "https://i.ytimg.com/vi/3Zxu6yn3cdg/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCT7-044o_CpbIIuInX847xTa3TFA",
-    "category": "trivia",
-    "tags": [
-      "Gaming"
-    ],
-    "youtubeUrl": "https://www.youtube.com/shorts/3Zxu6yn3cdg"
   }
 ];
