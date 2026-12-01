@@ -276,7 +276,7 @@ export const apps: AppItem[] = [
       "/images/apps/kucing-atur-duit/screenshot-5.webp"
     ],
     "reviewsCount": null,
-    "downloads": "50+",
+    "downloads": "100+",
     "contentRating": "Everyone",
     "hasAds": false,
     "playUrl": "https://play.google.com/store/apps/details?id=com.aturduitapp",
