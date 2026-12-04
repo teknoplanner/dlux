@@ -63,6 +63,7 @@ try {
 
   // Static Routes
   addUrl(`${baseUrl}/`, nowIso, "daily", "1.0");
+  addUrl(`${baseUrl}/kos-warisan-testing/`, nowIso, "weekly", "0.8");
 
   addUrl(`${baseUrl}/blog/`, nowIso, "daily", "0.8", [
     { lang: "id", href: `${baseUrl}/blog/` },
