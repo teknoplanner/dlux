@@ -40035,5 +40035,244 @@ export const publishedGamingArticles: ArticleItem[] = [
     ],
     "coverImage": "/images/apps/baby-shark-abc-kids-learning/screenshot-1.webp",
     "author": "D Lucky X Editorial"
+  },
+  {
+    "slug": "latihan-sepak-bola-untuk-anak-di-halaman-rumah-menendang-mengoper-dan-menjaga-gawang",
+    "slugEn": "backyard-football-drills-for-kids-kicking-passing-and-goalkeeping",
+    "targetAppSlug": "stickman-penalty-rush",
+    "category": "lifestyle",
+    "publishedDate": "2026-12-04T09:45:00+07:00",
+    "title": "Latihan Sepak Bola untuk Anak di Halaman Rumah: Menendang, Mengoper, dan Menjaga Gawang",
+    "metaTitle": "Latihan Sepak Bola Anak di Halaman Rumah",
+    "metaDescription": "Anak suka sepak bola tapi belum ikut sekolah sepak bola? Coba latihan sederhana di halaman rumah untuk melatih menendang, mengoper, menggiring bola, dan menjaga gawang dengan aman dan menyenangkan.",
+    "keywords": [
+      "latihan sepak bola anak",
+      "sepak bola untuk anak di rumah",
+      "cara mengajari anak menendang bola",
+      "latihan kiper anak",
+      "olahraga anak di rumah"
+    ],
+    "readTime": "10 menit baca",
+    "sections": [
+      {
+        "id": "manfaat",
+        "title": "Manfaat sepak bola bagi anak",
+        "content": [
+          "Sepak bola adalah salah satu olahraga paling populer di Indonesia, dan banyak anak sudah tertarik sejak kecil. Selain menyenangkan, bermain bola melatih keseimbangan, koordinasi mata dan kaki, kelincahan, serta daya tahan tubuh. Bermain bersama juga mengajarkan kerja sama, sportivitas, dan cara menerima kekalahan.",
+          "Anak tidak harus langsung masuk sekolah sepak bola untuk mulai belajar. Halaman rumah, gang yang aman, atau lapangan kecil di lingkungan sudah cukup untuk latihan dasar bersama orang tua atau kakak."
+        ]
+      },
+      {
+        "id": "persiapan",
+        "title": "Persiapan dan keamanan",
+        "content": [
+          "Sebelum mulai, pastikan area bermain aman dan peralatan sesuai usia anak:"
+        ],
+        "bulletPoints": [
+          "Pilih area datar tanpa benda tajam, batu, atau lubang. Jauhkan dari jalan yang dilalui kendaraan.",
+          "Gunakan bola sesuai usia. Bola ukuran lebih kecil dan ringan lebih mudah dikontrol anak kecil.",
+          "Pakai sepatu olahraga yang nyaman atau bermain tanpa alas kaki di rumput yang aman.",
+          "Siapkan air minum dan istirahat secara teratur, terutama saat cuaca panas.",
+          "Gunakan sandal, botol plastik, atau kerucut sebagai tanda gawang dan rintangan."
+        ],
+        "tipBox": {
+          "title": "Pemanasan singkat",
+          "text": "Ajak anak pemanasan sekitar lima menit, misalnya berlari kecil, melompat, dan memutar pergelangan kaki. Pemanasan membantu mencegah cedera dan membuat tubuh siap bergerak.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "menendang",
+        "title": "Latihan menendang",
+        "content": [
+          "Ajarkan anak menendang dengan bagian dalam kaki terlebih dahulu, bukan ujung jari kaki. Tendangan dengan bagian dalam kaki lebih akurat dan lebih aman untuk jari kaki. Letakkan kaki tumpu di samping bola, arahkan ujung kaki tumpu ke target, lalu ayunkan kaki yang menendang.",
+          "Mulailah dengan bola diam dan target besar, misalnya gawang dari dua sandal yang berjarak lebar. Setelah anak berhasil, perkecil gawang atau jauhkan jarak. Hitung berapa kali bola masuk dari sepuluh tendangan, lalu coba kalahkan rekor itu di sesi berikutnya."
+        ]
+      },
+      {
+        "id": "mengoper",
+        "title": "Latihan mengoper dan menerima bola",
+        "content": [
+          "Berdirilah berhadapan dengan anak pada jarak beberapa langkah dan saling mengoper bola dengan bagian dalam kaki. Ajarkan anak menghentikan bola dengan telapak atau bagian dalam kaki sebelum mengoper kembali.",
+          "Variasikan latihan dengan mengoper melewati gawang kecil dari dua botol, atau mengoper sambil berjalan bersebelahan. Latihan ini melatih ketepatan dan kontrol bola, keterampilan yang sangat penting dalam permainan tim."
+        ]
+      },
+      {
+        "id": "menggiring",
+        "title": "Latihan menggiring bola",
+        "content": [
+          "Susun beberapa botol plastik atau sandal dalam satu garis dengan jarak sekitar satu langkah. Minta anak menggiring bola meliuk di antara botol tanpa menjatuhkannya. Ajarkan untuk menyentuh bola dengan lembut agar bola tetap dekat dengan kaki.",
+          "Mulailah perlahan dan tingkatkan kecepatan seiring kemampuan anak. Jadikan permainan dengan menghitung waktu, tapi utamakan kontrol daripada kecepatan."
+        ]
+      },
+      {
+        "id": "kiper",
+        "title": "Latihan menjaga gawang",
+        "content": [
+          "Banyak anak suka bergantian menjadi kiper. Ajarkan posisi siap: kaki dibuka selebar bahu, lutut sedikit ditekuk, dan tangan di depan dada. Gulirkan bola pelan ke kanan dan kiri, lalu minta anak menangkap atau menghalaunya.",
+          "Gunakan bola yang lembut dan tendangan pelan saat anak menjadi kiper. Hindari tendangan keras ke arah wajah. Latihan menjaga gawang melatih refleks dan keberanian, tapi keamanan harus tetap menjadi prioritas."
+        ],
+        "tipBox": {
+          "title": "Bergantian peran",
+          "text": "Bergantian menjadi penendang dan kiper membuat anak memahami kedua sisi permainan. Anak yang pernah menjadi kiper biasanya lebih paham cara menendang agar sulit ditangkap.",
+          "type": "highlight"
+        }
+      },
+      {
+        "id": "adu-penalti",
+        "title": "Permainan adu penalti keluarga",
+        "content": [
+          "Tutup sesi latihan dengan adu penalti keluarga. Setiap pemain mendapat lima kesempatan menendang, bergantian dengan menjadi kiper. Catat skornya dan beri hadiah kecil yang lucu bagi pemenang, misalnya memilih menu makan malam.",
+          "Adu penalti juga cara yang baik untuk mengajarkan sportivitas. Ajarkan anak memberi selamat kepada pemenang dan tetap semangat saat tendangannya gagal."
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Saat hujan atau tidak bisa ke luar",
+        "content": [
+          "Ketika hujan atau sudah malam, semangat sepak bola anak bisa disalurkan lewat game. **Stickman Penalty Rush** adalah game adu penalti di Android dengan kontrol geser untuk menentukan arah dan kekuatan tendangan. Anak bisa bergantian menjadi penendang dan kiper, sama seperti adu penalti di halaman.",
+          "Game ini memiliki rating 3+, bisa dimainkan offline, dan cocok sebagai selingan singkat. Tetap dampingi anak, batasi waktu bermain, dan ajak kembali bermain bola sungguhan saat cuaca cerah."
+        ]
+      },
+      {
+        "id": "lanjut",
+        "title": "Kapan masuk sekolah sepak bola",
+        "content": [
+          "Jika anak menunjukkan minat besar dan menikmati latihan rutin, sekolah sepak bola bisa menjadi langkah selanjutnya. Di sana anak belajar teknik yang lebih terstruktur dan bermain bersama teman sebaya. Pilih sekolah sepak bola yang mengutamakan kesenangan dan perkembangan anak, bukan hanya kemenangan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Usia berapa anak bisa mulai belajar sepak bola?",
+        "a": "Anak usia prasekolah sudah bisa mulai bermain bola secara santai. Latihan teknik yang lebih terstruktur biasanya dimulai di usia sekolah."
+      },
+      {
+        "q": "Ukuran bola apa yang cocok untuk anak?",
+        "a": "Gunakan bola yang lebih kecil dan ringan untuk anak kecil, lalu naikkan ukurannya seiring usia."
+      },
+      {
+        "q": "Bagaimana agar anak tidak cedera saat bermain bola?",
+        "a": "Pilih area yang aman, lakukan pemanasan, gunakan bola sesuai usia, dan hindari tendangan keras ke arah anak yang menjadi kiper."
+      },
+      {
+        "q": "Apakah game sepak bola di HP bermanfaat?",
+        "a": "Bisa menjadi selingan yang menyenangkan, tapi tidak menggantikan aktivitas fisik. Batasi waktu bermain."
+      }
+    ],
+    "titleEn": "Backyard Football Drills for Kids: Kicking, Passing, and Goalkeeping",
+    "metaTitleEn": "Backyard Football Drills for Kids",
+    "metaDescriptionEn": "Is your child football-mad but not in a club yet? Try simple backyard drills for kicking, passing, dribbling, and goalkeeping, done safely and for fun.",
+    "keywordsEn": [
+      "football drills for kids",
+      "soccer for kids at home",
+      "teach child to kick a ball",
+      "kids goalkeeper training",
+      "kids exercise at home"
+    ],
+    "readTimeEn": "8 min read",
+    "englishSummary": "Covers the benefits of football, safety and setup, inside-foot kicking, passing and receiving, dribbling cones, safe goalkeeping, a family penalty shootout, a rainy-day game alternative, and when to join a football school.",
+    "sectionsEn": [
+      {
+        "id": "benefits",
+        "title": "Why football is good for kids",
+        "content": [
+          "It builds balance, coordination, agility, stamina, teamwork, and sportsmanship. A safe yard or small field is enough to start."
+        ]
+      },
+      {
+        "id": "prep",
+        "title": "Preparation and safety",
+        "content": [
+          "Before starting:"
+        ],
+        "bulletPoints": [
+          "Pick flat ground away from traffic and hazards.",
+          "Use a smaller, lighter ball for young children.",
+          "Wear comfortable shoes or play barefoot on safe grass.",
+          "Bring water and rest often.",
+          "Use sandals, bottles, or cones as goals and markers."
+        ],
+        "tipBox": {
+          "title": "A quick warm-up",
+          "text": "Five minutes of jogging, jumping, and ankle circles helps prevent injury.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "kick",
+        "title": "Kicking practice",
+        "content": [
+          "Teach inside-foot kicks: plant foot beside the ball pointing at the target, then swing. Start with a big goal and track goals out of ten."
+        ]
+      },
+      {
+        "id": "pass",
+        "title": "Passing and receiving",
+        "content": [
+          "Pass back and forth with the inside of the foot and stop the ball before returning it. Add mini bottle gates or passing while walking."
+        ]
+      },
+      {
+        "id": "dribble",
+        "title": "Dribbling",
+        "content": [
+          "Weave through a line of bottles with soft touches, prioritising control over speed."
+        ]
+      },
+      {
+        "id": "keeper",
+        "title": "Goalkeeping",
+        "content": [
+          "Teach the ready stance and roll balls left and right. Use soft balls and gentle shots, never hard kicks at the face."
+        ],
+        "tipBox": {
+          "title": "Swap roles",
+          "text": "Kids who play in goal understand how to shoot past a keeper.",
+          "type": "highlight"
+        }
+      },
+      {
+        "id": "shootout",
+        "title": "A family penalty shootout",
+        "content": [
+          "Five kicks each, alternating in goal, with a fun prize. Teach congratulating winners and staying positive after misses."
+        ]
+      },
+      {
+        "id": "game",
+        "title": "When it rains",
+        "content": [
+          "**Stickman Penalty Rush** lets kids take turns shooting and saving with swipe controls. It is rated 3+ and works offline; supervise and limit time."
+        ]
+      },
+      {
+        "id": "next",
+        "title": "When to join a football school",
+        "content": [
+          "If interest stays strong, choose a school that prioritises enjoyment and development over winning."
+        ]
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "When can children start football?",
+        "a": "Preschoolers can play casually; structured technique usually starts at school age."
+      },
+      {
+        "q": "What size ball should kids use?",
+        "a": "Smaller, lighter balls for younger children, sizing up with age."
+      },
+      {
+        "q": "How can kids avoid injury?",
+        "a": "Safe ground, warm-ups, age-appropriate balls, and no hard shots at young keepers."
+      },
+      {
+        "q": "Are football phone games useful?",
+        "a": "As a fun extra, not a replacement for physical play."
+      }
+    ],
+    "coverImage": "/images/apps/stickman-penalty-rush/screenshot-1.webp",
+    "author": "D Lucky X Editorial"
   }
 ];
