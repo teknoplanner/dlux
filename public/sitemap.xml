@@ -8,6 +8,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://dluckyx.cloud/kos-warisan-testing/</loc>
+    <lastmod>2026-12-04T02:45:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dluckyx.cloud/blog/</loc>
     <lastmod>2026-12-04T02:45:00.000Z</lastmod>
     <changefreq>daily</changefreq>
