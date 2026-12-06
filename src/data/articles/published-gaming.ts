@@ -40501,5 +40501,293 @@ export const publishedGamingArticles: ArticleItem[] = [
     ],
     "coverImage": "/images/apps/soundfx-studio/screenshot-1.webp",
     "author": "D Lucky X Editorial"
+  },
+  {
+    "slug": "mengenalkan-nama-buah-dan-sayur-pada-anak-dalam-dua-bahasa-permainan-dapur-dan-pasar",
+    "slugEn": "teaching-kids-fruit-and-vegetable-names-in-two-languages-kitchen-and-market-games",
+    "targetAppSlug": "fruity-merge-3d-match-puzzle",
+    "category": "education",
+    "affiliateCategory": "kids",
+    "affiliateProductIds": [
+      "kids-tablet",
+      "kids-case"
+    ],
+    "publishedDate": "2026-12-06T09:45:00+07:00",
+    "title": "Mengenalkan Nama Buah dan Sayur pada Anak dalam Dua Bahasa: Permainan Dapur dan Pasar",
+    "metaTitle": "Kenalkan Nama Buah & Sayur dalam Dua Bahasa",
+    "metaDescription": "Buah dan sayur adalah kosakata pertama yang mudah dikenalkan pada anak, dalam bahasa Indonesia maupun Inggris. Simak daftar kata, permainan di dapur dan pasar, serta cara membuat anak lebih mau makan sayur.",
+    "keywords": [
+      "nama buah dalam bahasa inggris untuk anak",
+      "mengenalkan sayur pada anak",
+      "kosakata buah dan sayur",
+      "anak susah makan sayur",
+      "belajar bahasa inggris anak"
+    ],
+    "readTime": "10 menit baca",
+    "sections": [
+      {
+        "id": "kenapa",
+        "title": "Kenapa mulai dari buah dan sayur",
+        "content": [
+          "Buah dan sayur adalah benda yang bisa dilihat, dipegang, dicium, dan dirasakan anak setiap hari. Pengalaman yang melibatkan banyak indra seperti ini membuat kata-kata lebih mudah diingat dibandingkan belajar dari gambar saja.",
+          "Mengenalkan buah dan sayur juga punya manfaat ganda. Selain memperkaya kosakata, anak yang mengenal dan ikut mengolah bahan makanan sering lebih mau mencoba makanan baru. Ini kabar baik bagi orang tua yang anaknya susah makan sayur."
+        ]
+      },
+      {
+        "id": "daftar-buah",
+        "title": "Daftar buah yang mudah dikenalkan",
+        "content": [
+          "Mulailah dari buah yang sering ada di rumah. Sebutkan nama dalam bahasa Indonesia dan bahasa Inggris secara bergantian:"
+        ],
+        "bulletPoints": [
+          "Pisang (banana)",
+          "Apel (apple)",
+          "Jeruk (orange)",
+          "Mangga (mango)",
+          "Semangka (watermelon)",
+          "Anggur (grape)",
+          "Pepaya (papaya)",
+          "Nanas (pineapple)",
+          "Stroberi (strawberry)",
+          "Alpukat (avocado)"
+        ]
+      },
+      {
+        "id": "daftar-sayur",
+        "title": "Daftar sayur yang mudah dikenalkan",
+        "content": [
+          "Sayur bisa sedikit lebih sulit karena bentuknya kadang berubah setelah dimasak. Kenalkan saat masih mentah dan setelah dimasak:"
+        ],
+        "bulletPoints": [
+          "Wortel (carrot)",
+          "Tomat (tomato)",
+          "Bayam (spinach)",
+          "Brokoli (broccoli)",
+          "Jagung (corn)",
+          "Kentang (potato)",
+          "Timun (cucumber)",
+          "Kol atau kubis (cabbage)",
+          "Buncis (green beans)",
+          "Labu (pumpkin)"
+        ],
+        "tipBox": {
+          "title": "Sedikit demi sedikit",
+          "text": "Kenalkan tiga sampai lima kata baru per minggu. Ulangi kata yang sama setiap kali bertemu buah atau sayur itu di dapur atau saat makan.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "dapur",
+        "title": "Permainan di dapur",
+        "content": [
+          "Dapur adalah ruang kelas yang menyenangkan. Libatkan anak dalam kegiatan sederhana yang aman sesuai usianya:"
+        ],
+        "bulletPoints": [
+          "Mencuci sayur: biarkan anak mencuci tomat atau wortel sambil menyebut namanya.",
+          "Tebak dengan mata tertutup: minta anak meraba atau mencium buah, lalu menebak namanya.",
+          "Menghitung buah: hitung jumlah jeruk atau pisang di keranjang dalam dua bahasa.",
+          "Mengelompokkan warna: pisahkan buah dan sayur berdasarkan warna, misalnya wortel dan jeruk di kelompok oranye.",
+          "Membuat piring pelangi: susun potongan buah berwarna-warni di piring, lalu sebutkan nama dan warnanya sebelum dimakan."
+        ]
+      },
+      {
+        "id": "pasar",
+        "title": "Belajar di pasar dan supermarket",
+        "content": [
+          "Ajak anak berbelanja dan jadikan perjalanan sebagai petualangan kosakata. Minta anak mencari buah atau sayur tertentu di daftar belanja yang diberi gambar. Biarkan anak memilih satu buah atau sayur baru setiap minggu untuk dicoba di rumah.",
+          "Di pasar tradisional, anak juga bisa belajar nama lokal buah dan sayur yang mungkin tidak ada di buku, seperti rambutan, salak, kangkung, atau pare. Ini kesempatan baik untuk mengenalkan kekayaan pangan nusantara."
+        ]
+      },
+      {
+        "id": "sayur",
+        "title": "Membantu anak lebih mau makan sayur",
+        "content": [
+          "Banyak anak menolak sayur karena rasanya asing atau teksturnya berbeda. Beberapa cara yang bisa membantu:"
+        ],
+        "bulletPoints": [
+          "Tawarkan berulang kali tanpa memaksa. Anak sering perlu mencoba makanan baru berkali-kali sebelum mau menerimanya.",
+          "Libatkan anak dalam memilih, mencuci, dan menyiapkan sayur.",
+          "Beri contoh dengan makan sayur bersama di meja makan.",
+          "Sajikan dalam bentuk menarik, misalnya wortel dipotong bentuk bintang.",
+          "Hindari menjadikan sayur sebagai hukuman atau makanan penutup sebagai hadiah."
+        ],
+        "tipBox": {
+          "title": "Kesabaran adalah kuncinya",
+          "text": "Penolakan terhadap makanan baru adalah hal yang wajar pada anak. Tetap tawarkan dalam porsi kecil dan suasana yang santai.",
+          "type": "highlight"
+        }
+      },
+      {
+        "id": "game",
+        "title": "Belajar sambil bermain di layar",
+        "content": [
+          "Game dengan gambar buah yang cerah bisa menjadi pelengkap kegiatan nyata. **Fruit Match: Memory Puzzle** mengajak anak membalik kartu dan mencari pasangan gambar buah yang sama. Sambil bermain, ajak anak menyebut nama buah yang muncul dalam bahasa Indonesia dan bahasa Inggris.",
+          "Game ini juga melatih daya ingat dan fokus, dengan tingkat kesulitan yang naik bertahap. Bisa dimainkan offline, dan tablet dengan casing anti-banting membuatnya lebih aman untuk tangan kecil. Batasi sesi sekitar 10 menit, lalu lanjutkan dengan mencari buah yang sama di dapur."
+        ]
+      },
+      {
+        "id": "penutup",
+        "title": "Kosakata yang tumbuh bersama selera",
+        "content": [
+          "Mengenalkan nama buah dan sayur adalah kegiatan sederhana yang memberi banyak manfaat: kosakata dua bahasa, kebiasaan makan yang lebih sehat, dan waktu berkualitas bersama anak. Mulailah dari buah yang ada di dapur hari ini."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Apakah boleh mengenalkan dua bahasa sekaligus?",
+        "a": "Boleh. Penelitian umumnya menunjukkan anak mampu belajar dua bahasa. Pastikan bahasa utama di rumah tetap sering dipakai."
+      },
+      {
+        "q": "Anak saya menolak semua sayur. Apa yang harus dilakukan?",
+        "a": "Tawarkan berulang kali dalam porsi kecil tanpa memaksa, libatkan anak dalam menyiapkan makanan, dan beri contoh makan sayur bersama."
+      },
+      {
+        "q": "Berapa kata baru yang sebaiknya dikenalkan per minggu?",
+        "a": "Sekitar tiga sampai lima kata per minggu, diulang dalam kegiatan sehari-hari."
+      },
+      {
+        "q": "Usia berapa anak bisa diajak membantu di dapur?",
+        "a": "Sejak sekitar usia 2 sampai 3 tahun anak bisa membantu tugas sederhana seperti mencuci sayur dengan pengawasan."
+      }
+    ],
+    "titleEn": "Teaching Kids Fruit and Vegetable Names in Two Languages: Kitchen and Market Games",
+    "metaTitleEn": "Teach Kids Fruit and Veg Names in Two Languages",
+    "metaDescriptionEn": "Fruits and vegetables are easy first words in Indonesian and English. Get word lists, kitchen and market games, and tips to help children eat more vegetables.",
+    "keywordsEn": [
+      "fruit names for kids",
+      "teaching vegetables to children",
+      "fruit and vegetable vocabulary",
+      "picky eater vegetables",
+      "english for kids"
+    ],
+    "readTimeEn": "8 min read",
+    "englishSummary": "Explains why produce is ideal first vocabulary, gives Indonesian-English fruit and vegetable lists, kitchen and market games, ways to encourage vegetable eating, and using a fruit memory game as a supplement.",
+    "sectionsEn": [
+      {
+        "id": "why",
+        "title": "Why start with fruit and vegetables",
+        "content": [
+          "Multi-sensory experience makes words stick, and children who know and handle food are more willing to try new things."
+        ]
+      },
+      {
+        "id": "fruits",
+        "title": "Easy fruits to introduce",
+        "content": [
+          "Say both names:"
+        ],
+        "bulletPoints": [
+          "Pisang (banana)",
+          "Apel (apple)",
+          "Jeruk (orange)",
+          "Mangga (mango)",
+          "Semangka (watermelon)",
+          "Anggur (grape)",
+          "Pepaya (papaya)",
+          "Nanas (pineapple)",
+          "Stroberi (strawberry)",
+          "Alpukat (avocado)"
+        ]
+      },
+      {
+        "id": "vegetables",
+        "title": "Easy vegetables to introduce",
+        "content": [
+          "Show them raw and cooked:"
+        ],
+        "bulletPoints": [
+          "Wortel (carrot)",
+          "Tomat (tomato)",
+          "Bayam (spinach)",
+          "Brokoli (broccoli)",
+          "Jagung (corn)",
+          "Kentang (potato)",
+          "Timun (cucumber)",
+          "Kubis (cabbage)",
+          "Buncis (green beans)",
+          "Labu (pumpkin)"
+        ],
+        "tipBox": {
+          "title": "Little by little",
+          "text": "Three to five new words a week, repeated whenever you meet them.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "kitchen",
+        "title": "Kitchen games",
+        "content": [
+          "Safe, age-appropriate tasks:"
+        ],
+        "bulletPoints": [
+          "Wash vegetables while naming them.",
+          "Blindfold touch-and-smell guessing.",
+          "Count fruit in both languages.",
+          "Sort produce by colour.",
+          "Make a rainbow plate."
+        ]
+      },
+      {
+        "id": "market",
+        "title": "Learning at the market",
+        "content": [
+          "Use a picture shopping list, let your child pick one new item weekly, and discover local produce like rambutan, salak, kangkung, and bitter gourd."
+        ]
+      },
+      {
+        "id": "eating",
+        "title": "Encouraging vegetable eating",
+        "content": [
+          "What helps:"
+        ],
+        "bulletPoints": [
+          "Offer repeatedly without pressure.",
+          "Involve kids in choosing and preparing.",
+          "Eat vegetables together.",
+          "Serve fun shapes.",
+          "Never use vegetables as punishment or dessert as reward."
+        ],
+        "tipBox": {
+          "title": "Patience is key",
+          "text": "Rejecting new foods is normal; keep offering small portions calmly.",
+          "type": "highlight"
+        }
+      },
+      {
+        "id": "game",
+        "title": "Learning on screen",
+        "content": [
+          "In **Fruit Match: Memory Puzzle**, children flip cards to match fruit; name each fruit in both languages as it appears. It builds memory and focus, works offline, and suits a sturdy tablet case. Keep sessions to about 10 minutes, then find the real fruit."
+        ]
+      },
+      {
+        "id": "closing",
+        "title": "Vocabulary that grows with taste",
+        "content": [
+          "Two-language words, healthier eating, and quality time all start with the fruit in your kitchen today."
+        ]
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Is it OK to teach two languages at once?",
+        "a": "Yes. Children can learn two languages; keep the home language strong."
+      },
+      {
+        "q": "My child refuses all vegetables. What now?",
+        "a": "Offer small portions repeatedly without pressure, involve them in cooking, and model eating vegetables."
+      },
+      {
+        "q": "How many new words a week?",
+        "a": "About three to five, repeated in daily life."
+      },
+      {
+        "q": "When can kids help in the kitchen?",
+        "a": "From around 2 to 3 with simple supervised tasks like washing vegetables."
+      }
+    ],
+    "coverImage": "/images/apps/fruity-merge-3d-match-puzzle/screenshot-1.webp",
+    "author": "D Lucky X Editorial"
   }
 ];
