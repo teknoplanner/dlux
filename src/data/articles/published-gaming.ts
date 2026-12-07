@@ -40789,5 +40789,265 @@ export const publishedGamingArticles: ArticleItem[] = [
     ],
     "coverImage": "/images/apps/fruity-merge-3d-match-puzzle/screenshot-1.webp",
     "author": "D Lucky X Editorial"
+  },
+  {
+    "slug": "cara-memilih-game-yang-aman-untuk-anak-rating-usia-iklan-dan-pembelian-dalam-aplikasi",
+    "slugEn": "how-to-choose-safe-games-for-kids-age-ratings-ads-and-in-app-purchases",
+    "targetAppSlug": "milo-cat-adventure",
+    "category": "gaming",
+    "affiliateCategory": "kids",
+    "affiliateProductIds": [
+      "kids-tablet",
+      "kids-case"
+    ],
+    "publishedDate": "2026-12-07T09:45:00+07:00",
+    "title": "Cara Memilih Game yang Aman untuk Anak: Rating Usia, Iklan, dan Pembelian dalam Aplikasi",
+    "metaTitle": "Cara Memilih Game Aman untuk Anak di Android",
+    "metaDescription": "Tidak semua game berlabel anak benar-benar aman. Pelajari cara membaca rating usia di Play Store, mengenali iklan dan pembelian dalam aplikasi, memeriksa fitur obrolan, dan mencoba game sebelum diberikan ke anak.",
+    "keywords": [
+      "game aman untuk anak",
+      "rating usia game",
+      "pembelian dalam aplikasi anak",
+      "game anak tanpa iklan",
+      "memilih game android untuk anak"
+    ],
+    "readTime": "10 menit baca",
+    "sections": [
+      {
+        "id": "masalah",
+        "title": "Label \"untuk anak\" saja tidak cukup",
+        "content": [
+          "Saat mencari game untuk anak di Play Store, orang tua sering hanya melihat gambar yang lucu dan jumlah unduhan. Padahal di balik tampilan yang ramah anak, ada game yang penuh iklan, mendorong pembelian dalam aplikasi, atau memiliki fitur obrolan dengan orang asing.",
+          "Kabar baiknya, Play Store sebenarnya menyediakan banyak informasi untuk membantu orang tua menilai sebuah game. Informasi itu hanya perlu dibaca dengan teliti sebelum menekan tombol pasang."
+        ]
+      },
+      {
+        "id": "rating",
+        "title": "Membaca rating usia",
+        "content": [
+          "Setiap game di Play Store memiliki rating usia, misalnya 3+, 7+, 12+, atau 16+. Rating ini menunjukkan kesesuaian konten seperti kekerasan, bahasa kasar, atau tema yang menakutkan. Game dengan rating 3+ umumnya dianggap sesuai untuk semua usia.",
+          "Namun rating usia tidak menilai segalanya. Rating tidak selalu mencerminkan berapa banyak iklan yang muncul, seberapa agresif tawaran pembeliannya, atau apakah game itu cocok dengan tahap perkembangan anak Anda. Gunakan rating sebagai saringan pertama, bukan satu-satunya pertimbangan."
+        ],
+        "tipBox": {
+          "title": "Cari keterangan tambahan",
+          "text": "Di bawah rating, Play Store sering menampilkan keterangan seperti \"Berisi iklan\" atau \"Pembelian dalam aplikasi\". Dua keterangan ini sangat penting untuk game anak.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "iklan",
+        "title": "Mengenali iklan dalam game",
+        "content": [
+          "Banyak game gratis mendapat penghasilan dari iklan. Iklan itu sendiri tidak selalu buruk, tapi cara penempatannya bisa bermasalah untuk anak. Waspadai game yang menampilkan iklan video panjang di tengah permainan, iklan yang sulit ditutup, atau iklan yang mengarahkan ke aplikasi lain.",
+          "Anak kecil sering tidak bisa membedakan iklan dengan bagian dari permainan. Mereka bisa tidak sengaja mengetuk iklan dan keluar ke toko aplikasi atau situs lain. Membaca ulasan orang tua lain di Play Store sering memberi gambaran seberapa sering iklan muncul."
+        ]
+      },
+      {
+        "id": "pembelian",
+        "title": "Pembelian dalam aplikasi dan cara mengamankannya",
+        "content": [
+          "Pembelian dalam aplikasi memungkinkan pemain membeli koin, karakter, atau membuka level dengan uang sungguhan. Untuk anak, ini bisa berujung pada tagihan yang tidak terduga.",
+          "Langkah pengamanan yang bisa dilakukan:"
+        ],
+        "bulletPoints": [
+          "Aktifkan autentikasi untuk setiap pembelian di pengaturan Play Store.",
+          "Jangan menyimpan kartu kredit atau saldo dompet digital di akun yang dipakai anak.",
+          "Gunakan akun anak yang dikelola orang tua jika memungkinkan.",
+          "Jelaskan kepada anak bahwa koin dan hadiah di game bisa memakai uang sungguhan.",
+          "Periksa riwayat pembelian di akun secara berkala."
+        ],
+        "tipBox": {
+          "title": "Hati-hati dengan tekanan waktu",
+          "text": "Beberapa game menampilkan tawaran \"hanya hari ini\" atau hitung mundur untuk mendorong pembelian. Teknik ini sangat efektif pada anak, jadi lebih baik pilih game yang tidak memakainya.",
+          "type": "warning"
+        }
+      },
+      {
+        "id": "sosial",
+        "title": "Periksa fitur obrolan dan online",
+        "content": [
+          "Game yang bisa dimainkan online kadang memiliki fitur obrolan dengan pemain lain. Untuk anak kecil, fitur ini membuka risiko berinteraksi dengan orang asing. Periksa deskripsi game dan pengaturannya: apakah obrolan bisa dimatikan, dan apakah ada fitur laporan.",
+          "Game yang bisa dimainkan sepenuhnya offline menghilangkan sebagian besar risiko ini. Selain lebih aman, game offline juga bisa dimainkan saat perjalanan tanpa menghabiskan kuota."
+        ]
+      },
+      {
+        "id": "izin",
+        "title": "Lihat izin yang diminta",
+        "content": [
+          "Perhatikan izin yang diminta game saat dipasang atau saat pertama dibuka. Game sederhana untuk anak umumnya tidak membutuhkan akses ke kontak, lokasi, atau mikrofon. Jika ada izin yang terasa tidak masuk akal, tolak atau pertimbangkan game lain. Bagian Keamanan Data di halaman Play Store juga menjelaskan data apa yang dikumpulkan dan dibagikan."
+        ]
+      },
+      {
+        "id": "coba",
+        "title": "Coba dulu sebelum diberikan",
+        "content": [
+          "Cara terbaik menilai sebuah game adalah memainkannya sendiri selama 10 sampai 15 menit. Perhatikan seberapa sering iklan muncul, apakah ada tawaran pembelian yang mengganggu, dan apakah tingkat kesulitannya sesuai dengan kemampuan anak.",
+          "Setelah itu, mainkan bersama anak di sesi pertama. Selain memastikan keamanan, bermain bersama memberi kesempatan untuk membicarakan aturan, seperti berapa lama boleh bermain dan apa yang harus dilakukan jika muncul iklan."
+        ]
+      },
+      {
+        "id": "contoh",
+        "title": "Contoh game yang ramah keluarga",
+        "content": [
+          "**Milo Cat Adventure** adalah contoh game platformer 2D yang cocok sebagai pilihan keluarga. Pemain mengendalikan kucing bernama Milo yang berlari, melompat, dan mengumpulkan koin melewati berbagai dunia. Game ini memiliki rating 3+, kontrolnya sederhana, dan bisa dimainkan offline.",
+          "Seperti game apa pun, tetap coba terlebih dahulu dan dampingi anak. Tablet dengan casing anti-banting dan pengaturan pembelian yang terkunci membuat pengalaman bermain lebih tenang bagi orang tua."
+        ]
+      },
+      {
+        "id": "checklist",
+        "title": "Checklist singkat sebelum memasang game",
+        "content": [
+          "Gunakan daftar ini setiap kali anak meminta game baru:"
+        ],
+        "bulletPoints": [
+          "Rating usia sesuai.",
+          "Jumlah dan jenis iklan wajar.",
+          "Pembelian dalam aplikasi terkunci dengan autentikasi.",
+          "Fitur obrolan tidak ada atau bisa dimatikan.",
+          "Izin yang diminta masuk akal.",
+          "Sudah dicoba sendiri oleh orang tua."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Apakah game dengan rating 3+ pasti aman?",
+        "a": "Rating 3+ berarti kontennya sesuai semua usia, tapi tetap periksa iklan, pembelian dalam aplikasi, dan fitur online."
+      },
+      {
+        "q": "Bagaimana mencegah anak membeli item di game?",
+        "a": "Aktifkan autentikasi untuk setiap pembelian di Play Store dan jangan simpan metode pembayaran di akun anak."
+      },
+      {
+        "q": "Apakah game offline lebih aman untuk anak?",
+        "a": "Umumnya ya, karena tidak ada obrolan dengan orang asing dan iklan sering lebih sedikit, tapi tetap periksa isinya."
+      },
+      {
+        "q": "Perlukah orang tua mencoba game sebelum anak?",
+        "a": "Sangat disarankan. Sepuluh sampai lima belas menit sudah cukup untuk menilai iklan, pembelian, dan kesulitannya."
+      }
+    ],
+    "titleEn": "How to Choose Safe Games for Kids: Age Ratings, Ads, and In-App Purchases",
+    "metaTitleEn": "How to Choose Safe Android Games for Kids",
+    "metaDescriptionEn": "Not every game labelled for kids is truly safe. Learn to read Play Store age ratings, spot ads and in-app purchases, check chat features, and test games before handing them over.",
+    "keywordsEn": [
+      "safe games for kids",
+      "game age ratings",
+      "kids in-app purchases",
+      "kids games without ads",
+      "choosing android games for children"
+    ],
+    "readTimeEn": "8 min read",
+    "englishSummary": "Covers reading age ratings, recognising ad placement, securing in-app purchases, checking chat and online features, reviewing permissions and data safety, testing games first, an example family game, and a pre-install checklist.",
+    "sectionsEn": [
+      {
+        "id": "problem",
+        "title": "A kids label is not enough",
+        "content": [
+          "Cute art and download counts hide ads, purchase pressure, and chat with strangers. The Play Store gives the information you need if you read it."
+        ]
+      },
+      {
+        "id": "rating",
+        "title": "Reading age ratings",
+        "content": [
+          "Ratings like 3+ or 12+ describe content, not ad volume or purchase pressure. Use them as a first filter."
+        ],
+        "tipBox": {
+          "title": "Look for extra labels",
+          "text": "\"Contains ads\" and \"In-app purchases\" matter most for children's games.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "ads",
+        "title": "Spotting ads",
+        "content": [
+          "Watch for long mid-game videos, hard-to-close ads, and ads that open other apps. Young children often cannot tell ads from gameplay; parent reviews help."
+        ]
+      },
+      {
+        "id": "purchases",
+        "title": "Securing in-app purchases",
+        "content": [
+          "Protect against surprise bills:"
+        ],
+        "bulletPoints": [
+          "Require authentication for every purchase.",
+          "Keep payment methods off the child's account.",
+          "Use a parent-managed child account.",
+          "Explain that coins can cost real money.",
+          "Check purchase history regularly."
+        ],
+        "tipBox": {
+          "title": "Beware time pressure",
+          "text": "Countdown offers work very well on children; prefer games without them.",
+          "type": "warning"
+        }
+      },
+      {
+        "id": "social",
+        "title": "Chat and online features",
+        "content": [
+          "Check whether chat can be disabled and reported. Fully offline games remove most of this risk and save data on trips."
+        ]
+      },
+      {
+        "id": "permissions",
+        "title": "Check permissions",
+        "content": [
+          "Simple kids' games rarely need contacts, location, or microphone. Read the Data Safety section too."
+        ]
+      },
+      {
+        "id": "try",
+        "title": "Try it first",
+        "content": [
+          "Play 10 to 15 minutes yourself, then play the first session together and agree on rules."
+        ]
+      },
+      {
+        "id": "example",
+        "title": "A family-friendly example",
+        "content": [
+          "**Milo Cat Adventure** is a 2D platformer rated 3+, simple to control, and playable offline. Still test it and supervise; a sturdy case and locked purchases help."
+        ]
+      },
+      {
+        "id": "checklist",
+        "title": "Quick checklist",
+        "content": [
+          "Before installing:"
+        ],
+        "bulletPoints": [
+          "Suitable age rating.",
+          "Reasonable ads.",
+          "Purchases locked.",
+          "No chat or chat can be disabled.",
+          "Sensible permissions.",
+          "Tested by a parent."
+        ]
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Are 3+ games always safe?",
+        "a": "Content suits all ages, but still check ads, purchases, and online features."
+      },
+      {
+        "q": "How do I stop kids buying items?",
+        "a": "Require authentication for purchases and keep payment methods off their account."
+      },
+      {
+        "q": "Are offline games safer?",
+        "a": "Generally, since there is no stranger chat, but still check content."
+      },
+      {
+        "q": "Should parents try games first?",
+        "a": "Yes, 10 to 15 minutes is usually enough."
+      }
+    ],
+    "coverImage": "/images/apps/milo-cat-adventure/screenshot-1.webp",
+    "author": "D Lucky X Editorial"
   }
 ];
