@@ -7,7 +7,7 @@ import { appTools } from "./tools-apps.ts";
 
 // Registry of free browser tools under /en/tools/. Pure data: the sitemap script reads it too.
 
-export type ToolCategory = "Calculators" | "Money" | "Text" | "Random" | "Time" | "Converters" | "Gaming" | "Education" | "Health" | "Images" | "Device tests" | "AI" | "Live data" | "PDF";
+export type ToolCategory = "Calculators" | "Money" | "Text" | "Random" | "Time" | "Converters" | "Gaming" | "Education" | "Health" | "Images" | "Device tests" | "AI" | "Live data" | "PDF" | "Media";
 
 export interface ToolMeta {
   slug: string;
@@ -23,7 +23,7 @@ export interface ToolMeta {
   app?: string; // apps slug
 }
 
-export const CATEGORY_ORDER: ToolCategory[] = ["PDF", "AI", "Live data", "Calculators", "Money", "Text", "Converters", "Time", "Random", "Education", "Health", "Images", "Gaming", "Device tests"];
+export const CATEGORY_ORDER: ToolCategory[] = ["PDF", "AI", "Media", "Live data", "Calculators", "Money", "Text", "Converters", "Time", "Random", "Education", "Health", "Images", "Gaming", "Device tests"];
 
 export const tools: ToolMeta[] = [
   {

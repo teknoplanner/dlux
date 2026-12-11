@@ -11,7 +11,7 @@ import {
   Calendar, CalendarDays, CalendarHeart, CircleHelp, Clock4, Dumbbell, EyeOff, Fingerprint, Fuel, HeartPulse, LetterText, Plug, Regex, Salad, Sheet, Weight, WholeWord,
   Gamepad2, ImagePlus, Languages, ListCollapse, Mail, MessageSquareText, Repeat2, SpellCheck, Youtube,
   Activity, ArrowLeftRight, Bitcoin, BookA, CloudSun, Wind,
-  Combine, FileImage, ImageDown, Scissors, Signature,
+  Combine, FileImage, ImageDown, Scissors, Signature, ScanText, Eraser, ScreenShare, MicVocal,
   type LucideIcon,
 } from "lucide-react";
 import { fieldClass } from "@/components/ui/form";
@@ -101,6 +101,10 @@ const ICONS: Record<string, LucideIcon> = {
   "split-pdf": Scissors,
   "jpg-to-pdf": FileImage,
   "pdf-to-jpg": ImageDown,
+  "image-to-text": ScanText,
+  "remove-background": Eraser,
+  "screen-recorder": ScreenShare,
+  "voice-recorder": MicVocal,
 };
 
 const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {

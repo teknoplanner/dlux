@@ -123,6 +123,10 @@ const W: Record<string, React.ComponentType> = {
   "split-pdf": dynamic(() => import("./pdf/SplitPdf")),
   "jpg-to-pdf": dynamic(() => import("./pdf/ImagesToPdf")),
   "pdf-to-jpg": dynamic(() => import("./pdf/PdfToImages")),
+  "image-to-text": dynamic(() => import("./pdf/ImageToText")),
+  "remove-background": dynamic(() => import("./pdf/BackgroundRemover")),
+  "screen-recorder": dynamic(() => import("./pdf/ScreenRecorder")),
+  "voice-recorder": dynamic(() => import("./pdf/VoiceRecorder")),
 };
 
 export const toolSlugsWithWidget = Object.keys(W);

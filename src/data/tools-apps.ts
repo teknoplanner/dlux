@@ -93,4 +93,88 @@ export const appTools: ToolMeta[] = [
     },
     faq: [PRIVATE, ["Why is the first page slow?", "The PDF engine loads once when you first use the tool. After that, pages convert quickly."], ["Can I convert only one page?", "All pages are converted, and you download just the ones you need."]],
   },
+  {
+    slug: "image-to-text",
+    name: "Image to Text (OCR)",
+    category: "Images",
+    title: "Image to Text Converter: Free OCR in 20 Languages",
+    description: "Copy text from photos, screenshots and scanned documents with free OCR. Supports English, Indonesian, Japanese, Chinese, Arabic and more. Runs on your device.",
+    intro: "Pull the text out of any picture: a screenshot, a photo of a page, a receipt or a sign. Then copy it or save it as a .txt file.",
+    steps: ["Choose an image, drop it, or paste a screenshot with Ctrl+V.", "Pick the language of the text.", "Copy the text or download it as .txt."],
+    about: {
+      heading: "Getting the most accurate text",
+      body: [
+        "OCR works best on sharp, evenly lit images where the text is straight. Crop away the edges, avoid shadows over the page and take the photo from directly above. Printed text reads far better than handwriting.",
+        "Choosing the right language matters: it tells the engine which letters and words to expect. For a page that mixes English and Indonesian, pick English + Indonesian.",
+      ],
+    },
+    faq: [
+      ["Is my image uploaded?", "No. The OCR engine downloads into your browser once and reads the image on your own device."],
+      ["Can it read handwriting?", "Neat block letters often work. Joined-up handwriting usually comes out with many mistakes."],
+      ["Can it read a PDF?", "Turn the PDF pages into images first with the PDF to JPG tool, then read them here."],
+    ],
+  },
+  {
+    slug: "remove-background",
+    name: "Background Remover",
+    category: "Images",
+    title: "Remove Background from Photo Free: AI, No Upload",
+    description: "Remove the background from portraits and selfies with AI that runs in your browser. Get a transparent PNG or a white, black or green background. No upload, no watermark.",
+    intro: "Cut yourself out of any photo in one step, for profile pictures, ID photos, thumbnails and designs.",
+    steps: ["Choose a photo.", "Wait while the AI separates the subject from the background.", "Pick a new background or keep it transparent, then download."],
+    about: {
+      heading: "Getting a clean cut-out",
+      body: [
+        "The tool uses MODNet, a small AI model trained on portraits, so it is at its best with people: selfies, profile pictures, ID and passport photos, and team photos. Hair edges come out soft and natural instead of jagged.",
+        "The model downloads once (about 7 MB) and your browser keeps it, so the next photos are quick. A subject that stands out clearly from the background gives the cleanest result. For products and objects, results vary.",
+      ],
+    },
+    faq: [
+      ["Is my photo uploaded?", "No. The AI model runs in your browser, on your own device. Your photo never leaves it."],
+      ["Is there a watermark or size limit?", "No watermark. The result keeps the full size of your original photo."],
+      ["Does it work for product photos?", "It is trained on people, so products and pets can come out with rough edges. Shoot them on a plain, contrasting background for the best chance."],
+    ],
+  },
+  {
+    slug: "screen-recorder",
+    name: "Screen Recorder",
+    category: "Media",
+    title: "Free Online Screen Recorder: Record Screen with Audio",
+    description: "Record your screen, a window or a browser tab with system sound and your microphone, right in the browser. No install, no watermark, no time limit. Download as video.",
+    intro: "Make a quick tutorial, record a bug, or save a video call, without installing anything.",
+    steps: ["Choose whether to include your microphone.", "Press Start and pick the screen, window or tab.", "Press Stop, watch it back and download the video."],
+    about: {
+      heading: "Tips for a good recording",
+      body: [
+        "To capture the sound of a video or a call, share a browser tab and tick Share tab audio. Recording a whole screen captures system sound only on some computers, mainly Windows with Chrome or Edge.",
+        "Close notifications and unrelated tabs before you start. The video is saved as MP4 or WebM depending on your browser; both play in modern players and upload fine to YouTube.",
+      ],
+    },
+    faq: [
+      ["Does it work on phones?", "No. Mobile browsers do not allow web pages to record the screen. Use the screen recorder built into Android or iPhone instead."],
+      ["Is there a time limit or watermark?", "Neither. Long recordings only need enough free memory on your computer."],
+      ["Is the video uploaded?", "No. It is recorded and kept on your device until you download it."],
+    ],
+  },
+  {
+    slug: "voice-recorder",
+    name: "Voice Recorder",
+    category: "Media",
+    title: "Online Voice Recorder: Record Audio Free in Browser",
+    description: "Record your voice with the microphone in your browser, pause and resume, play it back and download the audio. Free, no sign-up, works on phones and computers.",
+    intro: "Record a voice note, a podcast take, a song idea or a lecture, and download it in one tap.",
+    steps: ["Press Start recording and allow the microphone.", "Pause and resume as needed.", "Stop to save it, then play it back or download."],
+    about: {
+      heading: "Better sound in a minute",
+      body: [
+        "Keep the microphone about a hand’s width from your mouth and slightly to the side to avoid pops. A small room with soft furniture sounds far better than a bare, echoing one.",
+        "The waveform shows that you are being picked up. If it barely moves, move closer; if it hits the top and bottom all the time, move back a little.",
+      ],
+    },
+    faq: [
+      ["What format is the file?", "M4A on iPhone and Safari, WebM on most other browsers. Both play on phones and in common players."],
+      ["Are my recordings stored online?", "No. They stay in this browser tab on your device until you download them."],
+      ["Can I record a long lecture?", "Yes. Keep the tab open and the screen awake; there is no time limit."],
+    ],
+  },
 ];
