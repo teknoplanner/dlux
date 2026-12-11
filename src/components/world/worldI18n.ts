@@ -72,7 +72,7 @@ export const WORLD_STRINGS = {
       tips: [
         "Sprint lewati jembatan batu dengan menahan [SHIFT] di keyboard atau tombol [SPRINT] di layar HP!",
         "Tendang bola sepak raksasa di Beach Stadium ke dalam gawang untuk cetak GOAL spektakuler!",
-        "Masuklah langsung ke laut—Milo otomatis berenang mulus melintasi terumbu karang!",
+        "Masuklah langsung ke laut, Milo otomatis berenang mulus melintasi terumbu karang!",
         "Tekan [M] kapan saja untuk membuka Peta & Fast Travel ke pulau mana pun yang sudah ditemukan!",
         "Temui warga pulau seperti Mang Ujang di kios buah dan Pak Mamat di dermaga pancing!",
         "Temukan seluruh 30 Koin Emas tersembunyi di kepulauan untuk jadi Juara Kepulauan!",
@@ -197,7 +197,7 @@ export const WORLD_STRINGS = {
       tips: [
         "Sprint across stone bridges by holding [SHIFT] on keyboard or tapping [SPRINT] on mobile!",
         "Kick the giant soccer ball at Beach Stadium into the net to score a spectacular GOAL!",
-        "Walk straight into the ocean—Milo will automatically swim smoothly across the reefs!",
+        "Walk straight into the ocean, Milo will automatically swim smoothly across the reefs!",
         "Press [M] anytime to open your Map & Fast Travel to any discovered island instantly!",
         "Meet island villagers like Mang Ujang at the fruit stall and Pak Mamat at the fishing dock!",
         "Find all 30 hidden Gold Tokens scattered across the archipelago to become the Champion!",
@@ -473,7 +473,7 @@ export const BILINGUAL_NPCS: Record<
       ],
       en: [
         "The sea breeze is glorious today! The swell is bringing schools of reef fish close to shore.",
-        "Watch your footing on the wet rocks, Milo. If you slip, no worries—you're a natural swimmer!",
+        "Watch your footing on the wet rocks, Milo. If you slip, no worries, you're a natural swimmer!",
       ],
     },
   },

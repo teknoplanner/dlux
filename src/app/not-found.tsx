@@ -11,7 +11,7 @@ export default function NotFound() {
         </div>
 
         <div className="space-y-2">
-          <span className="font-mono text-xs uppercase tracking-widest text-emerald-700 font-bold bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+          <span className="font-mono text-xs text-emerald-700 font-bold bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
             ERROR 404
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold font-display text-slate-900 pt-2">

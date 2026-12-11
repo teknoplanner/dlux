@@ -108,7 +108,7 @@ export function ArticleList({ items, lang }: { items: CardArticle[]; lang: "id" 
             setPage(1);
           }}
           placeholder={t.ph}
-          className="w-full min-h-[44px] rounded-lg border border-slate-300 bg-white px-4 text-base text-slate-900 placeholder:text-slate-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-700"
+          className="w-full min-h-[46px] rounded-xl border border-slate-300 bg-white px-3.5 text-base text-slate-900 shadow-sm transition-colors hover:border-slate-400 focus:outline-none focus:border-emerald-600 focus:ring-4 focus:ring-emerald-600/15 placeholder:text-slate-500"
         />
         <p className="mt-2 text-sm text-slate-700" aria-live="polite">
           {matches.length} {t.found}

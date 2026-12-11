@@ -50,7 +50,7 @@ export const StickmanPenaltyPrivacyContent: React.FC<StickmanPenaltyPrivacyConte
         </p>
 
         <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-          <p className="text-xs font-bold text-slate-900 uppercase tracking-wider">
+          <p className="text-xs font-bold text-slate-900">
             Link to the privacy policy of third-party service providers used by the Application:
           </p>
           <div className="flex flex-wrap gap-4 pt-1">

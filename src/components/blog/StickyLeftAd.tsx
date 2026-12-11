@@ -86,7 +86,7 @@ export function StickyLeftAd() {
       aria-label="Iklan Sponsor"
     >
       <div className="sticky top-24 w-[160px] overflow-hidden">
-        <span className="block text-[10px] text-slate-400 font-medium uppercase tracking-wider text-center mb-1">
+        <span className="block text-[10px] text-slate-400 font-medium text-center mb-1">
           Sponsor
         </span>
         <div className="min-h-[250px] w-full flex justify-center">

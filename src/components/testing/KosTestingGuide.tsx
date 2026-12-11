@@ -272,7 +272,7 @@ const COPY = {
       },
       {
         title: "You Prefer Waiting for Full Public Launch",
-        body: "If you'd rather play only once public launch arrives, there's zero pressure — you can wait for the full release.",
+        body: "If you'd rather play only once public launch arrives, there's zero pressure, you can wait for the full release.",
       },
     ],
     faqHeading: "Frequently Asked Questions",
@@ -600,7 +600,7 @@ export function KosTestingGuide() {
             {/* Join Card */}
             <div className="bg-white border border-emerald-200 rounded-2xl p-6 shadow-sm space-y-5">
               <div className="space-y-2">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold uppercase tracking-wider">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold">
                   <ThumbsUp className="w-3.5 h-3.5" />
                   {t.joinBadge}
                 </span>
@@ -631,7 +631,7 @@ export function KosTestingGuide() {
             {/* Skip / Honest Considerations Card */}
             <div className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-5">
               <div className="space-y-2">
-                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200 text-slate-700 text-[11px] font-bold uppercase tracking-wider">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 border border-slate-200 text-slate-700 text-[11px] font-bold">
                   <ThumbsDown className="w-3.5 h-3.5" />
                   {t.skipBadge}
                 </span>

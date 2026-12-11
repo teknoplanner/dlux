@@ -178,7 +178,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "content": [
           "Piloting high-APM assassins like Ling taxes visual acuity and mechanical motor reflexes. Grinding high-stress ranked matches without breaks often leads to fatigue-induced losing streaks.",
           "To recharge cognitive agility between intense competitive sessions, explore D Lucky X's roster of delightful, offline Android titles:",
-          "Test your spot-kick timing in Stickman Penalty Rush or unwind with casual fruit-combining puzzles in Fruity Merge 3D. Lightweight, polished, and fully offline—the ultimate downtime companion for mobile gamers."
+          "Test your spot-kick timing in Stickman Penalty Rush or unwind with casual fruit-combining puzzles in Fruity Merge 3D. Lightweight, polished, and fully offline, the ultimate downtime companion for mobile gamers."
         ]
       }
     ],
@@ -2185,7 +2185,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "fanny cable navigation tips"
     ],
     "readTimeEn": "11 min read",
-    "englishSummary": "A comprehensive instructional breakdown of Fanny's mobility mechanics—debunking freestyle myths, detailing dual-cable hallway drills, managing energy without blue buff, and optimizing semi-tank itemization.",
+    "englishSummary": "A comprehensive instructional breakdown of Fanny's mobility mechanics, debunking freestyle myths, detailing dual-cable hallway drills, managing energy without blue buff, and optimizing semi-tank itemization.",
     "sectionsEn": [
       {
         "id": "mitos-fanny",
@@ -5966,7 +5966,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Leveraging invulnerability frames (iframes) with Thorned Rose",
         "content": [
           "Skill 2 **Thorned Rose** serves as both an offensive triangular strike and an elite defensive tool. During its cast animation, Lancelot enters an untargetable invulnerability state.",
-          "Veteran pilots hold Thorned Rose to negate high-impact enemy ultimates—such as Aldous charges or Cyclops locks—in split-second timing windows."
+          "Veteran pilots hold Thorned Rose to negate high-impact enemy ultimates, such as Aldous charges or Cyclops locks, in split-second timing windows."
         ]
       },
       {
@@ -9491,7 +9491,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "id": "rotasi-fast-jungle",
         "title": "Rute fast farming: amankan level 4 sebelum kontes Turtle",
         "content": [
-          "Berkat ledakan retakan gandanya, Nolan adalah salah satu jungler dengan kecepatan membersihkan monster jungle paling cepat di Mobile Legends. Mulailah dari buff ungu, bersihkan monster kecil terdekat, ambil buff merah, dan Anda sudah mencapai level 4 pada menit **1:15**—jauh sebelum Turtle pertama muncul, memberi Anda keunggulan level mutlak saat melakukan gank pertama."
+          "Berkat ledakan retakan gandanya, Nolan adalah salah satu jungler dengan kecepatan membersihkan monster jungle paling cepat di Mobile Legends. Mulailah dari buff ungu, bersihkan monster kecil terdekat, ambil buff merah, dan Anda sudah mencapai level 4 pada menit **1:15**, jauh sebelum Turtle pertama muncul, memberi Anda keunggulan level mutlak saat melakukan gank pertama."
         ]
       },
       {
@@ -9554,7 +9554,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "best nolan assassin build"
     ],
     "readTimeEn": "11 min read",
-    "englishSummary": "A comprehensive guide on Nolan's spatial combat loop—maximizing intersecting dimensional rift explosions, leveraging built-in Purify cleanses on The Dimension Breaker, and executing accelerated jungle clearing paths.",
+    "englishSummary": "A comprehensive guide on Nolan's spatial combat loop, maximizing intersecting dimensional rift explosions, leveraging built-in Purify cleanses on The Dimension Breaker, and executing accelerated jungle clearing paths.",
     "sectionsEn": [
       {
         "id": "konsep-retakan",
@@ -9589,7 +9589,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "id": "rotasi-fast-jungle",
         "title": "Fast-jungle rotation: Securing Level 4 before initial Turtle pits",
         "content": [
-          "Thanks to multi-rift clear speeds, Nolan clears jungle quadrants rapidly. Pathing through purple buff, adjacent small camps, and red buff achieves Level 4 by **1:15**—well ahead of initial Turtle spawns."
+          "Thanks to multi-rift clear speeds, Nolan clears jungle quadrants rapidly. Pathing through purple buff, adjacent small camps, and red buff achieves Level 4 by **1:15**, well ahead of initial Turtle spawns."
         ]
       },
       {
@@ -14418,7 +14418,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "battle mirror image positioning claude"
     ],
     "readTimeEn": "11 min read",
-    "englishSummary": "A masterclass on Claude's stack management ecosystem—maintaining ten Art of Thievery charges via jungle creep pathing, executing Vengeance Blazing Duet dives, and operating split-push map pressure.",
+    "englishSummary": "A masterclass on Claude's stack management ecosystem, maintaining ten Art of Thievery charges via jungle creep pathing, executing Vengeance Blazing Duet dives, and operating split-push map pressure.",
     "sectionsEn": [
       {
         "id": "jiwa-claude",
@@ -14814,7 +14814,7 @@ export const publishedGamingArticles: ArticleItem[] = [
     "faqEn": [
       {
         "q": "Can non-VIP players construct winning layered outfits?",
-        "a": "Absolutely. The vast majority of versatile layering staples—including trench coats, ruffled skirts, and knit sweaters—are located in the free dressing room."
+        "a": "Absolutely. The vast majority of versatile layering staples, including trench coats, ruffled skirts, and knit sweaters, are located in the free dressing room."
       },
       {
         "q": "How do you achieve identical color matching across separate items?",
@@ -14943,7 +14943,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Advanced recessed illumination and hidden ambient glow tech",
         "content": [
           "Modern architecture avoids raw coal wall torches that emit harsh black soot particle trails.",
-          "Conceal high-output illumination sources—such as Sea Lanterns, Glowstone, or Froglights—beneath floor carpet runners, behind canvas artwork, or within potted indoor plant basins. Chambers remain securely lit (Light Level > 0) while maintaining clean architectural surfaces."
+          "Conceal high-output illumination sources, such as Sea Lanterns, Glowstone, or Froglights, beneath floor carpet runners, behind canvas artwork, or within potted indoor plant basins. Chambers remain securely lit (Light Level > 0) while maintaining clean architectural surfaces."
         ],
         "tipBox": {
           "title": "Wall-Mounted Redstone Switches",
@@ -19264,7 +19264,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "True damage berbasis persentase HP: mimpi buruk para tank",
         "content": [
           "Di meta kompetitif di mana hero tank berdarah tebal seperti Fredrinn, Barats, Hylos, dan Belerick mendominasi Land of Dawn, Karrie adalah jawaban mutlak untuk merontokkan pertahanan mereka. Rahasianya terletak pada pasif **Lightwheel Mark**.",
-          "Setiap kali Karrie mendaratkan 5 serangan pada target yang sama, tanda roda cahaya akan pecah dan menghasilkan **True Damage setara 6% hingga 8% dari maksimal HP musuh**. Karena bertipe True Damage, serangan ini mengabaikan semua jenis armor fisik maupun magic defense—semakin tebal darah musuh, semakin perih damage yang mereka terima."
+          "Setiap kali Karrie mendaratkan 5 serangan pada target yang sama, tanda roda cahaya akan pecah dan menghasilkan **True Damage setara 6% hingga 8% dari maksimal HP musuh**. Karena bertipe True Damage, serangan ini mengabaikan semua jenis armor fisik maupun magic defense, semakin tebal darah musuh, semakin perih damage yang mereka terima."
         ]
       },
       {
@@ -24640,7 +24640,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Capitalizing on Aurora Borealis, Blizzards, and Fog weather events",
         "content": [
           "Select apex predators exclusively feed during dedicated atmospheric events. The crowning event is the Aurora Borealis, which sextuples Mythic spawn tables for ten minutes across the server.",
-          "Stockpile premium bait—such as Truffle Worms or Squid Tentacles—to deploy exclusively as soon as the sky glows with Aurora hues."
+          "Stockpile premium bait, such as Truffle Worms or Squid Tentacles, to deploy exclusively as soon as the sky glows with Aurora hues."
         ]
       },
       {
@@ -26398,7 +26398,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "id": "raid-mechanics-en",
         "title": "Understanding raid wave mechanics and modern Bad Omen triggers",
         "content": [
-          "The Totem of Undying represents the ultimate insurance asset across Hardcore and Survival worlds, pulling avatars back from fatal death thresholds. Evokers—the robed sorcerers spawning in late raid waves or rare Woodland Mansions—stand as the exclusive source of Totem drops.",
+          "The Totem of Undying represents the ultimate insurance asset across Hardcore and Survival worlds, pulling avatars back from fatal death thresholds. Evokers, the robed sorcerers spawning in late raid waves or rare Woodland Mansions, stand as the exclusive source of Totem drops.",
           "Modern releases trigger raids via Ominous Bottles (tiered levels 1 through 5) dropped by flagged Pillager Captains. Consuming this bottled draught within proximity of a verified village activates the crimson raid assault gauge atop your HUD."
         ],
         "bulletPoints": [
@@ -27172,7 +27172,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Kenapa teks bisa tetap tajam meski file dikompres drastis?",
         "content": [
           "Di dalam file PDF, ada dua tipe konten: teks berbasis font vektor dan gambar hasil scan (raster). Teks vektor memiliki ukuran file yang sangat kecil dan tidak pernah kehilangan ketajaman meski diperbesar ribuan kali.",
-          "Penyebab utama file PDF membengkak hingga puluhan megabita adalah foto scan halaman dokumen dengan resolusi kamera 48 MP atau 108 MP yang belum dioptimalkan. Kompresor PDF lokal yang cerdas tidak merusak teks, melainkan melakukan kalkulasi ulang pada kerapatan gambar (downsampling) ke angka optimal sekitar 150 DPI—resolusi yang sangat tajam di layar dan cetak kertas, namun berukuran sangat ringan."
+          "Penyebab utama file PDF membengkak hingga puluhan megabita adalah foto scan halaman dokumen dengan resolusi kamera 48 MP atau 108 MP yang belum dioptimalkan. Kompresor PDF lokal yang cerdas tidak merusak teks, melainkan melakukan kalkulasi ulang pada kerapatan gambar (downsampling) ke angka optimal sekitar 150 DPI, resolusi yang sangat tajam di layar dan cetak kertas, namun berukuran sangat ringan."
         ]
       },
       {
@@ -27265,7 +27265,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Why vector text retains pristine sharpness during compression",
         "content": [
           "PDF containers house two primary asset classes: font-based vector strings and rasterized camera captures. Vector characters occupy minimal memory and retain infinite edge clarity regardless of zoom ratio.",
-          "Bloated multi-megabyte PDFs originate from unfiltered high-megapixel mobile camera photos. Competent local PDF compressors avoid rasterizing text, intelligently downsampling background imagery to 150 DPI—an industry sweet spot delivering sharp display rendering and paper printing at fractional file weights."
+          "Bloated multi-megabyte PDFs originate from unfiltered high-megapixel mobile camera photos. Competent local PDF compressors avoid rasterizing text, intelligently downsampling background imagery to 150 DPI, an industry sweet spot delivering sharp display rendering and paper printing at fractional file weights."
         ]
       },
       {
@@ -27781,7 +27781,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "maintain stable 60 fps mobile gaming"
     ],
     "readTimeEn": "10 min read",
-    "englishSummary": "An in-depth analysis of hardware thermal dissipation bottlenecks in modern mobile gaming—explaining emergency CPU clock reductions, automated AMOLED brightness throttling, and the mechanics of semiconductor Peltier coolers.",
+    "englishSummary": "An in-depth analysis of hardware thermal dissipation bottlenecks in modern mobile gaming, explaining emergency CPU clock reductions, automated AMOLED brightness throttling, and the mechanics of semiconductor Peltier coolers.",
     "sectionsEn": [
       {
         "id": "gejala-panas",
@@ -27965,7 +27965,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "scan diplomas on mobile"
     ],
     "readTimeEn": "8 min read",
-    "englishSummary": "A practical guide to mobile document capture techniques—eliminating harsh casting shadows, correcting wide-angle optical warping, and combining image sequences into standardized PDF dossiers entirely offline.",
+    "englishSummary": "A practical guide to mobile document capture techniques, eliminating harsh casting shadows, correcting wide-angle optical warping, and combining image sequences into standardized PDF dossiers entirely offline.",
     "sectionsEn": [
       {
         "id": "masalah-foto-hp",
@@ -28268,7 +28268,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         ],
         "tipBox": {
           "title": "Latensi standar vs gaming",
-          "text": "TWS musik biasa memiliki latensi sekitar 150 hingga 250 milidetik—tidak masalah untuk menonton video karena video bisa disinkronkan otomatis, tetapi sangat mengganggu untuk game interaktif yang membutuhkan respon instan.",
+          "text": "TWS musik biasa memiliki latensi sekitar 150 hingga 250 milidetik, tidak masalah untuk menonton video karena video bisa disinkronkan otomatis, tetapi sangat mengganggu untuk game interaktif yang membutuhkan respon instan.",
           "type": "warning"
         }
       },
@@ -28330,7 +28330,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "bluetooth gaming audio codecs"
     ],
     "readTimeEn": "9 min read",
-    "englishSummary": "An exploration of Bluetooth transmission architectures—dissecting encoding latencies, radio packet buffering, and how dedicated sub-45ms gaming mode earbuds eliminate audio-visual desynchronization.",
+    "englishSummary": "An exploration of Bluetooth transmission architectures, dissecting encoding latencies, radio packet buffering, and how dedicated sub-45ms gaming mode earbuds eliminate audio-visual desynchronization.",
     "sectionsEn": [
       {
         "id": "frustrasi-delay",
@@ -28354,7 +28354,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         ],
         "tipBox": {
           "title": "Standard vs gaming latency",
-          "text": "Consumer earbuds operate around 150 to 250 milliseconds of latency—acceptable for video playback with software delay compensation, but detrimental for interactive gaming.",
+          "text": "Consumer earbuds operate around 150 to 250 milliseconds of latency, acceptable for video playback with software delay compensation, but detrimental for interactive gaming.",
           "type": "warning"
         }
       },
@@ -28470,7 +28470,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Latihan kalibrasi lengkungan swipe di Stickman Penalty Rush",
         "content": [
           "Untuk melatih memori otot (muscle memory) dalam mengukur seberapa jauh jari harus digeser untuk menghasilkan tembakan lengkung yang akurat, Anda bisa memanfaatkan **Stickman Penalty Rush**.",
-          "Di dalam game ini, sudut tendangan bebas ditentukan murni oleh kecepatan dan lengkungan gesekan jari Anda di atas layar. Game ini menjadi arena latihan yang sempurna untuk memastikan setelan pointer speed Anda sudah pas—tidak terlalu lambat dan tidak terlalu sensitif."
+          "Di dalam game ini, sudut tendangan bebas ditentukan murni oleh kecepatan dan lengkungan gesekan jari Anda di atas layar. Game ini menjadi arena latihan yang sempurna untuk memastikan setelan pointer speed Anda sudah pas, tidak terlalu lambat dan tidak terlalu sensitif."
         ],
         "tipBox": {
           "title": "Uji coba bertahap",
@@ -28687,7 +28687,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "connect physical controller to phone"
     ],
     "readTimeEn": "10 min read",
-    "englishSummary": "A comprehensive comparative breakdown evaluating direct USB Type-C handheld phone controllers versus universal Bluetooth wireless gamepads—scrutinizing input latency benchmarks, pass-through charging, and Hall Effect analog hardware.",
+    "englishSummary": "A comprehensive comparative breakdown evaluating direct USB Type-C handheld phone controllers versus universal Bluetooth wireless gamepads, scrutinizing input latency benchmarks, pass-through charging, and Hall Effect analog hardware.",
     "sectionsEn": [
       {
         "id": "sensasi-konsol",
@@ -28874,7 +28874,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "best educational tablet for preschoolers"
     ],
     "readTimeEn": "10 min read",
-    "englishSummary": "A comprehensive guide for parents on configuring secure, ad-free mobile hardware environments for young children—covering billing authorization locks, native screen-time restrictions, and offline pedagogical applications.",
+    "englishSummary": "A comprehensive guide for parents on configuring secure, ad-free mobile hardware environments for young children, covering billing authorization locks, native screen-time restrictions, and offline pedagogical applications.",
     "sectionsEn": [
       {
         "id": "dilema-gawai",
@@ -29207,7 +29207,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "stress free mental math arithmetic"
     ],
     "readTimeEn": "10 min read",
-    "englishSummary": "A guide for parents addressing juvenile math anxiety—unpacking psychological working-memory paralysis, reforming speed-obsessed grading cultures, and deploying gamified RPG battle arithmetic.",
+    "englishSummary": "A guide for parents addressing juvenile math anxiety, unpacking psychological working-memory paralysis, reforming speed-obsessed grading cultures, and deploying gamified RPG battle arithmetic.",
     "sectionsEn": [
       {
         "id": "gejala-kecemasan",
@@ -29222,7 +29222,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Step 1: Shift away from speed metrics toward conceptual understanding",
         "content": [
           "Conventional instruction often emphasizes speed: rapid responders receive praise, while reflective processors feel inadequate.",
-          "Reframe practice toward visual discovery. Normalize calculation missteps as natural data checkpoints. Ground concepts in tactile analogies—sharing fruit wedges or sorting coins—prior to abstract equations."
+          "Reframe practice toward visual discovery. Normalize calculation missteps as natural data checkpoints. Ground concepts in tactile analogies, sharing fruit wedges or sorting coins, prior to abstract equations."
         ]
       },
       {
@@ -29587,7 +29587,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "rugged kids educational tablet bumper"
     ],
     "readTimeEn": "9 min read",
-    "englishSummary": "A comparative materials breakdown evaluating high-density Ethylene-Vinyl Acetate (EVA) foam versus standard thin silicone covers—testing kinetic shock absorption, multi-angle handle kickstands, and drop survivability.",
+    "englishSummary": "A comparative materials breakdown evaluating high-density Ethylene-Vinyl Acetate (EVA) foam versus standard thin silicone covers, testing kinetic shock absorption, multi-angle handle kickstands, and drop survivability.",
     "sectionsEn": [
       {
         "id": "insiden-jatuh",
@@ -29757,7 +29757,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "stimulate memory and focus in elderly"
     ],
     "readTimeEn": "9 min read",
-    "englishSummary": "An exploration of cross-generational digital play—demonstrating how visual card-matching memory mechanics stimulate synaptic neuroplasticity in developing children and preserve hippocampal recall in aging adults.",
+    "englishSummary": "An exploration of cross-generational digital play, demonstrating how visual card-matching memory mechanics stimulate synaptic neuroplasticity in developing children and preserve hippocampal recall in aging adults.",
     "sectionsEn": [
       {
         "id": "interaksi-keluarga",
@@ -29933,7 +29933,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "realistic monthly budgeting young professionals"
     ],
     "readTimeEn": "10 min read",
-    "englishSummary": "A pragmatic financial blueprint for entry-level workers and minimum-wage earners—modeling 50-30-20 salary allocations, analyzing micro-friction tracking dropouts, and enforcing automated savings boundaries.",
+    "englishSummary": "A pragmatic financial blueprint for entry-level workers and minimum-wage earners, modeling 50-30-20 salary allocations, analyzing micro-friction tracking dropouts, and enforcing automated savings boundaries.",
     "sectionsEn": [
       {
         "id": "realita-umr",
@@ -30039,7 +30039,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Bukan pengeluaran besar yang membuat bangkrut, melainkan kebocoran kecil",
         "content": [
           "Ketika ditanya mengapa gaji cepat habis, banyak orang membayangkan pembelian besar seperti ganti smartphone baru atau liburan mahal. Namun bagi sebagian besar orang, masalah keuangan yang sebenarnya justru berasal dari **bocor halus (micro-spending leaks)**.",
-          "Bocor halus adalah pengeluaran bernominal kecil—antara Rp5.000 hingga Rp35.000—yang terasa remeh saat dikeluarkan sehingga tidak pernah dipikirkan ulang. Namun karena terjadi berulang kali setiap hari, di akhir bulan totalnya bisa membengkak hingga Rp700.000 sampai Rp1.500.000 tanpa meninggalkan jejak aset apa pun."
+          "Bocor halus adalah pengeluaran bernominal kecil, antara Rp5.000 hingga Rp35.000, yang terasa remeh saat dikeluarkan sehingga tidak pernah dipikirkan ulang. Namun karena terjadi berulang kali setiap hari, di akhir bulan totalnya bisa membengkak hingga Rp700.000 sampai Rp1.500.000 tanpa meninggalkan jejak aset apa pun."
         ]
       },
       {
@@ -30116,14 +30116,14 @@ export const publishedGamingArticles: ArticleItem[] = [
       "evaluating unnecessary daily expenses"
     ],
     "readTimeEn": "10 min read",
-    "englishSummary": "A diagnostic financial audit isolating recurring micro-spending leaks—identifying banking transit fees, zombie SaaS renewals, and delivery app surcharges, backed by friction-free tracking methods.",
+    "englishSummary": "A diagnostic financial audit isolating recurring micro-spending leaks, identifying banking transit fees, zombie SaaS renewals, and delivery app surcharges, backed by friction-free tracking methods.",
     "sectionsEn": [
       {
         "id": "fenomena-bocor",
         "title": "Major splurges don't drain wealth; silent micro-leaks do",
         "content": [
           "When wondering where monthly earnings vanished, people often recall major purchases: luxury smartphones or lavish weekend getaways. Yet for most individuals, financial drain stems from **micro-spending leaks**.",
-          "Micro-leaks are small purchases—ranging from $0.50 to $3.00—that feel trivial when spent, prompting zero reflection. Yet occurring multiple times daily, these outlays accumulate to hundreds of dollars monthly without creating assets."
+          "Micro-leaks are small purchases, ranging from $0.50 to $3.00, that feel trivial when spent, prompting zero reflection. Yet occurring multiple times daily, these outlays accumulate to hundreds of dollars monthly without creating assets."
         ]
       },
       {
@@ -30219,7 +30219,7 @@ export const publishedGamingArticles: ArticleItem[] = [
         "title": "Daya tarik karakter suara unik dalam video pendek dan game",
         "content": [
           "Dalam pembuatan konten video pendek di TikTok, Reels, YouTube Shorts, maupun pengembangan game indie, audio memegang peranan separuh dari kesuksesan video. Narasi dengan suara asli yang datar sering kali cepat dilewati penonton.",
-          "Menggunakan suara karakter yang khas—seperti suara robot futuristik, monster raksasa bersuara berat, atau alien lucu—membuat konten langsung mencuri perhatian penonton di 3 detik pertama. Kabar baiknya, Anda tidak memerlukan mikrofon studio rekaman jutaan rupiah untuk menghasilkan audio karakter berkualitas."
+          "Menggunakan suara karakter yang khas, seperti suara robot futuristik, monster raksasa bersuara berat, atau alien lucu, membuat konten langsung mencuri perhatian penonton di 3 detik pertama. Kabar baiknya, Anda tidak memerlukan mikrofon studio rekaman jutaan rupiah untuk menghasilkan audio karakter berkualitas."
         ]
       },
       {
@@ -30295,14 +30295,14 @@ export const publishedGamingArticles: ArticleItem[] = [
       "offline digital audio editor phone"
     ],
     "readTimeEn": "9 min read",
-    "englishSummary": "A production guide for mobile content creators—explaining DIY acoustic baffling, microphone positioning, and real-time DSP modulation across robotic, monster, and spatial vocal effects.",
+    "englishSummary": "A production guide for mobile content creators, explaining DIY acoustic baffling, microphone positioning, and real-time DSP modulation across robotic, monster, and spatial vocal effects.",
     "sectionsEn": [
       {
         "id": "tren-konten",
         "title": "The creative power of distinctive voice acting in short videos",
         "content": [
           "In short-form video creation across TikTok, Reels, YouTube Shorts, and indie game development, audio accounts for half of viewer engagement. Generic flat narration often results in swift viewer drop-off.",
-          "Deploying memorable character voices—futuristic droids, deep monster antagonists, or quirky extraterrestrials—commands immediate audience attention within the opening three seconds. Achieving studio-grade character audio no longer requires high-cost condenser microphone hardware."
+          "Deploying memorable character voices, futuristic droids, deep monster antagonists, or quirky extraterrestrials, commands immediate audience attention within the opening three seconds. Achieving studio-grade character audio no longer requires high-cost condenser microphone hardware."
         ]
       },
       {
@@ -30467,7 +30467,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "gaming audio editor mobile"
     ],
     "readTimeEn": "9 min read",
-    "englishSummary": "A post-production guide for gaming content creators—analyzing punchline anticipation cadences, volume ducking balance, and crafting proprietary sound effects on mobile hardware.",
+    "englishSummary": "A post-production guide for gaming content creators, analyzing punchline anticipation cadences, volume ducking balance, and crafting proprietary sound effects on mobile hardware.",
     "sectionsEn": [
       {
         "id": "rahasia-komedi",
@@ -30635,7 +30635,7 @@ export const publishedGamingArticles: ArticleItem[] = [
       "casual offline mobile platformer"
     ],
     "readTimeEn": "9 min read",
-    "englishSummary": "An analytical critique of platformer mechanics—evaluating kinetic responsiveness, rapid-retry feedback psychology, and the cosmic retro charm of Milo Cat: Alien Adventure.",
+    "englishSummary": "An analytical critique of platformer mechanics, evaluating kinetic responsiveness, rapid-retry feedback psychology, and the cosmic retro charm of Milo Cat: Alien Adventure.",
     "sectionsEn": [
       {
         "id": "pesona-retro",

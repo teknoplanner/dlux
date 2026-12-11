@@ -96,7 +96,7 @@ export const kucingAturDuitArticles: ArticleItem[] = [
         title: "1. Why Salaries Vanish Mid-Month",
         content: [
           "Many young professionals experience the mid-month financial pinch: days after payday, accounts mysteriously deplete without clear recollection.",
-          "The culprit is rarely headline bills, but rather untracked micro-expenses—afternoon lattes, impulse food delivery fees, and subscription creep that cumulatively drain household savings."
+          "The culprit is rarely headline bills, but rather untracked micro-expenses, afternoon lattes, impulse food delivery fees, and subscription creep that cumulatively drain household savings."
         ],
         tipBox: {
           title: "Financial Fact",
@@ -307,11 +307,11 @@ export const kucingAturDuitArticles: ArticleItem[] = [
         id: "apa-itu-latte-factor",
         title: "1. Apa Sebenarnya 'Latte Factor' Itu?",
         content: [
-          "Istilah 'Latte Factor' pertama kali dipopulerkan oleh penasihat keuangan David Bach. Istilah ini merujuk pada pengeluaran-pengeluaran receh yang tampak sepele—seperti secangkir kopi susu kekinian, rokok, biaya parkir liar, atau biaya admin transfer antarbank—namun jika dikalikan 365 hari menghasilkan angka yang mengejutkan.",
+          "Istilah 'Latte Factor' pertama kali dipopulerkan oleh penasihat keuangan David Bach. Istilah ini merujuk pada pengeluaran-pengeluaran receh yang tampak sepele, seperti secangkir kopi susu kekinian, rokok, biaya parkir liar, atau biaya admin transfer antarbank, namun jika dikalikan 365 hari menghasilkan angka yang mengejutkan.",
           "Contoh perhitungan nyata:",
           "Kopi susu kekinian: Rp25.000 / hari x 30 hari = Rp750.000 / bulan = Rp9.000.000 / tahun!",
           "Biaya pesan antar makanan: Rp15.000 / hari x 20 hari kerja = Rp300.000 / bulan = Rp3.600.000 / tahun.",
-          "Hanya dari dua kebiasaan kecil di atas, uang lebih dari Rp12.000.000 melayang begitu saja dalam setahun—cukup untuk membeli tiket liburan atau mengisi dana darurat Anda."
+          "Hanya dari dua kebiasaan kecil di atas, uang lebih dari Rp12.000.000 melayang begitu saja dalam setahun, cukup untuk membeli tiket liburan atau mengisi dana darurat Anda."
         ]
       },
       {
@@ -374,7 +374,7 @@ export const kucingAturDuitArticles: ArticleItem[] = [
         id: "the-reality-of-the-latte-factor",
         title: "1. The Deceptive Math of the 'Latte Factor'",
         content: [
-          "Coined by financial author David Bach, the 'Latte Factor' refers to minor, habitual outlays—specialty lattes, delivery convenience surcharges, unused digital subscriptions—that seem inconsequential in isolation.",
+          "Coined by financial author David Bach, the 'Latte Factor' refers to minor, habitual outlays, specialty lattes, delivery convenience surcharges, unused digital subscriptions, that seem inconsequential in isolation.",
           "The compounding math tells a sobering story: a $4 artisanal drink per workday equates to nearly $1,000 annually. Paired with meal delivery delivery markups, over $2,500 vanishes silently each year."
         ]
       },
@@ -402,7 +402,7 @@ export const kucingAturDuitArticles: ArticleItem[] = [
     faqEn: [
       {
         q: "Does eliminating the Latte Factor mean depriving oneself of joy?",
-        a: "No. The goal is intentional alignment—budgeting for treats consciously rather than leaking funds unconsciously."
+        a: "No. The goal is intentional alignment, budgeting for treats consciously rather than leaking funds unconsciously."
       },
       {
         q: "How fast is logging a small transaction?",
@@ -441,7 +441,7 @@ export const kucingAturDuitArticles: ArticleItem[] = [
         title: "1. Sisi Gelap Aplikasi Keuangan Berbasis Cloud",
         content: [
           "Banyak aplikasi finansial modern yang menawarkan sinkronisasi otomatis dengan meminta kredensial login internet banking, nomor kartu kredit, atau izin membaca seluruh SMS perbankan di ponsel Anda.",
-          "Apa yang sering kali tidak disadari pengguna adalah bahwa data transaksi Anda—tempat Anda berbelanja, berapa sisa saldo Anda, hingga gaji bulanan Anda—disimpan di server cloud milik perusahaan yang rentan diretas.",
+          "Apa yang sering kali tidak disadari pengguna adalah bahwa data transaksi Anda, tempat Anda berbelanja, berapa sisa saldo Anda, hingga gaji bulanan Anda, disimpan di server cloud milik perusahaan yang rentan diretas.",
           "Lebih parah lagi, beberapa pengembang menjual profil kebiasaan belanja pengguna ke perusahaan pinjaman online (pinjol) ilegal dan telemarketing pihak ketiga!"
         ]
       },
@@ -654,7 +654,7 @@ export const kucingAturDuitArticles: ArticleItem[] = [
           "Single adults: 3 months of baseline living expenses.",
           "Couples without dependents: 6 months of baseline expenses.",
           "Families with children: 9 to 12 months of baseline expenses.",
-          "Do not be intimidated by total figures. Begin with modest daily commitments—setting aside the equivalent of $1-$2 per day into your dedicated Emergency Jar."
+          "Do not be intimidated by total figures. Begin with modest daily commitments, setting aside the equivalent of $1-$2 per day into your dedicated Emergency Jar."
         ],
         bulletPoints: [
           "Segregate emergency reserves from transactional checking accounts.",
@@ -671,7 +671,7 @@ export const kucingAturDuitArticles: ArticleItem[] = [
         id: "dream-jars-vs-emergency-funds",
         title: "3. Balancing Safety with Dream Savings Jars",
         content: [
-          "Establish secondary Goal Jars for celebratory goals—holiday travel, new tech gadgets, or family gifts—achieving dreams guilt-free without touching emergency reserves."
+          "Establish secondary Goal Jars for celebratory goals, holiday travel, new tech gadgets, or family gifts, achieving dreams guilt-free without touching emergency reserves."
         ]
       }
     ],

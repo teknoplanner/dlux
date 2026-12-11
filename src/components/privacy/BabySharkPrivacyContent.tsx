@@ -76,7 +76,7 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
-            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs uppercase tracking-wider">
+            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs">
               <Smartphone className="w-4 h-4 text-emerald-600" />
               <span>Automatically Collected (Non-Personal):</span>
             </div>
@@ -89,7 +89,7 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
           </div>
 
           <div className="p-4 rounded-xl bg-emerald-50/60 border border-emerald-200/80 space-y-2">
-            <div className="flex items-center gap-2 text-emerald-900 font-bold text-xs uppercase tracking-wider">
+            <div className="flex items-center gap-2 text-emerald-900 font-bold text-xs">
               <EyeOff className="w-4 h-4 text-emerald-600" />
               <span>We Do NOT Collect:</span>
             </div>

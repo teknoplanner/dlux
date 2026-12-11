@@ -10,7 +10,7 @@ export const SceneFallback: React.FC = () => {
         </div>
 
         <div className="space-y-1">
-          <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-slate-500">
+          <span className="text-[11px] font-mono font-semibold text-slate-500">
             D Lucky X • Panggung 3D
           </span>
           <h4 className="text-base sm:text-lg font-bold text-slate-900 font-display">

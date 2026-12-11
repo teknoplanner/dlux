@@ -61,7 +61,7 @@ export default function Page() {
   };
 
   return (
-    <div className="bg-gradient-to-b from-emerald-50/60 via-[#fafaf9] to-[#fafaf9] pt-24 sm:pt-28 pb-16 print:p-0 print:bg-none print:bg-white">
+    <div className="bg-[#fafaf9] pt-24 sm:pt-28 pb-16 print:p-0 print:bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="no-print max-w-3xl">
@@ -108,7 +108,7 @@ export default function Page() {
           <aside className="lg:col-span-5 space-y-6">
             {monster && (
               <div className="rounded-2xl border border-emerald-200 bg-white p-6 shadow-sm">
-                <p className="text-xs font-bold uppercase tracking-wider text-emerald-800">Practice on a phone too</p>
+                <p className="text-xs font-bold text-emerald-800">Practice on a phone too</p>
                 <div className="mt-3 flex items-center gap-4">
                   <Image src={monster.icon} alt="" width={56} height={56} className="rounded-2xl border border-slate-200" />
                   <p className="font-display text-lg font-bold text-slate-900">{monster.name}</p>

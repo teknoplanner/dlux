@@ -3,7 +3,7 @@
 import React, { useState, useMemo, useRef } from "react";
 import { shorts, youtubeChannel, ShortVideo } from "@/data/shorts";
 import { VideoModal } from "@/components/video/VideoModal";
-import { Play, Sparkles, Youtube, Search, Film, ChevronLeft, ChevronRight } from "lucide-react";
+import { Play, Youtube, Search, Film, ChevronLeft, ChevronRight } from "lucide-react";
 
 const ITEMS_PER_PAGE = 8;
 
@@ -65,10 +65,6 @@ export const VideoHub: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header Section */}
         <header className="max-w-3xl mx-auto text-center mb-12 sm:mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-red-700 text-xs font-bold uppercase tracking-wider mb-4 shadow-sm">
-            <Youtube className="w-4 h-4 text-red-600" />
-            <span>YouTube Shorts Channel</span>
-          </div>
 
           <h1 className="text-3xl sm:text-5xl font-extrabold font-display text-slate-950 tracking-tight leading-tight">
             Video Shorts &amp; <span className="text-emerald-700">Trivia Game</span>
@@ -129,7 +125,7 @@ export const VideoHub: React.FC = () => {
                   : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 hover:text-slate-950"
               }`}
             >
-              <Sparkles className="w-4 h-4 text-amber-400" />
+              <Film className="w-4 h-4" />
               Fakta &amp; Trivia Game
               <span
                 className={`text-xs px-2 py-0.5 rounded-full ${
@@ -172,7 +168,7 @@ export const VideoHub: React.FC = () => {
               value={searchQuery}
               onChange={(e) => handleSearchChange(e.target.value)}
               placeholder="Cari Roblox, Minecraft..."
-              className="w-full min-h-[44px] pl-10 pr-4 py-2 rounded-xl bg-white border border-slate-200 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-all shadow-sm"
+              className="w-full min-h-[46px] rounded-xl border border-slate-300 bg-white px-3.5 text-[15px] text-slate-900 shadow-sm transition-colors hover:border-slate-400 focus:outline-none focus:border-emerald-600 focus:ring-4 focus:ring-emerald-600/15 placeholder:text-slate-400 pl-10"
             />
           </div>
         </div>
@@ -327,7 +323,7 @@ export const VideoHub: React.FC = () => {
         {/* Bottom Banner CTA */}
         <section className="mt-16 rounded-2xl bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 p-8 sm:p-10 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
           <div className="max-w-xl text-center md:text-left">
-            <span className="text-emerald-400 font-bold uppercase tracking-wider text-xs">
+            <span className="text-emerald-400 font-bold text-xs">
               Update Video Rutin
             </span>
             <h2 className="mt-1 text-2xl sm:text-3xl font-display font-extrabold text-white">

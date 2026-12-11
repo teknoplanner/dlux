@@ -322,7 +322,7 @@ export const fruityMergeArticles: ArticleItem[] = [
         id: "teknik-corner-stacking",
         title: "2. Cara Menjalankan Teknik Corner Stacking",
         content: [
-          "Pilih satu sudut utama sejak awal permainan—misalnya sudut kiri bawah wadah. Jadikan sudut ini sebagai 'Zona Buah Raksasa'.",
+          "Pilih satu sudut utama sejak awal permainan, misalnya sudut kiri bawah wadah. Jadikan sudut ini sebagai 'Zona Buah Raksasa'.",
           "Setiap kali Anda berhasil membuat buah besar (seperti pir, nanas, atau melon), dorong buah tersebut merapat ke dinding sudut kiri.",
           "Di sisi berlawanan (sudut kanan), gunakan sebagai 'Zona Dapur': tempat Anda menjatuhkan ceri, stroberi, dan anggur untuk disatukan menjadi jeruk atau apel sebelum digelindingkan ke arah buah besar di sebelah kiri."
         ],
@@ -387,7 +387,7 @@ export const fruityMergeArticles: ArticleItem[] = [
         id: "the-corner-stacking-method",
         title: "2. Implementing the Corner Stacking Protocol",
         content: [
-          "Commit to one dedicated corner from turn one—such as the bottom-left corner—as your 'Colossus Zone'. Herd all pineapples and melons toward this flank.",
+          "Commit to one dedicated corner from turn one, such as the bottom-left corner, as your 'Colossus Zone'. Herd all pineapples and melons toward this flank.",
           "Use the opposite flank as your 'Kitchen Workshop': spawn and fuse cherries, strawberries, and oranges here before rolling completed apples toward the colossus."
         ],
         bulletPoints: [
@@ -583,7 +583,7 @@ export const fruityMergeArticles: ArticleItem[] = [
         title: "1. Mengapa Kombo Berantai Sangat Menggiurkan?",
         content: [
           "Menggabungkan dua buah secara biasa hanya memberikan poin standar. Namun, ketika satu buah yang Anda jatuhkan memicu serangkaian penggabungan otomatis berturut-turut (Cascade Combo), game akan memberikan pengali poin (Combo Multiplier) hingga 5x lipat!",
-          "Satu kali kombo berantai 4 tingkat bisa menyumbangkan lebih dari 15.000 poin dalam satu detik—jalan pintas tercepat memecahkan rekor papan skor tertinggi."
+          "Satu kali kombo berantai 4 tingkat bisa menyumbangkan lebih dari 15.000 poin dalam satu detik, jalan pintas tercepat memecahkan rekor papan skor tertinggi."
         ]
       },
       {

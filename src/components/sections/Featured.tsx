@@ -106,7 +106,7 @@ export const Featured: React.FC = () => {
                 </div>
                 <div>
                   <span
-                    className={`text-xs font-bold uppercase tracking-wider block mb-1 ${getSubcategoryColor()}`}
+                    className={`text-xs font-bold block mb-1 ${getSubcategoryColor()}`}
                   >
                     {getSubcategory()}
                   </span>

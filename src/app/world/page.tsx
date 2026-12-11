@@ -27,7 +27,7 @@ const WorldGameCanvas = dynamic(
 );
 
 export const metadata: Metadata = {
-  title: "D Lucky World 3D — Coastal Gaming Archipelago",
+  title: "D Lucky World 3D, Coastal Gaming Archipelago",
   description:
     "Explore D Lucky World 3D in your browser! Drive, run, and jump across themed gaming islands with mascot Milo the Cat, collect tokens, score goals, and fast-travel with the virtual smartphone map.",
   alternates: {
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     languages: { "x-default": "https://dluckyx.cloud/world/" },
   },
   openGraph: {
-    title: "D Lucky World 3D — Coastal Gaming Archipelago",
+    title: "D Lucky World 3D, Coastal Gaming Archipelago",
     description:
       "Play D Lucky World 3D directly in your browser with Three.js. Explore gaming islands with mascot Milo, complete quests, and discover secrets.",
     images: ["/images/blog/milo-cat-panduan-lengkap-game-petualangan-kucing-lucu-dan-menantang-tri.webp"],

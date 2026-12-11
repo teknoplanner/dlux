@@ -46,7 +46,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({ video, onClose }) => {
       >
         {/* Header Bar */}
         <div className="flex items-center justify-between px-4 py-3 border-b border-slate-800 bg-slate-900/90 text-white">
-          <span className="text-xs font-semibold tracking-wider uppercase text-emerald-400">
+          <span className="text-xs font-semibold text-emerald-400">
             YouTube Shorts
           </span>
           <button

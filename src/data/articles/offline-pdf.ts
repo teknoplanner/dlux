@@ -257,7 +257,7 @@ export const offlinePdfArticles: ArticleItem[] = [
         id: "the-need-for-consolidated-documents",
         title: "1. The Need to Consolidate Paperwork for Job & School Applications",
         content: [
-          "Job portals, university admissions, and visa authorities frequently require candidates to submit credentials—ID cards, degree transcripts, cover letters, and recommendation letters—in one single unified PDF file.",
+          "Job portals, university admissions, and visa authorities frequently require candidates to submit credentials, ID cards, degree transcripts, cover letters, and recommendation letters, in one single unified PDF file.",
           "Many candidates resort to risky third-party cloud tools. On-device local merging eliminates data privacy risks while operating at lightning speed."
         ]
       },
@@ -652,7 +652,7 @@ export const offlinePdfArticles: ArticleItem[] = [
         id: "protecting-sensitive-data",
         title: "1. Guarding Social Security and Bank Info Before Sharing",
         content: [
-          "Sharing unredacted scans of IDs, tax reports, and payroll statements invites identity theft. Most service desks only require proof of name and confirmation numbers—not full identification numbers.",
+          "Sharing unredacted scans of IDs, tax reports, and payroll statements invites identity theft. Most service desks only require proof of name and confirmation numbers, not full identification numbers.",
           "True redaction shields your identity before emailing documents to prospective landlords, insurance adjusters, or employers."
         ]
       },

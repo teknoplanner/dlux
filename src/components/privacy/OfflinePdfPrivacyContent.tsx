@@ -49,9 +49,9 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <HardDrive className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">100% On-Device Document Processing</h3>
+              <h3 className="text-xs font-bold text-slate-900">100% On-Device Document Processing</h3>
               <p className="text-xs text-slate-700 mt-1">
-                All document operations—including editing text, placing digital signatures, annotating, merging, splitting, compressing, watermarking, converting, filling forms, and password protection—are executed entirely on your device. Your PDF files, images, and signatures are never uploaded to any server.
+                All document operations, including editing text, placing digital signatures, annotating, merging, splitting, compressing, watermarking, converting, filling forms, and password protection, are executed entirely on your device. Your PDF files, images, and signatures are never uploaded to any server.
               </p>
             </div>
           </div>
@@ -59,7 +59,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <EyeOff className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">No User Accounts</h3>
+              <h3 className="text-xs font-bold text-slate-900">No User Accounts</h3>
               <p className="text-xs text-slate-700 mt-1">
                 You do not need to register, log in, or provide personal details (such as name, email, or phone number) to use the App. We do not operate our own servers and do not collect personal information ourselves.
               </p>
@@ -69,7 +69,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <Megaphone className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">Ad-Supported</h3>
+              <h3 className="text-xs font-bold text-slate-900">Ad-Supported</h3>
               <p className="text-xs text-slate-700 mt-1">
                 The free version of the App shows ads through Google AdMob and Unity Ads. The App uses an internet connection only to load ads and to process the optional VIP purchase through Google Play.
               </p>
@@ -133,7 +133,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
         </p>
         <div className="space-y-3 pl-1">
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">
-            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs uppercase tracking-wider">
+            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs">
               <FolderLock className="w-4 h-4 text-emerald-600" />
               <span>Storage Access Framework (SAF)</span>
             </div>
@@ -143,7 +143,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           </div>
 
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">
-            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs uppercase tracking-wider">
+            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs">
               <Lock className="w-4 h-4 text-emerald-600" />
               <span>Permissions Used</span>
             </div>
@@ -153,7 +153,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           </div>
 
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">
-            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs uppercase tracking-wider">
+            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs">
               <FileCheck2 className="w-4 h-4 text-emerald-600" />
               <span>Temporary Cache Isolation</span>
             </div>

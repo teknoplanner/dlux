@@ -45,7 +45,7 @@ export const DefaultAppPrivacyContent: React.FC<DefaultAppPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <EyeOff className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">No Data Collection</h3>
+              <h3 className="text-xs font-bold text-slate-900">No Data Collection</h3>
               <p className="text-xs text-slate-700 mt-1">
                 We do not collect, monitor, track, store, or sell personal identifiers, contacts, locations, or biometric data.
               </p>
@@ -55,7 +55,7 @@ export const DefaultAppPrivacyContent: React.FC<DefaultAppPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">No Third-Party Sharing</h3>
+              <h3 className="text-xs font-bold text-slate-900">No Third-Party Sharing</h3>
               <p className="text-xs text-slate-700 mt-1">
                 Zero user data is transferred or shared with external companies, advertising networks, or data brokers.
               </p>
@@ -65,7 +65,7 @@ export const DefaultAppPrivacyContent: React.FC<DefaultAppPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <HardDrive className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">Local Device Storage</h3>
+              <h3 className="text-xs font-bold text-slate-900">Local Device Storage</h3>
               <p className="text-xs text-slate-700 mt-1">
                 Any application data, high scores, or user settings remain strictly isolated on your device&apos;s internal storage.
               </p>
@@ -75,7 +75,7 @@ export const DefaultAppPrivacyContent: React.FC<DefaultAppPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <Lock className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">No Account Required</h3>
+              <h3 className="text-xs font-bold text-slate-900">No Account Required</h3>
               <p className="text-xs text-slate-700 mt-1">
                 You can enjoy all core features without registering, signing up, or providing passwords or email addresses.
               </p>

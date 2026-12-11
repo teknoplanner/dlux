@@ -108,7 +108,7 @@ export const AmazonInlineCallout: React.FC<{ product: AmazonProduct; lang?: Lang
   const hasShopee = useShopeeFirst(product, lang);
 
   return (
-    <aside className="my-10 flex flex-col sm:flex-row sm:items-center gap-4 rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50/60 to-white p-4 sm:p-5 shadow-sm">
+    <aside className="my-10 flex flex-col sm:flex-row sm:items-center gap-4 rounded-2xl border border-slate-300 bg-white p-4 sm:p-5">
       <div className="relative w-full sm:w-36 aspect-[16/10] shrink-0 overflow-hidden rounded-lg bg-slate-100">
         <Thumb product={product} name={name} sizes="144px" />
       </div>

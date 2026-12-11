@@ -243,7 +243,7 @@ export function ArticleView({ article, lang }: { article: ArticleItem; lang: "id
                     {idx === 0 && targetApp && <AppCtaBanner app={targetApp} variant="inline" lang={lang} />}
                     {idx === 1 && related.length > 0 && (
                       <aside className="my-8 rounded-xl border border-emerald-200 bg-emerald-50/60 p-5 not-prose">
-                        <p className="font-display font-bold text-sm text-emerald-900 uppercase tracking-wider mb-2 flex items-center gap-2">
+                        <p className="font-display font-bold text-sm text-emerald-900 mb-2 flex items-center gap-2">
                           <span className="w-2 h-2 rounded-full bg-emerald-600 inline-block" />
                           {isEn ? "Recommended in this Topic Silo" : "Panduan Rekomendasi Terkait"}
                         </p>
@@ -318,7 +318,7 @@ export function ArticleView({ article, lang }: { article: ArticleItem; lang: "id
                         className="rounded-xl shadow-xs"
                       />
                     </div>
-                    <span className="inline-block px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold uppercase tracking-wider mb-1">
+                    <span className="inline-block px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 text-[10px] font-bold mb-1">
                       {targetApp.category === "game"
                         ? isEn
                           ? "Featured Game"

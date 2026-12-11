@@ -201,7 +201,7 @@ export const amazonProducts: AmazonProduct[] = [
     featuresEn: [
       "Chunky triangular grip promotes natural pencil-grasp development",
       "Soft, durable silicone tip protects tablet glass from scratches",
-      "Ready to use instantly—no batteries or Bluetooth pairing needed"
+      "Ready to use instantly, no batteries or Bluetooth pairing needed"
     ],
     iconType: "pen",
   },

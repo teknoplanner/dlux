@@ -75,7 +75,7 @@ export function InArticleAd() {
 
   return (
     <div className="my-8 w-full overflow-hidden not-prose" aria-label="Iklan Sponsor">
-      <span className="block text-[10px] text-slate-400 font-medium uppercase tracking-wider text-center mb-1">
+      <span className="block text-[10px] text-slate-400 font-medium text-center mb-1">
         Sponsor
       </span>
       <div className="w-full flex justify-center">

@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { generate, SYMBOL, type OpChoice, type Problem } from "@/lib/worksheet";
 import { trackEvent } from "@/lib/analytics";
+import { Select, Checkbox, Button } from "@/components/ui/form";
 
 const OPS: [OpChoice, string][] = [
   ["add", "Addition"],
@@ -19,8 +20,6 @@ const RANGES: [number, string][] = [
 ];
 const COUNTS = [20, 30, 40];
 
-const field = "mt-1 block w-full min-h-[44px] rounded-xl border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-600";
-const btn = "inline-flex items-center justify-center min-h-[44px] w-full lg:w-auto lg:min-w-[10rem] px-5 rounded-xl text-sm font-bold whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2";
 const newSeed = () => Math.floor(Math.random() * 1e9);
 
 const Vertical: React.FC<{ p: Problem }> = ({ p }) => (
@@ -79,45 +78,20 @@ export const WorksheetGenerator: React.FC = () => {
     <div>
       <form className="no-print rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm" onSubmit={(e) => e.preventDefault()}>
         <div className="grid gap-4 sm:grid-cols-3">
-          <label className="text-sm font-semibold text-slate-800">
-            Operation
-            <select className={field} value={op} onChange={(e) => setOp(e.target.value as OpChoice)}>
-              {OPS.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
-            </select>
-          </label>
-          <label className="text-sm font-semibold text-slate-800">
-            Number range
-            <select className={field} value={max} onChange={(e) => setMax(Number(e.target.value))}>
-              {RANGES.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
-            </select>
-          </label>
-          <label className="text-sm font-semibold text-slate-800">
-            Problems
-            <select className={field} value={count} onChange={(e) => setCount(Number(e.target.value))}>
-              {COUNTS.map((c) => <option key={c} value={c}>{c} problems</option>)}
-            </select>
-          </label>
+          <Select label="Operation" value={op} onChange={setOp} options={OPS} />
+          <Select label="Number range" value={max} onChange={setMax} options={RANGES} />
+          <Select label="Problems" value={count} onChange={setCount} options={COUNTS.map((c) => [c, `${c} problems`] as const)} />
         </div>
 
         <div className="mt-5 flex flex-col gap-4 border-t border-slate-100 pt-5 lg:flex-row lg:items-center lg:justify-between">
-          <fieldset className="flex flex-col gap-2 text-sm text-slate-800 sm:flex-row sm:gap-6">
+          <fieldset className="flex flex-col gap-1 sm:flex-row sm:gap-6">
             <legend className="sr-only">Options</legend>
-            <label className={`flex items-center gap-2 min-h-[32px] ${regroupApplies ? "cursor-pointer" : "opacity-50"}`}>
-              <input type="checkbox" className="h-4 w-4 accent-emerald-700" checked={noRegroup} disabled={!regroupApplies} onChange={(e) => setNoRegroup(e.target.checked)} />
-              No carrying or borrowing
-            </label>
-            <label className="flex items-center gap-2 min-h-[32px] cursor-pointer">
-              <input type="checkbox" className="h-4 w-4 accent-emerald-700" checked={answerKey} onChange={(e) => setAnswerKey(e.target.checked)} />
-              Add answer key page
-            </label>
+            <Checkbox checked={noRegroup} disabled={!regroupApplies} onChange={setNoRegroup}>No carrying or borrowing</Checkbox>
+            <Checkbox checked={answerKey} onChange={setAnswerKey}>Add answer key page</Checkbox>
           </fieldset>
           <div className="grid grid-cols-2 gap-3 lg:flex lg:shrink-0">
-            <button type="button" onClick={() => setSeed(newSeed())} className={`${btn} border border-slate-300 bg-white text-slate-900 hover:bg-slate-50 focus-visible:outline-slate-900`}>
-              New problems
-            </button>
-            <button type="button" onClick={print} className={`${btn} bg-emerald-700 hover:bg-emerald-800 text-white shadow-md shadow-emerald-900/10 focus-visible:outline-emerald-700`}>
-              Print / Save PDF
-            </button>
+            <Button variant="secondary" className="w-full lg:w-auto lg:min-w-[10rem]" onClick={() => setSeed(newSeed())}>New problems</Button>
+            <Button className="w-full lg:w-auto lg:min-w-[10rem]" onClick={print}>Print / Save PDF</Button>
           </div>
         </div>
         <p className="mt-3 text-xs text-slate-600 lg:text-right">The page link keeps these settings, so you can bookmark or share this exact sheet.</p>

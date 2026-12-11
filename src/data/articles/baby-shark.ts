@@ -93,7 +93,7 @@ export const babySharkArticles: ArticleItem[] = [
         id: "the-golden-window-of-language",
         title: "1. The Golden Window of Early Language Acquisition",
         content: [
-          "Ages 2 to 5 mark the brain's most plastic linguistic developmental period. Toddlers absorb phonetic sounds with astonishing rapidity when stimulated through multisensory media—vibrant animations, rhythmic melodies, and tactile feedback."
+          "Ages 2 to 5 mark the brain's most plastic linguistic developmental period. Toddlers absorb phonetic sounds with astonishing rapidity when stimulated through multisensory media, vibrant animations, rhythmic melodies, and tactile feedback."
         ]
       },
       {

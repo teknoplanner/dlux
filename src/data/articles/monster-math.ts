@@ -29,7 +29,7 @@ export const monsterMathArticles: ArticleItem[] = [
         content: [
           "Matematika sering kali dianggap sebagai mata pelajaran yang kaku, menakutkan, dan membosankan oleh anak-anak. Metode belajar konvensional yang hanya mengandalkan hafalan rumus di atas kertas sering kali memicu stres mental pada anak.",
           "Padahal, kemampuan berhitung cepat (mental arithmetic) adalah keterampilan hidup mendasar yang melatih logika berpikir, kemampuan memecahkan masalah (problem-solving), dan ketajaman fokus.",
-          "Pendekatan Gamifikasi—mengubah soal hitungan menjadi pertempuran seru melawan monster imut—terbukti secara ilmiah mampu membalikkan rasa takut menjadi rasa antusias."
+          "Pendekatan Gamifikasi, mengubah soal hitungan menjadi pertempuran seru melawan monster imut, terbukti secara ilmiah mampu membalikkan rasa takut menjadi rasa antusias."
         ],
         tipBox: {
           title: "Fakta Neurosains",
@@ -233,7 +233,7 @@ export const monsterMathArticles: ArticleItem[] = [
         title: "1. The Power of On-The-Fly Mental Arithmetic",
         content: [
           "Whether calculating sale discounts or navigating high-stakes exams, having mental arithmetic agility gives you an immense cognitive edge.",
-          "The secret of math prodigies isn't photographic memory—it is mastering Number Chunking and algebraic decomposition."
+          "The secret of math prodigies isn't photographic memory, it is mastering Number Chunking and algebraic decomposition."
         ]
       },
       {
@@ -299,7 +299,7 @@ export const monsterMathArticles: ArticleItem[] = [
         title: "1. Brain Warm-up: Mengapa Otak Butuh Pemanasan Seperti Otot?",
         content: [
           "Saat bangun tidur, otak kita sering kali masih berada dalam kondisi 'brain fog' (kabut pikiran) atau mengantuk. Mengalirkan darah segar dan mengaktifkan neurotransmiter di pagi hari sama pentingnya seperti peregangan otot sebelum berolahraga.",
-          "Mengerjakan soal hitungan cepat selama 5 menit bertindak sebagai stimulus kognitif yang langsung membangunkan korteks prefrontal (prefrontal cortex)—bagian otak yang bertanggung jawab atas konsentrasi, pengambilan keputusan, dan daya ingat kerja."
+          "Mengerjakan soal hitungan cepat selama 5 menit bertindak sebagai stimulus kognitif yang langsung membangunkan korteks prefrontal (prefrontal cortex), bagian otak yang bertanggung jawab atas konsentrasi, pengambilan keputusan, dan daya ingat kerja."
         ]
       },
       {
@@ -363,7 +363,7 @@ export const monsterMathArticles: ArticleItem[] = [
         id: "morning-brain-activation",
         title: "1. Morning Brain Activation: Warming Up Synaptic Pathways",
         content: [
-          "Just as physical stretching readies muscles for movement, cognitive warm-ups awaken synaptic pathways after sleep. A quick 5-minute mental arithmetic session ignites blood flow to the prefrontal cortex—the hub of working memory and logical decision-making."
+          "Just as physical stretching readies muscles for movement, cognitive warm-ups awaken synaptic pathways after sleep. A quick 5-minute mental arithmetic session ignites blood flow to the prefrontal cortex, the hub of working memory and logical decision-making."
         ]
       },
       {
@@ -526,7 +526,7 @@ export const monsterMathArticles: ArticleItem[] = [
     faqEn: [
       {
         q: "What if my child feels stressed by countdown timers?",
-        a: "Activate 'Zen Mode'—an untimed exploration environment where kids solve equations completely at their own pace."
+        a: "Activate 'Zen Mode', an untimed exploration environment where kids solve equations completely at their own pace."
       },
       {
         q: "Is the app safe from predatory ads or social chatrooms?",

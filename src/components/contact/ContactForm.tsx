@@ -50,7 +50,7 @@ export const ContactForm: React.FC = () => {
           </h3>
 
           <div>
-            <label className="block text-xs font-medium text-slate-700 mb-1.5">
+            <label className="block text-sm font-semibold text-slate-800 mb-1.5">
               Full Name
             </label>
             <input
@@ -59,12 +59,12 @@ export const ContactForm: React.FC = () => {
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
               placeholder="Your Name"
-              className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-slate-800 text-sm transition-all"
+              className="w-full min-h-[46px] rounded-xl border border-slate-300 bg-white px-3.5 text-[15px] text-slate-900 shadow-sm transition-colors hover:border-slate-400 focus:outline-none focus:border-emerald-600 focus:ring-4 focus:ring-emerald-600/15 placeholder:text-slate-400"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-slate-700 mb-1.5">
+            <label className="block text-sm font-semibold text-slate-800 mb-1.5">
               Email Address
             </label>
             <input
@@ -73,12 +73,12 @@ export const ContactForm: React.FC = () => {
               value={formData.email}
               onChange={(e) => setFormData({ ...formData, email: e.target.value })}
               placeholder="name@example.com"
-              className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-slate-800 text-sm transition-all"
+              className="w-full min-h-[46px] rounded-xl border border-slate-300 bg-white px-3.5 text-[15px] text-slate-900 shadow-sm transition-colors hover:border-slate-400 focus:outline-none focus:border-emerald-600 focus:ring-4 focus:ring-emerald-600/15 placeholder:text-slate-400"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-slate-700 mb-1.5">
+            <label className="block text-sm font-semibold text-slate-800 mb-1.5">
               Topic or App Name
             </label>
             <input
@@ -87,12 +87,12 @@ export const ContactForm: React.FC = () => {
               value={formData.subject}
               onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
               placeholder="e.g. Bug report, Partnership, Feedback"
-              className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-slate-800 text-sm transition-all"
+              className="w-full min-h-[46px] rounded-xl border border-slate-300 bg-white px-3.5 text-[15px] text-slate-900 shadow-sm transition-colors hover:border-slate-400 focus:outline-none focus:border-emerald-600 focus:ring-4 focus:ring-emerald-600/15 placeholder:text-slate-400"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-slate-700 mb-1.5">
+            <label className="block text-sm font-semibold text-slate-800 mb-1.5">
               Message Content
             </label>
             <textarea
@@ -101,7 +101,7 @@ export const ContactForm: React.FC = () => {
               value={formData.message}
               onChange={(e) => setFormData({ ...formData, message: e.target.value })}
               placeholder="Provide as much detail as possible..."
-              className="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-slate-800 text-sm transition-all resize-none"
+              className="w-full min-h-[46px] rounded-xl border border-slate-300 bg-white px-3.5 text-[15px] text-slate-900 shadow-sm transition-colors hover:border-slate-400 focus:outline-none focus:border-emerald-600 focus:ring-4 focus:ring-emerald-600/15 placeholder:text-slate-400 py-3 min-h-[140px] resize-y"
             />
           </div>
 

@@ -141,7 +141,7 @@ export const amazonBuyerGuides: ArticleItem[] = [
         title: "4. Ergonomic Mobile Controllers & Low-Latency Earbuds: Tactile Dominance",
         content: [
           "Holding flat glass for hours causes hand cramps and obscures critical screen real estate with thumb overlays. Ergonomic telescopic mobile controllers restore physical clickable thumbsticks, microswitch face buttons, and tactile analog triggers for console-grade immersion.",
-          "Pairing tactile inputs with low-latency (<45ms) true wireless earbuds ensures directional audio cues—such as enemy reloads, footsteps, and ultimate skill telegraphs—reach your ears instantaneously without distracting Bluetooth lag."
+          "Pairing tactile inputs with low-latency (<45ms) true wireless earbuds ensures directional audio cues, such as enemy reloads, footsteps, and ultimate skill telegraphs, reach your ears instantaneously without distracting Bluetooth lag."
         ]
       }
     ],

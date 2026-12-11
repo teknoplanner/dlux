@@ -51,7 +51,7 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <WifiOff className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">100% Offline Architecture</h3>
+              <h3 className="text-xs font-bold text-slate-900">100% Offline Architecture</h3>
               <p className="text-xs text-slate-700 mt-1">
                 SoundFX Studio operates locally on your mobile device without requiring any remote cloud dependencies.
               </p>
@@ -61,7 +61,7 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <EyeOff className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">Zero Personal Data Collection</h3>
+              <h3 className="text-xs font-bold text-slate-900">Zero Personal Data Collection</h3>
               <p className="text-xs text-slate-700 mt-1">
                 We do not collect, store, transmit, or sell your name, email address, phone number, location, device identifiers, or any personal data.
               </p>
@@ -71,7 +71,7 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">No Analytics or Trackers</h3>
+              <h3 className="text-xs font-bold text-slate-900">No Analytics or Trackers</h3>
               <p className="text-xs text-slate-700 mt-1">
                 The application contains no third-party telemetry, tracking libraries, profiling tools, or advertising SDKs.
               </p>
@@ -81,7 +81,7 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <Volume2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">Private Audio Processing</h3>
+              <h3 className="text-xs font-bold text-slate-900">Private Audio Processing</h3>
               <p className="text-xs text-slate-700 mt-1">
                 All voice morphing, DSP algorithms, and audio recordings remain strictly on your physical device.
               </p>
