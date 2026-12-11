@@ -118,6 +118,11 @@ const W: Record<string, React.ComponentType> = {
   "crypto-prices": dynamic(() => import("./live/CryptoPrices")),
   "earthquake-tracker": dynamic(() => import("./live/EarthquakeTracker")),
   "english-dictionary": dynamic(() => import("./live/EnglishDictionary")),
+  "sign-pdf": dynamic(() => import("./pdf/SignPdf")),
+  "merge-pdf": dynamic(() => import("./pdf/MergePdf")),
+  "split-pdf": dynamic(() => import("./pdf/SplitPdf")),
+  "jpg-to-pdf": dynamic(() => import("./pdf/ImagesToPdf")),
+  "pdf-to-jpg": dynamic(() => import("./pdf/PdfToImages")),
 };
 
 export const toolSlugsWithWidget = Object.keys(W);

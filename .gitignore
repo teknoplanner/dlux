@@ -7,3 +7,4 @@ out/
 .idea/
 *.tsbuildinfo
 assets/3d/
+public/pdf.worker.min.js

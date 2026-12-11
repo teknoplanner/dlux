@@ -145,3 +145,14 @@ assert.ok(Number.isNaN(lv.convert(1, "USD", "XXX", { USD: 1 })));
 assert.equal(lv.timeAgo(0, 90_000), "2 min ago");
 assert.equal(Math.round(lv.distanceKm(-6.2088, 106.8456, -6.9175, 107.6191)), 116); // Jakarta to Bandung
 console.log("tools live ok");
+
+const pdf = await import("../src/lib/tools/pdf.ts");
+assert.deepEqual(pdf.parseRanges("1-3, 5, 8-", 9), [0, 1, 2, 4, 7, 8]);
+assert.deepEqual(pdf.parseRanges("3-1 2", 5), [0, 1, 2]);
+assert.throws(() => pdf.parseRanges("12", 10), /10 pages/);
+assert.throws(() => pdf.parseRanges("a", 10), /not a page/);
+assert.equal(pdf.formatRanges([0, 1, 2, 4, 7, 8]), "1-3, 5, 8-9");
+const box = pdf.fitImage(1000, 500, "a4", 20); // landscape image goes on a landscape A4
+assert.ok(Math.abs(box.pw - 841.89) < 0.01 && Math.abs(box.dw - 801.89) < 0.01 && box.dh <= box.ph - 40);
+assert.deepEqual(pdf.fitImage(100, 50, "fit", 0), { pw: 100, ph: 50, x: 0, y: 0, dw: 100, dh: 50 });
+console.log("tools pdf ok");

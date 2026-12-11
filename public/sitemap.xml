@@ -742,6 +742,36 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://dluckyx.cloud/en/tools/sign-pdf/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/merge-pdf/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/split-pdf/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/jpg-to-pdf/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/pdf-to-jpg/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dluckyx.cloud/video/</loc>
     <lastmod>2026-12-11T02:45:00.000Z</lastmod>
     <changefreq>daily</changefreq>

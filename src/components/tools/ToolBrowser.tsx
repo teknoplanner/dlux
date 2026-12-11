@@ -11,6 +11,7 @@ import {
   Calendar, CalendarDays, CalendarHeart, CircleHelp, Clock4, Dumbbell, EyeOff, Fingerprint, Fuel, HeartPulse, LetterText, Plug, Regex, Salad, Sheet, Weight, WholeWord,
   Gamepad2, ImagePlus, Languages, ListCollapse, Mail, MessageSquareText, Repeat2, SpellCheck, Youtube,
   Activity, ArrowLeftRight, Bitcoin, BookA, CloudSun, Wind,
+  Combine, FileImage, ImageDown, Scissors, Signature,
   type LucideIcon,
 } from "lucide-react";
 import { fieldClass } from "@/components/ui/form";
@@ -95,6 +96,11 @@ const ICONS: Record<string, LucideIcon> = {
   "crypto-prices": Bitcoin,
   "earthquake-tracker": Activity,
   "english-dictionary": BookA,
+  "sign-pdf": Signature,
+  "merge-pdf": Combine,
+  "split-pdf": Scissors,
+  "jpg-to-pdf": FileImage,
+  "pdf-to-jpg": ImageDown,
 };
 
 const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {
