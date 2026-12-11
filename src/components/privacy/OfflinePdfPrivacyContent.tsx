@@ -1,14 +1,14 @@
 import React from "react";
 import {
   ShieldCheck,
-  CheckCircle2,
   Lock,
   Mail,
   HardDrive,
   EyeOff,
-  WifiOff,
   FolderLock,
   FileCheck2,
+  Megaphone,
+  Crown,
 } from "lucide-react";
 import { AppItem, developer } from "@/data/apps";
 
@@ -22,46 +22,36 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
       {/* Header */}
       <div className="border-b border-slate-100 pb-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-800 mb-3">
-          <WifiOff className="w-4 h-4 text-emerald-600" />
-          100% Offline &amp; On-Device Processing
+          <HardDrive className="w-4 h-4 text-emerald-600" />
+          Your Documents Never Leave Your Device
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">
           Privacy Policy for Offline PDF Editor &amp; Sign
         </h1>
         <p className="text-xs text-slate-500 mt-2">
-          Effective Date: September 15, 2026 • Last Updated: September 15, 2026 • Application: {app.name} ({app.packageId})
+          Effective Date: September 15, 2026 • Last Updated: December 11, 2026 • Application: {app.name} ({app.packageId})
         </p>
         <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
           Thank you for choosing <strong>Offline PDF Editor &amp; Sign</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;the App&quot;). We respect your privacy and are committed to protecting your personal data and documents.
         </p>
         <p className="text-slate-700 text-sm leading-relaxed mt-2">
-          This Privacy Policy explains how our application operates, why it does not collect or transmit personal information, and how we handle document processing strictly on your local device.
+          This Privacy Policy explains how the App processes your documents strictly on your device, what limited data is handled by our advertising partners to show ads, and how the optional VIP purchase works.
         </p>
       </div>
 
-      {/* Section 2 */}
+      {/* Section 1 */}
       <section className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">1</span>
-          Core Privacy Principles (100% Offline &amp; Private)
+          Core Privacy Principles
         </h2>
         <div className="grid grid-cols-1 gap-3.5 pt-1">
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
-            <WifiOff className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
-            <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">Zero Network Access</h3>
-              <p className="text-xs text-slate-700 mt-1">
-                The App does not declare, request, or use the <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">android.permission.INTERNET</code> permission. The App has no technical capability to connect to external servers, cloud databases, or third-party web services.
-              </p>
-            </div>
-          </div>
-
-          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <HardDrive className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">100% On-Device Processing</h3>
+              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">100% On-Device Document Processing</h3>
               <p className="text-xs text-slate-700 mt-1">
-                All document operations—including editing text, placing digital signatures, annotating, merging, splitting, compressing, watermarking, converting images, LaTeX formula rendering, and password protection—are executed entirely within your device&apos;s local memory (RAM).
+                All document operations—including editing text, placing digital signatures, annotating, merging, splitting, compressing, watermarking, converting, filling forms, and password protection—are executed entirely on your device. Your PDF files, images, and signatures are never uploaded to any server.
               </p>
             </div>
           </div>
@@ -69,49 +59,73 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <EyeOff className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">Zero Data Collection &amp; No User Accounts</h3>
+              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">No User Accounts</h3>
               <p className="text-xs text-slate-700 mt-1">
-                We do not collect, monitor, track, store, or share any personal information, device identifiers, or user files. You do not need to register, log in, or provide personal credentials (such as name, email, or phone number) to use any feature of this App.
+                You do not need to register, log in, or provide personal details (such as name, email, or phone number) to use the App. We do not operate our own servers and do not collect personal information ourselves.
               </p>
             </div>
           </div>
 
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
-            <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+            <Megaphone className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">No Advertisements or Analytics</h3>
+              <h3 className="text-xs font-bold uppercase tracking-wider text-slate-900">Ad-Supported</h3>
               <p className="text-xs text-slate-700 mt-1">
-                The App contains no third-party advertising SDKs, tracking pixels, or telemetry analytics tools.
+                The free version of the App shows ads through Google AdMob and Unity Ads. The App uses an internet connection only to load ads and to process the optional VIP purchase through Google Play.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Section 3 */}
+      {/* Section 2 */}
       <section className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">2</span>
-          Information We Do NOT Collect
+          Advertising &amp; Data Collected by Third Parties
         </h2>
         <p className="text-slate-700">
-          We do not collect any user data under any circumstances. Specifically:
+          To show and measure ads, the following third-party SDKs may automatically collect and share limited data from your device:
         </p>
         <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2 text-xs text-slate-700">
           <ul className="list-disc pl-5 space-y-1.5">
-            <li><strong>Personal Information:</strong> We do not collect your name, email, physical address, contacts, or calendar data.</li>
-            <li><strong>Documents and File Content:</strong> Any PDF files or images you import, modify, or save remain exclusively in your local storage. We have no access to your documents or handwritten signatures.</li>
-            <li><strong>Hardware &amp; Device Identifiers:</strong> We do not collect IMEI numbers, MAC addresses, Android IDs, Google Advertising IDs (GAID), or hardware serial numbers.</li>
-            <li><strong>Location Data:</strong> We do not collect or request GPS or network-based location data.</li>
-            <li><strong>Usage Statistics:</strong> We do not track which features you use, your session durations, or how frequently you open the App.</li>
+            <li><strong>Device or other IDs:</strong> Google Advertising ID (GAID) and similar identifiers, used for advertising, analytics, and fraud prevention.</li>
+            <li><strong>Approximate location:</strong> derived from your IP address, used for ad delivery and analytics. The App does not request GPS or precise location.</li>
+            <li><strong>App interactions:</strong> such as ad views and clicks, used for advertising and analytics.</li>
+            <li><strong>Crash logs and diagnostics:</strong> technical performance data used by the ad SDKs for analytics.</li>
           </ul>
+        </div>
+        <p className="text-slate-700">
+          This data is handled by our partners under their own privacy policies:{" "}
+          <a href="https://policies.google.com/privacy" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Google (AdMob)</a> and{" "}
+          <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Unity Ads</a>. All data is encrypted in transit.
+        </p>
+        <p className="text-slate-700">
+          <strong>Your choices:</strong> In regions where consent is required (such as the EEA and UK), the App asks for your consent through Google&apos;s consent form before personalized ads are shown. You can reset or delete your Advertising ID, or opt out of personalized ads, at any time in your Android settings (Settings → Google → Ads / Privacy → Ads).
+        </p>
+        <p className="text-slate-700">
+          <strong>What is never shared:</strong> the content of your documents, file names, signatures, or anything you type inside the App.
+        </p>
+      </section>
+
+      {/* Section 3 */}
+      <section className="space-y-4">
+        <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">3</span>
+          VIP Purchase (Google Play Billing)
+        </h2>
+        <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
+          <Crown className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
+          <p className="text-xs text-slate-700">
+            The optional one-time &quot;VIP Remove Ads&quot; purchase is processed entirely by Google Play. We never see or store your payment details. The App only receives a purchase confirmation from Google Play to remove ads and unlock PRO tools on your device.
+          </p>
         </div>
       </section>
 
       {/* Section 4 */}
       <section className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
-          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">3</span>
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">4</span>
           Device Permissions &amp; File Storage (SAF Compliance)
         </h2>
         <p className="text-slate-700">
@@ -131,10 +145,10 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">
             <div className="flex items-center gap-2 text-slate-900 font-bold text-xs uppercase tracking-wider">
               <Lock className="w-4 h-4 text-emerald-600" />
-              <span>No Broad Storage Access</span>
+              <span>Permissions Used</span>
             </div>
             <p className="text-xs text-slate-700">
-              The App does not request broad file access permissions such as <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">MANAGE_EXTERNAL_STORAGE</code> or legacy <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">READ_EXTERNAL_STORAGE</code>.
+              The App does not request broad file access such as <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">MANAGE_EXTERNAL_STORAGE</code>. It uses <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">INTERNET</code> and <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">ACCESS_NETWORK_STATE</code> to load ads, <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">AD_ID</code> for the Advertising ID, and <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">BILLING</code> for the VIP purchase.
             </p>
           </div>
 
@@ -144,7 +158,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
               <span>Temporary Cache Isolation</span>
             </div>
             <p className="text-xs text-slate-700">
-              Temporary bitmap previews generated during document rendering are held strictly within the application&apos;s private cache directory (<code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">context.cacheDir</code>). These temporary files are inaccessible to other applications and are automatically discarded upon completion or app closure.
+              Temporary previews generated during document rendering are held strictly within the application&apos;s private cache directory (<code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">context.cacheDir</code>). These files are inaccessible to other applications and are automatically discarded.
             </p>
           </div>
         </div>
@@ -153,7 +167,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
       {/* Section 5 */}
       <section className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
-          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">4</span>
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">5</span>
           Google Play Data Safety Declarations
         </h2>
         <p className="text-slate-700">
@@ -161,16 +175,16 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
-            <span className="font-bold text-slate-900">Data Collection:</span> No (The App does not collect any user data).
+            <span className="font-bold text-slate-900">Data Collection:</span> Yes, by ad SDKs: approximate location, device IDs, app interactions, crash logs, diagnostics.
           </div>
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
-            <span className="font-bold text-slate-900">Data Sharing:</span> No (No data is shared with third parties or advertisers).
+            <span className="font-bold text-slate-900">Data Sharing:</span> Yes, with advertising partners (Google AdMob, Unity Ads) for advertising, analytics, and fraud prevention.
           </div>
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
-            <span className="font-bold text-slate-900">Data Encryption in Transit:</span> Not Applicable (No internet transmission).
+            <span className="font-bold text-slate-900">Data Encryption in Transit:</span> Yes.
           </div>
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
-            <span className="font-bold text-slate-900">Data Retention &amp; Deletion:</span> Not Applicable (No remote storage).
+            <span className="font-bold text-slate-900">Your Documents:</span> Never collected or shared. Processed only on your device.
           </div>
         </div>
       </section>
@@ -178,51 +192,48 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
       {/* Section 6 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
-          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">5</span>
-          Children&apos;s Privacy (COPPA Compliance)
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">6</span>
+          Children&apos;s Privacy
         </h2>
         <p className="text-slate-700">
-          The App does not collect any personal information from anyone, including children under the age of 13. It is fully compliant with the <strong>Children&apos;s Online Privacy Protection Act (COPPA)</strong> and applicable international child data privacy regulations.
+          The App is not directed at children under the age of 13, and we do not knowingly collect personal information from children. Ad requests from the App are not configured for child-directed treatment. If you believe a child has provided personal information, please contact us.
         </p>
       </section>
 
       {/* Section 7 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
-          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">6</span>
-          Open Source &amp; Third-Party Libraries
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">7</span>
+          Third-Party Libraries
         </h2>
-        <p className="text-slate-700">
-          The App utilizes trusted, open-source libraries that execute strictly offline:
-        </p>
         <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1.5">
-          <li><strong>PDFBox-Android:</strong> Used solely for local in-memory rendering and manipulation of PDF documents.</li>
-          <li><strong>Android Jetpack &amp; Compose:</strong> Standard Android UI toolkit provided by Google.</li>
+          <li><strong>PDFBox-Android:</strong> local, in-memory rendering and manipulation of PDF documents (offline).</li>
+          <li><strong>Android Jetpack &amp; Compose:</strong> standard Android UI toolkit provided by Google.</li>
+          <li><strong>Google Mobile Ads SDK (AdMob) &amp; User Messaging Platform:</strong> ad delivery and consent management.</li>
+          <li><strong>Unity Ads (via AdMob mediation):</strong> ad delivery.</li>
+          <li><strong>Google Play Billing Library:</strong> processing of the optional VIP purchase.</li>
         </ul>
-        <p className="text-xs text-slate-600 font-medium pt-1">
-          None of these libraries transmit telemetry or connect to external servers.
-        </p>
       </section>
 
       {/* Section 8 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
-          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">7</span>
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">8</span>
           Changes to This Privacy Policy
         </h2>
         <p className="text-slate-700">
-          We may periodically update this Privacy Policy to reflect future software improvements or regulatory changes. Any revisions will be published with an updated &quot;Last Updated&quot; date.
+          We may periodically update this Privacy Policy to reflect software improvements or regulatory changes. Any revisions will be published with an updated &quot;Last Updated&quot; date.
         </p>
       </section>
 
       {/* Section 9 */}
       <section className="space-y-3.5 pt-4 border-t border-slate-100">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
-          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">8</span>
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">9</span>
           Contact Information
         </h2>
         <p className="text-slate-700">
-          If you have any questions, suggestions, or concerns regarding this Privacy Policy or your privacy while using the App, please contact us at:
+          If you have any questions or concerns regarding this Privacy Policy or your privacy while using the App, please contact us at:
         </p>
         <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 inline-flex flex-col sm:flex-row items-start sm:items-center gap-3 text-slate-900 text-xs sm:text-sm font-medium">
           <div className="flex items-center gap-2">
@@ -235,6 +246,11 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           </div>
         </div>
       </section>
+
+      <div className="flex items-center gap-2 text-xs text-slate-500">
+        <ShieldCheck className="w-4 h-4 text-emerald-600" />
+        <span>Your documents stay on your device.</span>
+      </div>
     </div>
   );
 };
