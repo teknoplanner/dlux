@@ -1,4 +1,4 @@
-import { ArticleItem, ArticleSection } from "./articles/types";
+import { ArticleItem, ArticleSection, isThinId } from "./articles/types";
 import { offlinePdfArticles } from "./articles/offline-pdf";
 import { stickmanPenaltyArticles } from "./articles/stickman-penalty";
 import { miloCatArticles } from "./articles/milo-cat";
@@ -35,7 +35,7 @@ const unsortedArticles: ArticleItem[] = [
 ];
 
 // Always sort newest first so the latest published article is featured spotlight
-export const articles: ArticleItem[] = unsortedArticles.sort(
+export const articles: ArticleItem[] = unsortedArticles.map((a) => (isThinId(a) ? { ...a, noindex: true } : a)).sort(
   (a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime()
 );
 

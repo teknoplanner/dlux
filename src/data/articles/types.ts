@@ -47,10 +47,11 @@ export interface ArticleItem {
   noindex?: boolean;
 }
 
-// English sections that are much shorter than a real guide are kept live but out of search (and out of AdSense review)
-// until rewritten. shortcut: length is a rough proxy for quality; review the list by hand when rewriting.
-export const THIN_EN_CHARS = 1600;
-export function isThinEn(a: Pick<ArticleItem, "sectionsEn">) {
-  const n = (a.sectionsEn || []).reduce((s, x) => s + x.content.join(" ").length + (x.bulletPoints || []).join(" ").length, 0);
-  return n < THIN_EN_CHARS;
-}
+// Articles much shorter than a real guide stay live but are kept out of search (and out of the AdSense review) until
+// rewritten. shortcut: length is a rough proxy for quality; review the list by hand when rewriting.
+export const THIN_ID_CHARS = 2500;
+export const THIN_EN_CHARS = 2000;
+const bodyChars = (secs: ArticleSection[] = []) =>
+  secs.reduce((n, x) => n + x.content.join(" ").length + (x.bulletPoints || []).join(" ").length + (x.table ? x.table.rows.flat().join(" ").length : 0), 0);
+export const isThinId = (a: Pick<ArticleItem, "sections">) => bodyChars(a.sections) < THIN_ID_CHARS;
+export const isThinEn = (a: Pick<ArticleItem, "sectionsEn">) => bodyChars(a.sectionsEn) < THIN_EN_CHARS;

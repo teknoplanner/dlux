@@ -41,7 +41,7 @@ try {
     }
   }
 
-  const { isThinEn } = loadTs("src/data/articles/types.ts");
+  const { isThinEn, isThinId } = loadTs("src/data/articles/types.ts");
 
   // Sort articles by publishedDate desc
   allArticles.sort((a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime());
@@ -104,7 +104,7 @@ try {
 
   // Indonesian Blog Articles
   for (const art of allArticles) {
-    if (art.noindex) continue;
+    if (art.noindex || isThinId(art)) continue;
     const artDate = new Date(art.publishedDate).toISOString();
     const slugEn = art.slugEn || art.slug;
     addUrl(`${baseUrl}/blog/${art.slug}/`, artDate, "weekly", "0.8", [
@@ -115,7 +115,7 @@ try {
 
   // English Blog Articles
   for (const art of allArticles) {
-    if (art.noindex || isThinEn(art)) continue;
+    if (art.noindex || isThinId(art) || isThinEn(art)) continue;
     const artDate = new Date(art.publishedDate).toISOString();
     const slugEn = art.slugEn || art.slug;
     addUrl(`${baseUrl}/en/blog/${slugEn}/`, artDate, "weekly", "0.8", [
