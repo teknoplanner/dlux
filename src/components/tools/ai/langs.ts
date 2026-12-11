@@ -1,0 +1,2 @@
+export const LANGS = [["English","English"],["Indonesian","Indonesian"],["Spanish","Spanish"],["Portuguese","Portuguese"],["French","French"],["German","German"],["Hindi","Hindi"],["Japanese","Japanese"],["Korean","Korean"],["Chinese (Simplified)","Chinese (Simplified)"],["Arabic","Arabic"],["Malay","Malay"],["Thai","Thai"],["Vietnamese","Vietnamese"],["Filipino","Filipino"],["Russian","Russian"],["Turkish","Turkish"],["Italian","Italian"],["Dutch","Dutch"]] as const;
+export const SAME = [["same", "Same as my text"], ...LANGS] as const;

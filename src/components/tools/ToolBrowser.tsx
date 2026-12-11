@@ -9,6 +9,7 @@ import {
   MousePointerClick, Zap, Users, Disc3, QrCode,
   AudioWaveform, Baby, BedDouble, Code, CreditCard, Diff, FileDown, GlassWater, Images, ListOrdered, Mic, Monitor, MonitorSmartphone, Mouse, Music, PiggyBank, Radio, Scaling, SquareFunction, Volume2,
   Calendar, CalendarDays, CalendarHeart, CircleHelp, Clock4, Dumbbell, EyeOff, Fingerprint, Fuel, HeartPulse, LetterText, Plug, Regex, Salad, Sheet, Weight, WholeWord,
+  Gamepad2, ImagePlus, Languages, ListCollapse, Mail, MessageSquareText, Repeat2, SpellCheck, Youtube,
   type LucideIcon,
 } from "lucide-react";
 import { fieldClass } from "@/components/ui/form";
@@ -78,6 +79,15 @@ const ICONS: Record<string, LucideIcon> = {
   "heart-rate-zone-calculator": HeartPulse,
   "text-to-binary": Binary,
   "number-to-words": WholeWord,
+  "ai-image-generator": ImagePlus,
+  "paraphrasing-tool": Repeat2,
+  "ai-summarizer": ListCollapse,
+  "grammar-checker": SpellCheck,
+  "ai-translator": Languages,
+  "caption-generator": MessageSquareText,
+  "game-name-generator": Gamepad2,
+  "ai-email-writer": Mail,
+  "youtube-title-generator": Youtube,
 };
 
 const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {

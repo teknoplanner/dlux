@@ -103,6 +103,15 @@ const W: Record<string, React.ComponentType> = {
   "heart-rate-zone-calculator": dynamic(() => import("./w/HeartRateZones")),
   "text-to-binary": dynamic(() => import("./w/TextToBinary")),
   "number-to-words": dynamic(() => import("./w/NumberToWords")),
+  "ai-image-generator": dynamic(() => import("./ai/AiImageGenerator")),
+  "paraphrasing-tool": dynamic(() => import("./ai/Paraphraser")),
+  "ai-summarizer": dynamic(() => import("./ai/Summarizer")),
+  "grammar-checker": dynamic(() => import("./ai/GrammarChecker")),
+  "ai-translator": dynamic(() => import("./ai/AiTranslator")),
+  "caption-generator": dynamic(() => import("./ai/CaptionGenerator")),
+  "game-name-generator": dynamic(() => import("./ai/GameNameGenerator")),
+  "ai-email-writer": dynamic(() => import("./ai/EmailWriter")),
+  "youtube-title-generator": dynamic(() => import("./ai/YoutubeTitleGenerator")),
 };
 
 export const toolSlugsWithWidget = Object.keys(W);
