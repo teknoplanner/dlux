@@ -1,0 +1,487 @@
+import type { ToolMeta } from "./tools";
+
+export const batch4: ToolMeta[] = [
+  {
+    slug: "character-counter",
+    name: "Character Counter",
+    category: "Text",
+    title: "Character Counter: Count Characters for X, SEO and SMS",
+    description: "Count characters with and without spaces, and check your text against limits for X posts, Google titles, meta descriptions, SMS, Instagram and TikTok.",
+    intro: "Write to the limit. See your character count live, and a bar for each platform turns red when you go over.",
+    steps: ["Type or paste your text.", "Read the character count, with and without spaces.", "Check the platform bars to see what fits."],
+    about: {
+      heading: "Counting characters correctly",
+      body: [
+        "Emoji and accented letters can be made of several code units. This counter counts what you see as one character, so a family emoji counts once, as most apps show it.",
+        "Search engines cut titles by pixel width rather than a fixed count. About 60 characters for titles and 160 for descriptions are safe targets, not hard limits.",
+      ],
+    },
+    faq: [
+      ["Do spaces count?", "Yes, on almost every platform. The “without spaces” figure is for forms that say otherwise."],
+      ["Why is SMS 160?", "A plain-text SMS holds 160 characters. One emoji or special character drops it to 70."],
+      ["Is there a word count too?", "Yes, use the word counter tool."],
+    ],
+  },
+  {
+    slug: "time-calculator",
+    name: "Time Calculator",
+    category: "Time",
+    title: "Time Calculator: Add and Subtract Hours, Minutes, Seconds",
+    description: "Add or subtract hours, minutes and seconds, and get the total as h:m:s, decimal hours and minutes. For timesheets, video lengths, workouts and flights.",
+    intro: "Add up times that do not fit normal maths, such as 1:45 plus 2:30, or take time away, without converting by hand.",
+    steps: ["Enter hours, minutes and seconds on each row.", "Tap + on a row to switch it to subtract.", "Add rows as needed and read the total."],
+    about: {
+      heading: "Why time maths trips people up",
+      body: [
+        "Time is base 60: 1:45 plus 2:30 is 4:15, not 3:75 or 4.15. The calculator carries minutes and seconds for you.",
+        "Decimal hours are what payroll and invoices use: 4 hours 15 minutes is 4.25 hours.",
+      ],
+    },
+    faq: [
+      ["Can I enter 90 minutes?", "Yes. Values over 59 are carried into the next unit."],
+      ["Can the total be negative?", "Yes, if you subtract more than you add. It is shown with a minus sign."],
+      ["How do I find the time between two clock times?", "Use the hours calculator, which handles start and end times."],
+    ],
+  },
+  {
+    slug: "military-time-converter",
+    name: "Military Time Converter",
+    category: "Time",
+    title: "Military Time Converter: 24-Hour to 12-Hour and Back",
+    description: "Convert military (24-hour) time to standard AM/PM time and back, with a full military time chart. For shifts, travel, nursing and the armed forces.",
+    intro: "Read 1900 hours or write 7:45 PM in 24-hour time, in one step, with a chart for quick reference.",
+    steps: ["Type a military time such as 1430.", "Or pick a standard time to get the military version.", "Use the chart below for every hour at a glance."],
+    about: {
+      heading: "How military time works",
+      body: [
+        "The day runs from 0000 (midnight) to 2359. Hours after noon are the 12-hour time plus 12: 3 PM is 1500. Times are spoken as hours, so 1500 is “fifteen hundred hours”.",
+        "Midnight is 0000 at the start of a day. 2400 is sometimes used for the end of a day and equals 0000 of the next.",
+      ],
+    },
+    faq: [
+      ["What is 1700 in normal time?", "5:00 PM."],
+      ["Is 12 PM noon or midnight?", "Noon. In military time noon is 1200 and midnight is 0000."],
+      ["Is a colon used?", "Not in military style (1430). Most other 24-hour clocks write 14:30."],
+    ],
+  },
+  {
+    slug: "unix-timestamp-converter",
+    name: "Unix Timestamp Converter",
+    category: "Converters",
+    title: "Unix Timestamp Converter: Epoch to Date and Back",
+    description: "Convert a Unix timestamp (epoch seconds or milliseconds) to a readable date in your time zone and UTC, or a date to a timestamp. Shows the current epoch live.",
+    intro: "Read a timestamp from a log, database or API, or create one for a date. Seconds and milliseconds are detected automatically.",
+    steps: ["Paste a timestamp to see its date in your time zone and in UTC.", "Or pick a date and time to get its timestamp.", "Copy the current Unix time from the top bar."],
+    about: {
+      heading: "What a Unix timestamp is",
+      body: [
+        "It counts seconds since 1 January 1970 at 00:00 UTC, ignoring leap seconds. JavaScript and Java often use milliseconds instead, which is 1000 times larger; numbers over 100 billion are treated as milliseconds.",
+        "Systems that store the time as a signed 32-bit number run out on 19 January 2038, the “year 2038 problem”. 64-bit timestamps do not.",
+      ],
+    },
+    faq: [
+      ["Is a timestamp tied to a time zone?", "No. It is the same everywhere; only the displayed date changes with the zone."],
+      ["Can it be negative?", "Yes. Negative values are dates before 1970."],
+      ["What format is the UTC line?", "ISO 8601, the format most APIs accept."],
+    ],
+  },
+  {
+    slug: "uuid-generator",
+    name: "UUID Generator",
+    category: "Random",
+    title: "UUID Generator: Random UUID v4 / GUID in Bulk",
+    description: "Generate random UUID v4 (GUID) values, one or up to 100 at a time, with uppercase and no-hyphen options. Uses your browser’s secure random generator.",
+    intro: "Get unique IDs for database rows, test data or file names. Copy one or a whole list.",
+    steps: ["Choose how many UUIDs you need.", "Turn uppercase or hyphens on or off.", "Copy the list or press Generate for new ones."],
+    about: {
+      heading: "Will two UUIDs ever clash?",
+      body: [
+        "A version 4 UUID has 122 random bits. You would need to generate about a billion per second for 85 years before a duplicate became likely.",
+        "These come from crypto.randomUUID, which uses the operating system’s secure random source. GUID is Microsoft’s name for the same format.",
+      ],
+    },
+    faq: [
+      ["Are they stored anywhere?", "No. They are created in your browser."],
+      ["Can I use them as passwords?", "Better not. Use the password generator, which makes stronger, typeable passwords."],
+      ["Does it make UUID v1 or v7?", "No, only v4, the random version most systems use."],
+    ],
+  },
+  {
+    slug: "hash-generator",
+    name: "SHA-256 Hash Generator",
+    category: "Converters",
+    title: "SHA-256 Hash Generator: SHA-1, SHA-384, SHA-512 Online",
+    description: "Generate SHA-256, SHA-1, SHA-384 and SHA-512 hashes of text or a file, to verify downloads and checksums. Runs in your browser with the Web Crypto API.",
+    intro: "Check that a download is the real file by comparing its checksum, or hash a string for a developer task.",
+    steps: ["Choose Text or File.", "Type text, or choose the file to check.", "Compare the hash with the one published by the source."],
+    about: {
+      heading: "Verifying a download",
+      body: [
+        "Many software sites publish a SHA-256 checksum next to the download. If the hash of your file matches exactly, the file has not been altered or corrupted.",
+        "Hashes are one-way: you cannot get the text back from a hash. For storing passwords, use a slow algorithm such as bcrypt or Argon2, not a plain SHA hash.",
+      ],
+    },
+    faq: [
+      ["Is the file uploaded?", "No. It is read and hashed on your device."],
+      ["Why is there no MD5?", "MD5 is broken for security and not built into browsers. SHA-256 is the modern standard."],
+      ["Is uppercase or lowercase hex correct?", "Both are the same value; compare them ignoring case."],
+    ],
+  },
+  {
+    slug: "jwt-decoder",
+    name: "JWT Decoder",
+    category: "Converters",
+    title: "JWT Decoder: Decode a JSON Web Token Online",
+    description: "Decode a JWT to read its header and payload, with issued and expiry times shown as dates. Runs locally, so your token is not sent to any server.",
+    intro: "See what is inside a token while debugging login, API or OAuth issues, and check whether it has expired.",
+    steps: ["Paste the token.", "Read the header and payload.", "Check the expiry line to see if it is still valid."],
+    about: {
+      heading: "Decoding is not verifying",
+      body: [
+        "A JWT is three Base64URL parts: a header, a payload of claims and a signature. Anyone can decode the first two, so never put secrets in a payload.",
+        "Checking the signature needs the server’s secret or public key and should happen on the server. This tool only decodes.",
+      ],
+    },
+    faq: [
+      ["Is my token safe here?", "It never leaves your browser. Still, treat real tokens like passwords and avoid pasting them into unknown sites."],
+      ["What do exp, iat and nbf mean?", "Expiry, issued-at and not-before times, as Unix timestamps."],
+      ["Why does it fail?", "The token is cut off, has extra spaces, or is encrypted (JWE) rather than signed."],
+    ],
+  },
+  {
+    slug: "regex-tester",
+    name: "Regex Tester",
+    category: "Text",
+    title: "Regex Tester: Test JavaScript Regular Expressions Online",
+    description: "Test a regular expression against your text with live highlighting, match count, capture groups and flags (g, i, m, s). Uses JavaScript regex syntax.",
+    intro: "Build and debug a pattern quickly: matches light up as you type, and each capture group is listed.",
+    steps: ["Type the pattern without slashes.", "Tick the flags you need.", "Paste test text and check the highlighted matches and groups."],
+    about: {
+      heading: "A few patterns worth knowing",
+      body: [
+        "\\d matches a digit, \\w a letter, digit or underscore, \\s whitespace and \\b a word boundary. + means one or more, * zero or more and ? makes it optional or lazy.",
+        "Brackets capture groups you can reuse, such as $1 in a replace. This tester uses the JavaScript engine, which matches most other languages for common patterns; lookbehind and named groups work in modern browsers.",
+      ],
+    },
+    faq: [
+      ["Do I need the slashes?", "No. Type the pattern only and set flags with the tick boxes."],
+      ["Why does my pattern hang?", "Patterns like (a+)+ can take very long on some text. The tester stops at 1,000 matches."],
+      ["Is it the same as PCRE or Python?", "Mostly for everyday patterns; some advanced features differ."],
+    ],
+  },
+  {
+    slug: "csv-to-json",
+    name: "CSV to JSON Converter",
+    category: "Converters",
+    title: "CSV to JSON Converter: Convert Spreadsheet Data Online",
+    description: "Convert CSV to JSON with quoted fields, commas inside values, and comma, semicolon or tab delimiters. Numbers and true/false are typed. Copy or download.",
+    intro: "Turn a spreadsheet export into JSON for an app, an API or a config file. Paste the CSV and copy the result.",
+    steps: ["Paste your CSV with a header row.", "Pick the delimiter if it is not a comma.", "Copy the JSON or download it as a file."],
+    about: {
+      heading: "Handling real-world CSV",
+      body: [
+        "Values in double quotes may contain commas, line breaks and doubled quotes (\"\") as in the CSV standard RFC 4180. Excel in many European locales saves with semicolons, so choose that option for those files.",
+        "Numbers with leading zeros, such as postal codes, stay as text so the zeros are not lost. Empty cells become null.",
+      ],
+    },
+    faq: [
+      ["Is my data uploaded?", "No. Conversion runs in your browser."],
+      ["Can I convert JSON to CSV?", "Not with this tool yet."],
+      ["What if a header is empty?", "It becomes column1, column2 and so on."],
+    ],
+  },
+  {
+    slug: "fancy-text-generator",
+    name: "Fancy Text Generator",
+    category: "Text",
+    title: "Fancy Text Generator: Bold, Script and Cool Fonts to Copy",
+    description: "Turn text into bold, italic, script, gothic, bubble, small caps and upside-down letters you can copy and paste into Instagram, TikTok, Discord and game names.",
+    intro: "Make a bio, caption or game name stand out. Type once and copy any of 13 styles.",
+    steps: ["Type your text.", "Find a style you like.", "Press Copy and paste it anywhere."],
+    about: {
+      heading: "How it works",
+      body: [
+        "These are not fonts. Each letter is swapped for a look-alike character from Unicode’s maths and symbol blocks, so the style survives copy and paste into apps that do not allow fonts.",
+        "Not every app or game supports every character. If a style shows boxes, pick another. Screen readers may spell these letters out, so avoid them for important information.",
+      ],
+    },
+    faq: [
+      ["Does it work in Free Fire or Mobile Legends names?", "Some styles do. Games block certain characters, so test a few."],
+      ["Why do some letters look plain?", "A few styles have no symbol for every letter or digit; those stay normal."],
+      ["Can I use it for SEO?", "No. Search engines do not read these as normal words."],
+    ],
+  },
+  {
+    slug: "invisible-character",
+    name: "Invisible Character",
+    category: "Text",
+    title: "Invisible Character: Copy a Blank Space for Names and Chats",
+    description: "Copy an invisible character (Hangul filler, Braille blank, zero-width space) for blank game names, empty messages and hidden spaces. One tap to copy.",
+    intro: "Need a blank name in a game, an empty message or a space that apps do not trim? Copy one of these invisible characters.",
+    steps: ["Pick how many characters you need.", "Press Copy next to the type that suits your app.", "Paste it into the name or message field."],
+    about: {
+      heading: "Which one to use",
+      body: [
+        "The Hangul filler (U+3164) is the most widely accepted in games because apps treat it as a letter rather than a space. The Braille blank (U+2800) works well in chat apps.",
+        "The zero-width space has no width at all and is useful for breaking links or hashtags; some apps strip it. If one type is removed, try another.",
+      ],
+    },
+    faq: [
+      ["Can I get banned for a blank name?", "Most games allow it, but check the game’s rules. Some treat blank names as a violation."],
+      ["Why did the app remove it?", "Some apps trim or block these characters. Try another type, or combine it with a dot."],
+      ["Is it a virus or a trick?", "No. They are standard Unicode characters."],
+    ],
+  },
+  {
+    slug: "yes-or-no-generator",
+    name: "Yes or No Generator",
+    category: "Random",
+    title: "Yes or No Generator: Random Answer to Any Question",
+    description: "Ask a question and get a random yes or no answer, with an optional maybe. Fair, instant and fun for decisions, games and classroom activities.",
+    intro: "Cannot decide? Ask and let chance choose. It is a fair coin with words.",
+    steps: ["Type your question, or leave it blank.", "Turn on Maybe if you want three answers.", "Press Ask."],
+    about: {
+      heading: "Fair by design",
+      body: [
+        "Answers come from your browser’s cryptographic random numbers, so yes and no are exactly 50/50 (or a third each with maybe). Earlier answers have no effect on the next.",
+        "A tip from decision research: notice whether you feel relief or disappointment at the answer. That feeling often tells you what you really wanted.",
+      ],
+    },
+    faq: [
+      ["Is the question used to pick the answer?", "No. The question is only shown in your history."],
+      ["Can it predict the future?", "No. It is pure chance, for fun and small decisions."],
+      ["Is there a wheel version?", "Yes, use Spin the Wheel with Yes and No as choices."],
+    ],
+  },
+  {
+    slug: "week-number",
+    name: "What Week Is It",
+    category: "Time",
+    title: "What Week Is It? ISO Week Number for Any Date",
+    description: "See today’s ISO week number, or the week of any date, with its Monday to Sunday range, the day of the year and how many weeks the year has.",
+    intro: "Find the current week number for planning, payroll or school, or look up the week of any date.",
+    steps: ["Today’s date is filled in.", "Pick any other date to look it up.", "Read the week number and its date range."],
+    about: {
+      heading: "The ISO week rule",
+      body: [
+        "Weeks start on Monday, and week 1 is the week that contains the first Thursday of the year, as set by ISO 8601. That is why 1 January can fall in week 52 or 53 of the previous year.",
+        "Most years have 52 weeks; years that start on a Thursday, or leap years that start on a Wednesday, have 53. 2026 is one of them.",
+      ],
+    },
+    faq: [
+      ["Does the US use the same week numbers?", "Not always. US calendars often start weeks on Sunday with week 1 containing 1 January, so numbers can differ by one."],
+      ["What week number is Excel’s ISOWEEKNUM?", "The same as this tool."],
+      ["Which week is Christmas in?", "Pick 25 December to see it."],
+    ],
+  },
+  {
+    slug: "electricity-cost-calculator",
+    name: "Electricity Cost Calculator",
+    category: "Money",
+    title: "Electricity Cost Calculator: Cost to Run an Appliance",
+    description: "Work out how much electricity an appliance uses and what it costs per day, month and year, from its wattage, hours of use and your price per kWh.",
+    intro: "Find out what your air conditioner, heater or gaming PC really costs to run, and where to save on your bill.",
+    steps: ["Pick a device or enter its wattage from the label.", "Enter the hours you use it per day.", "Enter your price per kWh from your bill."],
+    about: {
+      heading: "From watts to money",
+      body: [
+        "Energy is power times time: a 1000 W device running for one hour uses 1 kWh. Multiply by your price per kWh for the cost.",
+        "The label shows the maximum power. Fridges, air conditioners and PCs cycle up and down, so real use is often 30% to 60% of the label; a plug-in energy meter gives exact numbers.",
+      ],
+    },
+    faq: [
+      ["Where do I find the price per kWh?", "On your electricity bill or your provider’s tariff page. It is often lower at night on time-of-use plans."],
+      ["What does standby cost?", "Enter the standby watts (often 0.5 to 5 W) and 24 hours."],
+      ["Is a month 30 days?", "It is the average month, 30.42 days."],
+    ],
+  },
+  {
+    slug: "fuel-cost-calculator",
+    name: "Fuel Cost Calculator",
+    category: "Money",
+    title: "Fuel Cost Calculator: Trip Cost from Distance and MPG",
+    description: "Calculate the fuel cost of a road trip from distance, fuel economy (L/100 km, km/L or MPG) and fuel price. Split the cost between passengers.",
+    intro: "Budget a road trip or split petrol money fairly. Enter the distance, your car’s fuel use and the price at the pump.",
+    steps: ["Choose the fuel economy unit your car uses.", "Enter the distance, economy and fuel price.", "Turn on round trip and set the number of people to split."],
+    about: {
+      heading: "Getting a realistic number",
+      body: [
+        "Use your real-world economy rather than the brochure figure, which is usually 10% to 20% better than everyday driving. Motorway speeds, air conditioning and a full car all raise fuel use.",
+        "L/100 km is lower for better cars; km/L and MPG are higher. MPG here is the US gallon (3.785 litres).",
+      ],
+    },
+    faq: [
+      ["Does it include tolls or parking?", "No. Add them to the total yourself."],
+      ["How do I find my car’s economy?", "Fill the tank, reset the trip meter, drive, then divide the litres to refill by the distance."],
+      ["What about electric cars?", "Use the electricity cost calculator with the kWh the car used."],
+    ],
+  },
+  {
+    slug: "unit-price-calculator",
+    name: "Unit Price Calculator",
+    category: "Money",
+    title: "Unit Price Calculator: Which Size Is Cheaper?",
+    description: "Compare prices of different pack sizes to find the best value per gram, millilitre or piece. Add as many items as you like and see the cheapest at a glance.",
+    intro: "Is the big pack really cheaper? Enter each price and size and the best deal lights up.",
+    steps: ["Enter the price and quantity of each option in the same unit.", "Add more items if you are comparing several.", "The cheapest per unit is highlighted, with how much more the others cost."],
+    about: {
+      heading: "When bigger is not cheaper",
+      body: [
+        "Supermarkets often price larger packs higher per unit, especially when the smaller one is on promotion. Comparing the price per 100 g or 100 ml is the only reliable check.",
+        "Value also depends on use: a cheaper large pack that goes off before you finish it is not a saving.",
+      ],
+    },
+    faq: [
+      ["Can I compare kg with g?", "Convert first so all items use the same unit, such as grams."],
+      ["Does it work for multipacks?", "Yes. Enter the total quantity, such as 6 × 330 ml = 1980."],
+      ["Why per 100?", "It gives easy-to-read numbers for small prices per gram or ml."],
+    ],
+  },
+  {
+    slug: "ovulation-calculator",
+    name: "Ovulation Calculator",
+    category: "Health",
+    title: "Ovulation Calculator: Fertile Window and Ovulation Date",
+    description: "Estimate your ovulation date and most fertile days from your last period and cycle length, with dates for the next three cycles. Free and private.",
+    intro: "Plan for pregnancy by knowing your likely fertile days. Enter your last period and usual cycle length.",
+    steps: ["Pick the first day of your last period.", "Set your average cycle length.", "Read your fertile window and estimated ovulation day."],
+    about: {
+      heading: "How the estimate is made",
+      body: [
+        "Ovulation usually happens about 14 days before the next period starts, so in a 28-day cycle it falls around day 14 and in a 32-day cycle around day 18.",
+        "Sperm can survive up to five days, so the fertile window is the five days before ovulation and the day of it. Cycles vary month to month, which is why this is an estimate.",
+      ],
+    },
+    faq: [
+      ["Can I use this to avoid pregnancy?", "No. Calendar estimates are not reliable as contraception."],
+      ["What if my cycles are irregular?", "Use your average, but ovulation tests or temperature tracking will be more accurate."],
+      ["Is my data saved?", "No. Nothing leaves your device."],
+    ],
+  },
+  {
+    slug: "macro-calculator",
+    name: "Macro Calculator",
+    category: "Health",
+    title: "Macro Calculator: Protein, Carbs and Fat for Your Goal",
+    description: "Calculate daily calories and grams of protein, carbs and fat to lose fat, maintain or build muscle, from your age, weight, height and activity level.",
+    intro: "Turn a calorie target into a simple daily plan of protein, fat and carbs that fits your goal.",
+    steps: ["Enter your sex, age, weight, height and activity.", "Pick your goal.", "Adjust the fat share if you prefer, and read your daily grams."],
+    about: {
+      heading: "How the split is set",
+      body: [
+        "Calories start from the Mifflin-St Jeor formula times your activity level, then a deficit or surplus for your goal. Protein is set by body weight (1.6 to 2.0 g per kg), the range sports nutrition research supports for keeping or building muscle.",
+        "Fat is a share of calories (20% to 40%) and carbohydrate fills the rest. Hitting protein and total calories matters most; the exact carb and fat split is personal preference.",
+      ],
+    },
+    faq: [
+      ["How many calories are in each gram?", "Protein and carbs 4 kcal, fat 9 kcal."],
+      ["Should I eat the same every day?", "Weekly averages matter more than any single day."],
+      ["Is it suitable for teens?", "No. Growing teens need different targets; ask a doctor or dietitian."],
+    ],
+  },
+  {
+    slug: "ideal-weight-calculator",
+    name: "Ideal Weight Calculator",
+    category: "Health",
+    title: "Ideal Weight Calculator: Healthy Weight for Your Height",
+    description: "Find a healthy weight range for your height from BMI, plus the Devine, Robinson, Miller and Hamwi ideal body weight formulas. In kg or lb.",
+    intro: "See a healthy weight range for your height, and how the classic ideal weight formulas compare.",
+    steps: ["Pick your sex and units.", "Enter your height.", "Read the healthy BMI range and the four formula results."],
+    about: {
+      heading: "Many formulas, one range",
+      body: [
+        "The formulas were made for medical dosing, not appearance, and they give different answers: for a 165 cm woman they range from about 56 to 60 kg. Seeing them side by side shows there is no single perfect number.",
+        "The BMI range (18.5 to 24.9) is the most widely used guide. It does not account for muscle, so athletes may sit above it and be perfectly healthy.",
+      ],
+    },
+    faq: [
+      ["Which formula is best?", "None is clearly best. The BMI range is a sensible target for most adults."],
+      ["Does frame size matter?", "Yes. People with a larger frame often sit near the top of the range."],
+      ["Is it for children?", "No. Children use age-specific growth charts."],
+    ],
+  },
+  {
+    slug: "one-rep-max-calculator",
+    name: "One Rep Max Calculator",
+    category: "Health",
+    title: "One Rep Max Calculator: Estimate Your 1RM Safely",
+    description: "Estimate your one-rep max from any weight and reps with the Epley and Brzycki formulas, plus a training chart of 60% to 95% loads. For bench, squat and deadlift.",
+    intro: "Find your max without testing it. Enter a set you did and get your estimated 1RM and the weights for each training percentage.",
+    steps: ["Enter the weight you lifted and how many clean reps you did.", "Pick kg or lb.", "Use the percentage chart to plan your sets."],
+    about: {
+      heading: "How accurate is it?",
+      body: [
+        "Estimates are closest with sets of 2 to 10 reps taken near failure. Epley tends to read a little higher than Brzycki at higher reps, so the headline number is their average.",
+        "Programmes often prescribe work as a percentage of 1RM: around 85% for heavy triples, 75% for sets of 8 and 65% for sets of 12 to 15.",
+      ],
+    },
+    faq: [
+      ["Should beginners test a true 1RM?", "Usually not. An estimate from a 5-rep set is safer and accurate enough."],
+      ["Does it work for every lift?", "Best for barbell lifts; less reliable for machines and isolation exercises."],
+      ["Why limit to 30 reps?", "Beyond that the formulas stop being meaningful."],
+    ],
+  },
+  {
+    slug: "heart-rate-zone-calculator",
+    name: "Heart Rate Zone Calculator",
+    category: "Health",
+    title: "Heart Rate Zone Calculator: Training Zones 1 to 5",
+    description: "Work out your five heart rate training zones with the Karvonen method, from age and resting heart rate, or your tested maximum. For running, cycling and cardio.",
+    intro: "Train at the right effort. Get personal heart rate ranges for easy, aerobic, threshold and maximum work.",
+    steps: ["Enter your age.", "Enter your resting heart rate, measured on waking.", "Add a tested max heart rate if you know it, then read your zones."],
+    about: {
+      heading: "Why resting heart rate matters",
+      body: [
+        "The Karvonen method uses heart rate reserve, the gap between your maximum and resting rate, so fitter people with a low resting rate get zones that fit them better than a plain percentage of maximum.",
+        "Most endurance plans put about 80% of training in zones 1 and 2, with a small amount of hard work in zones 4 and 5.",
+      ],
+    },
+    faq: [
+      ["How do I measure resting heart rate?", "Count your pulse for 60 seconds in bed after waking, on a few mornings, and use the average."],
+      ["Why are my watch zones different?", "Watches often use a percentage of max heart rate instead of reserve."],
+      ["Is it safe for everyone?", "If you have a heart condition or take beta blockers, ask your doctor for your target zones."],
+    ],
+  },
+  {
+    slug: "text-to-binary",
+    name: "Text to Binary Converter",
+    category: "Converters",
+    title: "Text to Binary Converter: Binary Code Translator",
+    description: "Translate text to binary code and binary back to text, with full UTF-8 support for accents and emoji. Eight bits per character byte. Copy in one tap.",
+    intro: "See how computers store your words, or decode a binary message from a puzzle or class exercise.",
+    steps: ["Choose Text to binary or Binary to text.", "Type your text or paste the 0s and 1s.", "Copy the result."],
+    about: {
+      heading: "From letters to bits",
+      body: [
+        "Each character becomes one or more bytes using UTF-8, and each byte is written as eight bits. The letter A is 65, which is 01000001.",
+        "Plain English letters take one byte. Accented letters take two and most emoji take four, which is why they produce longer binary.",
+      ],
+    },
+    faq: [
+      ["Do spaces between bytes matter?", "No. They are ignored when decoding."],
+      ["Why does decoding fail?", "The number of bits must be a multiple of 8, using only 0 and 1."],
+      ["Is this ASCII?", "For English letters, UTF-8 and ASCII give the same bytes."],
+    ],
+  },
+  {
+    slug: "number-to-words",
+    name: "Number to Words Converter",
+    category: "Converters",
+    title: "Number to Words Converter: Spell Out Numbers and Cheques",
+    description: "Spell out any number in English words, up to the quadrillions, with cheque wording for amounts like 1,250.75. Handles negatives and commas. Copy in one tap.",
+    intro: "Write a number in words for a cheque, a contract or homework, without second-guessing the hyphens.",
+    steps: ["Type the number, with or without commas.", "Read it in words.", "Copy the plain words or the cheque wording."],
+    about: {
+      heading: "Writing numbers in words",
+      body: [
+        "Numbers from 21 to 99 take a hyphen: forty-two. British English adds “and” after hundreds (one hundred and five); American usage often leaves it out. This tool uses the “and” form.",
+        "On cheques the cents are written as a fraction of 100, such as “and 75/100”, so the amount cannot easily be changed.",
+      ],
+    },
+    faq: [
+      ["How large a number can it spell?", "Up to 999 quadrillion (just under 10 to the power 18)."],
+      ["Does it do decimals in words?", "Only the cheque form, as cents over 100."],
+      ["Does it support other languages?", "English only for now."],
+    ],
+  },
+];

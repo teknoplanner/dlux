@@ -8,6 +8,7 @@ import {
   Binary, Globe, AlarmClock, Hourglass, CalendarPlus, Clock, Braces, FileCode, Link2, Link as LinkIcon, ListX, AlignLeft,
   MousePointerClick, Zap, Users, Disc3, QrCode,
   AudioWaveform, Baby, BedDouble, Code, CreditCard, Diff, FileDown, GlassWater, Images, ListOrdered, Mic, Monitor, MonitorSmartphone, Mouse, Music, PiggyBank, Radio, Scaling, SquareFunction, Volume2,
+  Calendar, CalendarDays, CalendarHeart, CircleHelp, Clock4, Dumbbell, EyeOff, Fingerprint, Fuel, HeartPulse, LetterText, Plug, Regex, Salad, Sheet, Weight, WholeWord,
   type LucideIcon,
 } from "lucide-react";
 import { fieldClass } from "@/components/ui/form";
@@ -54,6 +55,29 @@ const ICONS: Record<string, LucideIcon> = {
   "mic-test": Mic,
   "screen-resolution": MonitorSmartphone,
   "morse-code-translator": Radio,
+  "character-counter": LetterText,
+  "time-calculator": Timer,
+  "military-time-converter": Clock4,
+  "unix-timestamp-converter": Calendar,
+  "uuid-generator": Fingerprint,
+  "hash-generator": Hash,
+  "jwt-decoder": KeyRound,
+  "regex-tester": Regex,
+  "csv-to-json": Sheet,
+  "fancy-text-generator": Type,
+  "invisible-character": EyeOff,
+  "yes-or-no-generator": CircleHelp,
+  "week-number": CalendarDays,
+  "electricity-cost-calculator": Plug,
+  "fuel-cost-calculator": Fuel,
+  "unit-price-calculator": Scale,
+  "ovulation-calculator": CalendarHeart,
+  "macro-calculator": Salad,
+  "ideal-weight-calculator": Weight,
+  "one-rep-max-calculator": Dumbbell,
+  "heart-rate-zone-calculator": HeartPulse,
+  "text-to-binary": Binary,
+  "number-to-words": WholeWord,
 };
 
 const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {

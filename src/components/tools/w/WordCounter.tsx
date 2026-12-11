@@ -19,7 +19,7 @@ export default function WordCounter() {
         <Stat label="Paragraphs" value={s.paragraphs.toLocaleString()} />
         <Stat label="Reading time" value={mins(s.readingMin)} />
         <Stat label="Speaking time" value={mins(s.speakingMin)} />
-        <div className="flex items-stretch gap-2">
+        <div className="col-span-2 flex items-stretch gap-2 sm:col-span-1">
           <CopyButton text={t} className="flex-1" />
           <Button variant="secondary" className="flex-1" onClick={() => setT("")} disabled={!t}>Clear</Button>
         </div>

@@ -105,3 +105,29 @@ const df = c3.diffLines("a\nb\nc", "a\nc\nd"); assert.deepEqual(df.map((x) => x.
 assert.equal(c3.htmlEncode('<a href="x">é</a>'), "&lt;a href=&quot;x&quot;&gt;é&lt;/a&gt;"); assert.equal(c3.htmlEncode("é", true), "&#233;");
 near(c3.convertSens(1, "CS2 / CS:GO", "Valorant"), 0.3143, 0.001); near(c3.cmPer360(1, "CS2 / CS:GO", 800), 51.95, 0.05);
 console.log("tools calc3 ok");
+
+// Batch 4 maths
+const c4 = await import("../src/lib/tools/calc4.ts");
+assert.equal(c4.militaryToCivil("1430"), "2:30 PM"); assert.equal(c4.militaryToCivil("00:05"), "12:05 AM"); assert.equal(c4.militaryToCivil("2400"), "12:00 AM"); assert.equal(c4.militaryToCivil("2460"), null);
+assert.equal(c4.to24(12, 0, false), 0); assert.equal(c4.to24(12, 30, true), 750);
+assert.equal(c4.sumTimes([{ sign: 1, h: 1, m: 30, s: 0 }, { sign: -1, h: 0, m: 45, s: 0 }]), 2700); assert.deepEqual(c4.hms(-3725), { neg: true, h: 1, m: 2, s: 5 });
+assert.deepEqual(c4.isoWeek(new Date(2026, 0, 1)), { year: 2026, week: 1 }); assert.deepEqual(c4.isoWeek(new Date(2027, 0, 1)), { year: 2026, week: 53 });
+assert.deepEqual(c4.isoWeek(new Date(2024, 11, 30)), { year: 2025, week: 1 }); assert.equal(c4.weeksInYear(2026), 53); assert.equal(c4.weeksInYear(2025), 52);
+near(c4.electricityCost(1000, 2, 0.15).day, 0.3); near(c4.electricityCost(100, 24, 0.2).year, 175.2);
+near(c4.fuelCost(500, 8, "l100", 1.5).cost, 60); near(c4.fuelCost(300, 30, "mpg", 3.5).cost, 35); near(c4.fuelCost(120, 12, "kml", 10000).fuel, 10);
+const ov = c4.ovulation(new Date(2026, 0, 1), 28); assert.equal(ov.ovulation.getDate(), 15); assert.equal(ov.fertileStart.getDate(), 10); assert.equal(ov.nextPeriod.getDate(), 29);
+const mc = c4.macros(2000, 70, 1.6, 30); near(mc.protein, 112); near(mc.fat, 66.667, 0.01); near(mc.carbs, 238);
+const iw = c4.idealWeight("male", 177.8); near(iw.devine, 73, 0.01); near(iw.robinson, 71, 0.01);
+near(c4.oneRepMax(100, 5).epley, 116.667, 0.01); near(c4.oneRepMax(100, 5).brzycki, 112.5); near(c4.oneRepMax(100, 1).epley, 100);
+const hz = c4.hrZones(30, 60); assert.equal(hz.max, 190); assert.deepEqual(hz.zones[0], [125, 138]);
+assert.equal(c4.textToBinary("Hi"), "01001000 01101001"); assert.equal(c4.binaryToText("01001000 01101001"), "Hi"); assert.equal(c4.binaryToText(c4.textToBinary("é😀")), "é😀"); assert.equal(c4.binaryToText("0101"), null);
+assert.equal(c4.numberToWords("1234567"), "one million two hundred and thirty-four thousand five hundred and sixty-seven");
+assert.equal(c4.numberToWords("-15"), "minus fifteen"); assert.equal(c4.numberToWords("1000000"), "one million"); assert.equal(c4.numberToWords("1.5"), null);
+assert.equal(c4.checkWords("1,250.5"), "One thousand two hundred and fifty and 50/100");
+assert.deepEqual(c4.parseCsv('a,b\n"x, y","he said ""hi"""\r\n1,\n'), [["a", "b"], ["x, y", 'he said "hi"'], ["1", ""]]);
+assert.deepEqual(c4.csvToJson("name,age,zip\nAna,31,02134\nBo,,x"), [{ name: "Ana", age: 31, zip: "02134" }, { name: "Bo", age: null, zip: "x" }]);
+const jw = c4.decodeJwt("eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c");
+assert.equal(jw.header.alg, "HS256"); assert.equal(jw.payload.name, "John Doe"); assert.equal(c4.decodeJwt("nope"), null);
+assert.equal(c4.fancy("Ab1", "Bold"), "𝐀𝐛𝟏"); assert.equal(c4.fancy("hi", "Italic"), "ℎ𝑖"); assert.equal(c4.fancy("abc", "Circled"), "ⓐⓑⓒ"); assert.equal(c4.fancy("hey!", "Upside down"), "¡ʎǝɥ");
+assert.equal(c4.fancy("Rex", "Double-struck"), "ℝ𝕖𝕩"); assert.equal(c4.fancy("go", "Small caps"), "ɢᴏ");
+console.log("tools calc4 ok");
