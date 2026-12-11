@@ -41,6 +41,8 @@ try {
     }
   }
 
+  const { isThinEn } = loadTs("src/data/articles/types.ts");
+
   // Sort articles by publishedDate desc
   allArticles.sort((a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime());
 
@@ -93,6 +95,7 @@ try {
   addUrl(`${baseUrl}/privacy/`, nowIso, "monthly", "0.7");
   addUrl(`${baseUrl}/contact/`, nowIso, "monthly", "0.7");
   addUrl(`${baseUrl}/terms/`, nowIso, "monthly", "0.7");
+  addUrl(`${baseUrl}/about/`, nowIso, "monthly", "0.7");
 
   // App Routes
   for (const app of appsList) {
@@ -106,13 +109,13 @@ try {
     const slugEn = art.slugEn || art.slug;
     addUrl(`${baseUrl}/blog/${art.slug}/`, artDate, "weekly", "0.8", [
       { lang: "id", href: `${baseUrl}/blog/${art.slug}/` },
-      { lang: "en", href: `${baseUrl}/en/blog/${slugEn}/` },
+      ...(isThinEn(art) ? [] : [{ lang: "en", href: `${baseUrl}/en/blog/${slugEn}/` }]),
     ]);
   }
 
   // English Blog Articles
   for (const art of allArticles) {
-    if (art.noindex) continue;
+    if (art.noindex || isThinEn(art)) continue;
     const artDate = new Date(art.publishedDate).toISOString();
     const slugEn = art.slugEn || art.slug;
     addUrl(`${baseUrl}/en/blog/${slugEn}/`, artDate, "weekly", "0.8", [

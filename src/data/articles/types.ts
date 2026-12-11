@@ -46,3 +46,11 @@ export interface ArticleItem {
   // Older templated posts kept live for their URLs but hidden from search until rewritten.
   noindex?: boolean;
 }
+
+// English sections that are much shorter than a real guide are kept live but out of search (and out of AdSense review)
+// until rewritten. shortcut: length is a rough proxy for quality; review the list by hand when rewriting.
+export const THIN_EN_CHARS = 1600;
+export function isThinEn(a: Pick<ArticleItem, "sectionsEn">) {
+  const n = (a.sectionsEn || []).reduce((s, x) => s + x.content.join(" ").length + (x.bulletPoints || []).join(" ").length, 0);
+  return n < THIN_EN_CHARS;
+}

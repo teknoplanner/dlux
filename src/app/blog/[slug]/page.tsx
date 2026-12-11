@@ -1,3 +1,4 @@
+import { isThinEn } from "@/data/articles/types";
 import React from "react";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
@@ -36,7 +37,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
       languages: {
         "x-default": `${developer.website}/blog/${article.slug}/`,
         id: `${developer.website}/blog/${article.slug}/`,
-        en: `${developer.website}/en/blog/${article.slugEn}/`,
+        ...(isThinEn(article) ? {} : { en: `${developer.website}/en/blog/${article.slugEn}/` }),
       },
     },
     openGraph: {

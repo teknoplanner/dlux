@@ -1,3 +1,4 @@
+import { isThinEn } from "@/data/articles/types";
 import React from "react";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
@@ -35,7 +36,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: { absolute: `${seoTitle(article.metaTitleEn)} | D Lucky X` },
     description: seoDescription(article.metaDescriptionEn),
     keywords: article.keywordsEn,
-    robots: article.noindex ? { index: false, follow: true } : undefined,
+    robots: article.noindex || isThinEn(article) ? { index: false, follow: true } : undefined,
     alternates: {
       canonical: `${developer.website}/en/blog/${article.slugEn}/`,
       languages: {

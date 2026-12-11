@@ -6,14 +6,14 @@ import { generateBreadcrumbSchema } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: { absolute: "Privacy Policy | D Lucky X Android Studio" },
-  description: "Official Google Play Data Safety and Privacy Policy for D Lucky X Android applications and games.",
+  description: "Privacy policy for the dluckyx.cloud website (advertising, cookies, analytics) and for D Lucky X Android apps and games.",
   alternates: {
     canonical: `${developer.website}/privacy/`,
     languages: { "x-default": `${developer.website}/privacy/` },
   },
   openGraph: {
     title: "Privacy Policy | D Lucky X Android Studio",
-    description: "Official Google Play Data Safety and Privacy Policy for D Lucky X Android applications and games.",
+    description: "Privacy policy for the dluckyx.cloud website (advertising, cookies, analytics) and for D Lucky X Android apps and games.",
     url: `${developer.website}/privacy/`,
     type: "website",
   },
@@ -44,9 +44,9 @@ export default function PrivacyPage() {
 
         <header className="mb-12">
           <h1 className="font-display font-bold tracking-tight text-slate-950 text-4xl sm:text-5xl">Privacy Policy</h1>
-          <p className="mt-3 text-slate-600">Last updated: October 8, 2026</p>
+          <p className="mt-3 text-slate-600">Last updated: December 11, 2026</p>
           <p className="mt-6 max-w-2xl text-lg text-slate-700 leading-relaxed">
-            How D Lucky X apps handle your data, as declared in the Google Play Data Safety section of each app listing.
+            How this website (dluckyx.cloud) and the D Lucky X Android apps handle your data.
           </p>
         </header>
 
@@ -70,6 +70,34 @@ export default function PrivacyPage() {
               <dd className="mt-1 text-slate-700 leading-relaxed">Our educational titles comply with Google Play Designed for Families and COPPA regulations.</dd>
             </div>
           </dl>
+        </section>
+
+        <section aria-labelledby="website" className="mb-14 space-y-3 text-slate-700 text-base leading-7">
+          <h2 id="website" className="font-display font-bold text-2xl text-slate-950">This website: ads, cookies and analytics</h2>
+          <p>
+            dluckyx.cloud shows ads served by Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on
+            your previous visits to this website or other websites. Google&apos;s use of advertising cookies enables it and its partners
+            to serve ads to you based on your visit to this site and other sites on the Internet.
+          </p>
+          <p>
+            You can opt out of personalised advertising in{" "}
+            <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-800 underline underline-offset-2">Google Ads Settings</a>, or opt out of
+            some third-party vendors&apos; cookies at{" "}
+            <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-800 underline underline-offset-2">aboutads.info</a>. Read{" "}
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-800 underline underline-offset-2">how Google uses information from sites that use its services</a>.
+          </p>
+          <p>
+            We use Google Analytics to count visits and see which pages are read. It uses cookies and collects data such as pages
+            viewed, approximate location and device type. We do not receive your name or email from it.
+          </p>
+          <p>
+            Some pages link to products on Amazon and Shopee. If you buy through those links we may earn a commission at no extra cost
+            to you. Those shops set their own cookies after you leave this site.
+          </p>
+          <p>
+            The free tools under /en/tools/ run in your browser. Text and numbers you type into them are not sent to our server.
+            If you write to us through the contact form, we use your name and email only to reply.
+          </p>
         </section>
 
         {/* Detailed Policy Text */}

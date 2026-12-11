@@ -24,6 +24,9 @@ export const Footer: React.FC = () => {
             <a href={developer.playStoreUrl} target="_blank" rel="noopener noreferrer" className={`${link} font-bold text-emerald-800`}>
               Google Play
             </a>
+            <Link href="/about/" className={`${link} font-bold`}>
+              About
+            </Link>
             <Link href="/contact/" className={`${link} font-bold`}>
               Contact
             </Link>
