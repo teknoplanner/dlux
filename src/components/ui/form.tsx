@@ -139,7 +139,7 @@ export function Tabs({ tabs, defaultValue }: { tabs: { value: string; label: str
     <RTabs.Root defaultValue={defaultValue || tabs[0].value}>
       <RTabs.List className="mb-5 flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1">
         {tabs.map((t) => (
-          <RTabs.Trigger key={t.value} value={t.value} className={cx("min-h-[38px] flex-1 whitespace-nowrap rounded-lg px-3 text-sm font-semibold text-slate-600 data-[state=active]:bg-white data-[state=active]:text-emerald-800 data-[state=active]:shadow-sm", ring)}>
+          <RTabs.Trigger key={t.value} value={t.value} className={cx("min-h-[44px] flex-1 whitespace-nowrap rounded-lg px-3 text-sm font-semibold text-slate-600 data-[state=active]:bg-white data-[state=active]:text-emerald-800 data-[state=active]:shadow-sm", ring)}>
             {t.label}
           </RTabs.Trigger>
         ))}
