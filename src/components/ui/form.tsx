@@ -37,13 +37,13 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(({ label, hi
 });
 Input.displayName = "Input";
 
-export const Textarea = React.forwardRef<HTMLTextAreaElement, React.TextareaHTMLAttributes<HTMLTextAreaElement> & { label?: string }>(
-  ({ label, className, id, ...p }, ref) => {
+export const Textarea = React.forwardRef<HTMLTextAreaElement, React.TextareaHTMLAttributes<HTMLTextAreaElement> & { label?: string; hint?: string }>(
+  ({ label, hint, className, id, ...p }, ref) => {
     const auto = useId();
     const iid = id || auto;
     return (
       <div className={className}>
-        {label && <Label htmlFor={iid}>{label}</Label>}
+        {label && <Label htmlFor={iid} hint={hint}>{label}</Label>}
         <textarea ref={ref} id={iid} className={cx(fieldClass, "min-h-[180px] py-3 leading-relaxed resize-y")} {...p} />
       </div>
     );

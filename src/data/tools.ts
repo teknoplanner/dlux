@@ -1,3 +1,5 @@
+import { batch2 } from "./tools-batch2.ts";
+
 // Registry of free browser tools under /en/tools/. Pure data: the sitemap script reads it too.
 
 export type ToolCategory = "Calculators" | "Money" | "Text" | "Random" | "Time" | "Converters" | "Gaming" | "Education";
@@ -490,6 +492,8 @@ export const tools: ToolMeta[] = [
     product: "finger-sleeves",
   },
 ];
+
+tools.push(...batch2);
 
 export const getTool = (slug: string) => tools.find((t) => t.slug === slug);
 

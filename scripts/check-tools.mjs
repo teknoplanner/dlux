@@ -57,3 +57,29 @@ for (const t of tools) {
   assert.ok(!JSON.stringify(t).includes("—"), `em dash in ${t.slug}`);
 }
 console.log(`tool registry ok (${tools.length} tools)`);
+
+// Batch 2 maths
+const c2 = await import("../src/lib/tools/calc2.ts");
+near(c2.bmr("male", 80, 180, 30), 1780); near(c2.bmr("female", 60, 165, 25), 1345.25);
+near(c2.discount(80, 25).final, 60); near(c2.discount(100, 20, 10).final, 72); near(c2.discount(100, 20, 10).effectivePct, 28);
+near(c2.addTax(100, 11).gross, 111); near(c2.removeTax(111, 11).net, 100);
+near(c2.payFromHourly(20, 40).year, 41600); near(c2.hourlyFromYear(41600, 40), 20);
+assert.deepEqual(c2.parseNumbers("1, 2.5; 3\n-4 1,5"), [1, 2.5, 3, -4, 1.5]);
+const st = c2.stats([2, 4, 4, 4, 5, 5, 7, 9]);
+near(st.mean, 5); near(st.median, 4.5); assert.deepEqual(st.mode, [4]); near(st.sd, 2); near(st.sampleSd, 2.138, 0.001);
+assert.equal(c2.stats([]), null); assert.deepEqual(c2.stats([1, 2, 3]).mode, []);
+assert.deepEqual(c2.fracOp([1, 2], "+", [1, 3]), [5, 6]); assert.deepEqual(c2.fracOp([3, 4], "÷", [3, 8]), [2, 1]);
+assert.deepEqual(c2.fracOp([1, 2], "-", [3, 4]), [-1, 4]); assert.equal(c2.fracOp([1, 2], "÷", [0, 3]), null);
+assert.deepEqual(c2.ratioOf(1920, 1080), [16, 9]);
+near(c2.weightedAverage([{ score: 90, weight: 30 }, { score: 80, weight: 70 }]).avg, 83);
+near(c2.finalNeeded(85, 90, 40), 97.5);
+assert.equal(c2.parseDuration("1:02:03"), 3723); assert.equal(c2.fmtDuration(3723), "1:02:03"); assert.equal(c2.fmtDuration(305), "5:05");
+assert.equal(c2.convertBase("ff", 16), 255n); assert.equal(c2.convertBase("0b1010", 2), 10n); assert.equal(c2.convertBase("12", 2), null);
+assert.equal(c2.slugify("Héllo, World & Friends!"), "hello-world-and-friends");
+const dd = c2.dedupeLines("b\na\nB\n\na", { ignoreCase: true, trim: true, removeEmpty: true, sort: "az" });
+assert.equal(dd.text, "a\nb"); assert.equal(dd.removed, 3);
+assert.equal(c2.lorem("words", 5).split(" ").length, 5); assert.ok(c2.lorem("paragraphs", 3).startsWith("Lorem ipsum dolor sit amet"));
+assert.equal(c2.lorem("paragraphs", 3).split("\n\n").length, 3);
+const teams = c2.splitTeams([1, 2, 3, 4, 5], 2, (a) => a); assert.deepEqual(teams, [[1, 3, 5], [2, 4]]);
+assert.equal(c2.shiftMinutes("09:00", "17:30", 30), 480); assert.equal(c2.shiftMinutes("22:00", "06:00"), 480); assert.ok(Number.isNaN(c2.shiftMinutes("25:00", "06:00")));
+console.log("tools calc2 ok");

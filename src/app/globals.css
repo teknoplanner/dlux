@@ -191,3 +191,7 @@ body {
   .ws-sheet { border: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; border-radius: 0 !important; }
   .ws-break { break-before: page; }
 }
+
+/* Narrow time fields in the hours calculator: the picker icon steals the space on phones; tapping still opens the picker. */
+.time-compact input[type="time"] { padding-left: 0.6rem; padding-right: 0.6rem; }
+.time-compact input[type="time"]::-webkit-calendar-picker-indicator { display: none; }

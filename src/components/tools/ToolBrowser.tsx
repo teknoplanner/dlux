@@ -4,6 +4,9 @@ import Link from "next/link";
 import {
   Banknote, Cake, Calculator, CalendarRange, CaseSensitive, Coins, Crosshair, Dices, GraduationCap, Hash, Keyboard,
   KeyRound, Landmark, Palette, Percent, Receipt, Ruler, Scale, Search, Shuffle, Timer, TrendingUp, Type, Watch, X,
+  House, Flame, Tag, ReceiptText, Wallet, Sigma, ChartNoAxesColumn, Divide, RectangleHorizontal, ClipboardList, Target, Footprints,
+  Binary, Globe, AlarmClock, Hourglass, CalendarPlus, Clock, Braces, FileCode, Link2, Link as LinkIcon, ListX, AlignLeft,
+  MousePointerClick, Zap, Users, Disc3, QrCode,
   type LucideIcon,
 } from "lucide-react";
 import { fieldClass } from "@/components/ui/form";
@@ -17,6 +20,14 @@ const ICONS: Record<string, LucideIcon> = {
   "random-number-generator": Hash, "coin-flip": Coins, "dice-roller": Dices, "random-name-picker": Shuffle,
   "online-timer": Timer, stopwatch: Watch, "typing-speed-test": Keyboard, "gpa-calculator": GraduationCap,
   "roman-numeral-converter": Landmark, "free-fire-sensitivity": Crosshair, "math-worksheet-generator": Calculator,
+  "mortgage-calculator": House, "calorie-calculator": Flame, "discount-calculator": Tag, "sales-tax-calculator": ReceiptText,
+  "salary-calculator": Wallet, "average-calculator": Sigma, "standard-deviation-calculator": ChartNoAxesColumn, "fraction-calculator": Divide,
+  "aspect-ratio-calculator": RectangleHorizontal, "grade-calculator": ClipboardList, "final-grade-calculator": Target, "pace-calculator": Footprints,
+  "binary-converter": Binary, "time-zone-converter": Globe, "pomodoro-timer": AlarmClock, "countdown-to-date": Hourglass,
+  "date-calculator": CalendarPlus, "hours-calculator": Clock, "json-formatter": Braces, "base64-encode-decode": FileCode,
+  "url-encode-decode": Link2, "slug-generator": LinkIcon, "remove-duplicate-lines": ListX, "lorem-ipsum-generator": AlignLeft,
+  "click-speed-test": MousePointerClick, "reaction-time-test": Zap, "random-team-generator": Users, "spin-the-wheel": Disc3,
+  "qr-code-generator": QrCode,
 };
 
 const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {
