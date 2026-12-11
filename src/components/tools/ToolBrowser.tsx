@@ -1,0 +1,109 @@
+"use client";
+import React, { useMemo, useState } from "react";
+import Link from "next/link";
+import {
+  Banknote, Cake, Calculator, CalendarRange, CaseSensitive, Coins, Crosshair, Dices, GraduationCap, Hash, Keyboard,
+  KeyRound, Landmark, Palette, Percent, Receipt, Ruler, Scale, Search, Shuffle, Timer, TrendingUp, Type, Watch, X,
+  type LucideIcon,
+} from "lucide-react";
+import { fieldClass } from "@/components/ui/form";
+
+export type ToolCard = { slug: string; name: string; category: string; description: string };
+
+const ICONS: Record<string, LucideIcon> = {
+  "word-counter": Type, "case-converter": CaseSensitive, "percentage-calculator": Percent, "age-calculator": Cake,
+  "bmi-calculator": Scale, "loan-calculator": Banknote, "compound-interest-calculator": TrendingUp, "tip-calculator": Receipt,
+  "days-between-dates": CalendarRange, "unit-converter": Ruler, "color-converter": Palette, "password-generator": KeyRound,
+  "random-number-generator": Hash, "coin-flip": Coins, "dice-roller": Dices, "random-name-picker": Shuffle,
+  "online-timer": Timer, stopwatch: Watch, "typing-speed-test": Keyboard, "gpa-calculator": GraduationCap,
+  "roman-numeral-converter": Landmark, "free-fire-sensitivity": Crosshair, "math-worksheet-generator": Calculator,
+};
+
+const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {
+  const Icon = ICONS[t.slug] || Calculator;
+  return (
+    <Link
+      href={`/en/tools/${t.slug}/`}
+      className={`group flex h-full gap-4 rounded-2xl border border-slate-200 bg-white p-5 transition-colors hover:border-emerald-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700 ${big ? "sm:p-6" : ""}`}
+    >
+      <span className={`grid shrink-0 place-items-center rounded-xl bg-emerald-50 text-emerald-800 transition-colors group-hover:bg-emerald-700 group-hover:text-white ${big ? "h-14 w-14" : "h-11 w-11"}`}>
+        <Icon className={big ? "h-7 w-7" : "h-5 w-5"} aria-hidden />
+      </span>
+      <span className="min-w-0">
+        <span className="block text-xs font-semibold text-slate-500">{t.category}</span>
+        <span className={`block font-display font-bold text-slate-900 ${big ? "text-xl" : ""}`}>{t.name}</span>
+        <span className={`mt-1 block text-sm leading-relaxed text-slate-600 ${big ? "line-clamp-3" : "line-clamp-2"}`}>{t.description}</span>
+      </span>
+    </Link>
+  );
+};
+
+export default function ToolBrowser({ tools, categories, featured }: { tools: ToolCard[]; categories: string[]; featured: string[] }) {
+  const [q, setQ] = useState("");
+  const [cat, setCat] = useState<string>("All");
+  const list = useMemo(() => {
+    const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+    return tools.filter((t) => (cat === "All" || t.category === cat) && words.every((w) => `${t.name} ${t.description} ${t.category}`.toLowerCase().includes(w)));
+  }, [tools, q, cat]);
+  const browsing = !q && cat === "All";
+
+  return (
+    <>
+      <div className="sticky top-[4.5rem] z-10 -mx-4 mt-6 bg-[#fafaf9]/95 px-4 py-3 backdrop-blur sm:mx-0 sm:px-0">
+        <div className="relative">
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-5 w-5 -translate-y-1/2 text-slate-500" aria-hidden />
+          <input
+            type="search"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder="Search: loan, timer, password..."
+            aria-label="Search tools"
+            className={`${fieldClass} pl-11 pr-11 [&::-webkit-search-cancel-button]:appearance-none`}
+          />
+          {q && (
+            <button type="button" onClick={() => setQ("")} aria-label="Clear search" className="absolute right-1 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-lg text-slate-500 hover:text-slate-900">
+              <X className="h-4 w-4" />
+            </button>
+          )}
+        </div>
+        <div role="group" aria-label="Filter by category" className="mt-3 flex gap-2 overflow-x-auto pb-1 [scrollbar-width:none]">
+          {["All", ...categories].map((c) => {
+            const n = c === "All" ? tools.length : tools.filter((t) => t.category === c).length;
+            const on = cat === c;
+            return (
+              <button
+                key={c}
+                type="button"
+                aria-pressed={on}
+                onClick={() => setCat(c)}
+                className={`inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-lg border px-3.5 text-sm font-semibold transition-colors ${on ? "border-slate-900 bg-slate-900 text-white" : "border-slate-300 bg-white text-slate-800 hover:border-slate-400"}`}
+              >
+                {c}
+                <span className={`tabular-nums ${on ? "text-slate-300" : "text-slate-500"}`}>{n}</span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {browsing && (
+        <div className="mt-6 grid gap-4 md:grid-cols-2">
+          {featured.map((s) => tools.find((t) => t.slug === s)).filter(Boolean).map((t) => <Card key={t!.slug} t={t!} big />)}
+        </div>
+      )}
+
+      {list.length ? (
+        <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {list.map((t) => <li key={t.slug}><Card t={t} /></li>)}
+        </ul>
+      ) : (
+        <div className="mt-6 rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
+          <p className="font-semibold text-slate-900">No tool matches “{q}”.</p>
+          <button type="button" onClick={() => { setQ(""); setCat("All"); }} className="mt-3 min-h-[44px] rounded-lg px-4 text-sm font-semibold text-emerald-800 underline underline-offset-2">
+            Show all tools
+          </button>
+        </div>
+      )}
+    </>
+  );
+}

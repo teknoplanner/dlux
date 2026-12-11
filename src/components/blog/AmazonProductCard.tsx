@@ -108,15 +108,16 @@ export const AmazonInlineCallout: React.FC<{ product: AmazonProduct; lang?: Lang
   const hasShopee = useShopeeFirst(product, lang);
 
   return (
-    <aside className="my-10 flex flex-col sm:flex-row sm:items-center gap-4 rounded-2xl border border-slate-300 bg-white p-4 sm:p-5">
-      <div className="relative w-full sm:w-36 aspect-[16/10] shrink-0 overflow-hidden rounded-lg bg-slate-100">
+    <aside className="my-10 flex flex-wrap items-center gap-4 rounded-2xl border border-slate-300 bg-white p-4 sm:p-5">
+      {/* Wraps by the card's own width, not the viewport: the callout also sits in narrow columns. */}
+      <div className="relative w-28 sm:w-36 aspect-[16/10] shrink-0 overflow-hidden rounded-lg bg-slate-100">
         <Thumb product={product} name={name} sizes="144px" />
       </div>
-      <div className="flex-1 min-w-0">
-        <p className="font-display font-bold text-slate-900 leading-snug">{name}</p>
+      <div className="min-w-[9rem] flex-1">
+        <p className="font-display font-bold text-slate-900 leading-snug break-words">{name}</p>
         <p className="mt-1 text-sm text-slate-700 line-clamp-2">{isEn ? product.taglineEn : product.tagline}</p>
       </div>
-      <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 shrink-0">
+      <div className="flex w-full flex-wrap items-center gap-2 border-t border-slate-100 pt-3">
         {hasShopee && (
           <a
             href={product.shopeeUrl}
