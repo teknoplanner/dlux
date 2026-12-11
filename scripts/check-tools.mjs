@@ -83,3 +83,25 @@ assert.equal(c2.lorem("paragraphs", 3).split("\n\n").length, 3);
 const teams = c2.splitTeams([1, 2, 3, 4, 5], 2, (a) => a); assert.deepEqual(teams, [[1, 3, 5], [2, 4]]);
 assert.equal(c2.shiftMinutes("09:00", "17:30", 30), 480); assert.equal(c2.shiftMinutes("22:00", "06:00"), 480); assert.ok(Number.isNaN(c2.shiftMinutes("25:00", "06:00")));
 console.log("tools calc2 ok");
+
+// Batch 3 maths
+const c3 = await import("../src/lib/tools/calc3.ts");
+near(c3.evaluate("2+3*4"), 14); near(c3.evaluate("(2+3)*4"), 20); near(c3.evaluate("2^3^2"), 512); near(c3.evaluate("-2^2"), -4);
+near(c3.evaluate("sin(30)"), 0.5); near(c3.evaluate("sin(pi/6)", false), 0.5); near(c3.evaluate("sqrt(16)+5!"), 124);
+near(c3.evaluate("50%"), 0.5); near(c3.evaluate("10%3"), 1); near(c3.evaluate("2pi"), 2 * Math.PI); near(c3.evaluate("log(1000)"), 3);
+near(c3.evaluate("3(4)"), 12); near(c3.evaluate("1.5e3"), 1500); near(c3.evaluate("12×3÷4"), 9);
+assert.ok(Number.isNaN(c3.evaluate("2+"))); assert.ok(Number.isNaN(c3.evaluate("alert(1)"))); assert.ok(Number.isNaN(c3.evaluate("(1+2")));
+near(c3.bodyFatNavy("male", 178, 38, 86), 17.2, 0.05); near(c3.bodyFatNavy("female", 165, 33, 76, 98), 28.93, 0.05);
+assert.equal(c3.bodyFatClass("male", 17.2), "Fitness");
+near(c3.waterIntakeMl(70, 60, false), 2950);
+const bt = c3.bedtimes(new Date(2026, 0, 2, 7, 0), 15); assert.equal(bt[0].at.getHours() * 60 + bt[0].at.getMinutes(), 21 * 60 + 45);
+const dd3 = c3.dueDate(new Date(2026, 0, 1)); assert.deepEqual([dd3.getFullYear(), dd3.getMonth(), dd3.getDate()], [2026, 9, 8]);
+near(c3.savingsMonthly(1200, 0, 0, 12), 100); near(c3.savingsMonthly(10000, 0, 5, 24), 397.05, 0.05);
+const mg = c3.margin(60, 100); near(mg.marginPct, 40); near(mg.markupPct, 66.667, 0.01); near(c3.priceForMargin(60, 40), 100);
+near(c3.simpleInterest(1000, 5, 3), 150);
+assert.equal(c3.payoff(1000, 20, 10).months, Infinity); const po = c3.payoff(1000, 0, 100); assert.equal(po.months, 10);
+const wf = c3.wordFrequency("The cat and the hat. Cat!", true); assert.deepEqual(wf[0], ["cat", 2]);
+const df = c3.diffLines("a\nb\nc", "a\nc\nd"); assert.deepEqual(df.map((x) => x.k), ["same", "del", "same", "add"]);
+assert.equal(c3.htmlEncode('<a href="x">é</a>'), "&lt;a href=&quot;x&quot;&gt;é&lt;/a&gt;"); assert.equal(c3.htmlEncode("é", true), "&#233;");
+near(c3.convertSens(1, "CS2 / CS:GO", "Valorant"), 0.3143, 0.001); near(c3.cmPer360(1, "CS2 / CS:GO", 800), 51.95, 0.05);
+console.log("tools calc3 ok");
