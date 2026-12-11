@@ -796,6 +796,48 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://dluckyx.cloud/en/tools/compress-pdf/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/rotate-pdf/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/add-page-numbers-to-pdf/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/watermark-pdf/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/qr-code-scanner/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/photo-editor/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/invoice-generator/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dluckyx.cloud/video/</loc>
     <lastmod>2026-12-11T02:45:00.000Z</lastmod>
     <changefreq>daily</changefreq>

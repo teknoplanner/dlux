@@ -127,6 +127,13 @@ const W: Record<string, React.ComponentType> = {
   "remove-background": dynamic(() => import("./pdf/BackgroundRemover")),
   "screen-recorder": dynamic(() => import("./pdf/ScreenRecorder")),
   "voice-recorder": dynamic(() => import("./pdf/VoiceRecorder")),
+  "compress-pdf": dynamic(() => import("./pdf/CompressPdf")),
+  "rotate-pdf": dynamic(() => import("./pdf/RotatePdf")),
+  "add-page-numbers-to-pdf": dynamic(() => import("./pdf/PageNumbers")),
+  "watermark-pdf": dynamic(() => import("./pdf/WatermarkPdf")),
+  "qr-code-scanner": dynamic(() => import("./pdf/QrScanner")),
+  "photo-editor": dynamic(() => import("./pdf/PhotoEditor")),
+  "invoice-generator": dynamic(() => import("./pdf/InvoiceGenerator")),
 };
 
 export const toolSlugsWithWidget = Object.keys(W);

@@ -64,3 +64,25 @@ export const Err: React.FC<{ msg: string }> = ({ msg }) => (msg ? <p role="alert
 export const Working: React.FC<{ text: string }> = ({ text }) => (
   <p className="flex items-center gap-2 text-sm text-slate-600" aria-live="polite"><span className="h-4 w-4 animate-spin rounded-full border-2 border-emerald-700 border-t-transparent" aria-hidden />{text}</p>
 );
+
+/** Load one PDF: bytes for pdf-lib, page count, and (optionally) thumbnails rendered one by one. */
+export function usePdf(thumbWidth = 0) {
+  const [file, setFile] = useState<File | null>(null), [bytes, setBytes] = useState<ArrayBuffer | null>(null);
+  const [total, setTotal] = useState(0), [thumbs, setThumbs] = useState<string[]>([]), [opening, setOpening] = useState(false), [err, setErr] = useState("");
+  const job = React.useRef(0);
+  React.useEffect(() => () => { job.current++; }, []);
+  const load = async (f?: File) => {
+    if (!f) return;
+    const id = ++job.current;
+    setErr(""); setThumbs([]); setTotal(0); setOpening(true);
+    try {
+      const b = await f.arrayBuffer(), doc = await openPdf(b);
+      setFile(f); setBytes(b); setTotal(doc.numPages); setOpening(false);
+      for (let i = 0; thumbWidth && i < doc.numPages && id === job.current; i++) {
+        const url = (await renderPage(doc, i, thumbWidth, 1.5)).toDataURL("image/jpeg", 0.7);
+        if (id === job.current) setThumbs((t) => [...t, url]);
+      }
+    } catch (e) { setErr((e as Error).message); setOpening(false); }
+  };
+  return { file, bytes, total, thumbs, opening, err, setErr, load };
+}

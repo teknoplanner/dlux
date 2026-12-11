@@ -12,6 +12,7 @@ import {
   Gamepad2, ImagePlus, Languages, ListCollapse, Mail, MessageSquareText, Repeat2, SpellCheck, Youtube,
   Activity, ArrowLeftRight, Bitcoin, BookA, CloudSun, Wind,
   Combine, FileImage, ImageDown, Scissors, Signature, ScanText, Eraser, ScreenShare, MicVocal,
+  FileArchive, RotateCw, ListOrdered as ListNumbers, Stamp, ScanQrCode, SlidersHorizontal, FileSpreadsheet,
   type LucideIcon,
 } from "lucide-react";
 import { fieldClass } from "@/components/ui/form";
@@ -105,6 +106,13 @@ const ICONS: Record<string, LucideIcon> = {
   "remove-background": Eraser,
   "screen-recorder": ScreenShare,
   "voice-recorder": MicVocal,
+  "compress-pdf": FileArchive,
+  "rotate-pdf": RotateCw,
+  "add-page-numbers-to-pdf": ListNumbers,
+  "watermark-pdf": Stamp,
+  "qr-code-scanner": ScanQrCode,
+  "photo-editor": SlidersHorizontal,
+  "invoice-generator": FileSpreadsheet,
 };
 
 const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {
