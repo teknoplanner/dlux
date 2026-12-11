@@ -49,7 +49,7 @@ export const Navbar: React.FC = () => {
           <Link href="/" className="flex items-center gap-3 group">
             <BrandLogo className="w-10 h-10 rounded-xl shadow-md shadow-slate-900/10 group-hover:scale-105 transition-transform duration-300 overflow-hidden flex-shrink-0" />
             <div>
-              <span className="text-xl font-bold font-display tracking-tight text-slate-900">
+              <span className="text-xl font-bold font-display tracking-tight text-slate-900 whitespace-nowrap">
                 D LUCKY <span className="text-emerald-600">X</span>
               </span>
               <span className="block text-[10px] tracking-widest uppercase text-slate-500 -mt-1 font-semibold">
@@ -59,7 +59,7 @@ export const Navbar: React.FC = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-7">
+          <nav className="hidden lg:flex items-center gap-7">
             <Link
               href="/"
               className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors"
@@ -108,7 +108,7 @@ export const Navbar: React.FC = () => {
           </nav>
 
           {/* Action CTA Desktop */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden lg:flex items-center gap-3">
             <Button
               href={developer.playStoreUrl}
               external
@@ -126,7 +126,7 @@ export const Navbar: React.FC = () => {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Open Navigation Menu"
             aria-expanded={mobileMenuOpen}
-            className="md:hidden p-2 rounded-xl bg-white border border-slate-200 text-slate-700 hover:text-slate-900 shadow-sm"
+            className="lg:hidden p-2 rounded-xl bg-white border border-slate-200 text-slate-700 hover:text-slate-900 shadow-sm"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
@@ -135,7 +135,7 @@ export const Navbar: React.FC = () => {
 
       {/* Mobile Menu Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-white/98 backdrop-blur-xl border-b border-slate-200 px-6 py-6 space-y-3 shadow-xl">
+        <div className="lg:hidden bg-white/98 backdrop-blur-xl border-b border-slate-200 px-6 py-6 space-y-3 shadow-xl">
           <Link
             href="/"
             onClick={() => setMobileMenuOpen(false)}

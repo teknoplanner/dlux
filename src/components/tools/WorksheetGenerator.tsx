@@ -20,10 +20,11 @@ const RANGES: [number, string][] = [
 const COUNTS = [20, 30, 40];
 
 const field = "mt-1 block w-full min-h-[44px] rounded-xl border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-emerald-600";
+const btn = "inline-flex items-center justify-center min-h-[44px] w-full lg:w-auto lg:min-w-[10rem] px-5 rounded-xl text-sm font-bold whitespace-nowrap focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2";
 const newSeed = () => Math.floor(Math.random() * 1e9);
 
 const Vertical: React.FC<{ p: Problem }> = ({ p }) => (
-  <div className="ml-auto w-fit font-mono text-xl leading-tight text-right tabular-nums">
+  <div className="mx-auto w-fit font-mono text-xl leading-tight text-right tabular-nums">
     <div>{p.a}</div>
     <div className="border-b-2 border-slate-900 pb-0.5">
       <span className="mr-2">{SYMBOL[p.op]}</span>
@@ -76,45 +77,50 @@ export const WorksheetGenerator: React.FC = () => {
 
   return (
     <div>
-      <form className="no-print rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm grid gap-4 sm:grid-cols-2 lg:grid-cols-4" onSubmit={(e) => e.preventDefault()}>
-        <label className="text-sm font-semibold text-slate-800">
-          Operation
-          <select className={field} value={op} onChange={(e) => setOp(e.target.value as OpChoice)}>
-            {OPS.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
-          </select>
-        </label>
-        <label className="text-sm font-semibold text-slate-800">
-          Number range
-          <select className={field} value={max} onChange={(e) => setMax(Number(e.target.value))}>
-            {RANGES.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
-          </select>
-        </label>
-        <label className="text-sm font-semibold text-slate-800">
-          Problems
-          <select className={field} value={count} onChange={(e) => setCount(Number(e.target.value))}>
-            {COUNTS.map((c) => <option key={c} value={c}>{c} problems</option>)}
-          </select>
-        </label>
-        <fieldset className="text-sm text-slate-800 flex flex-col justify-end gap-1">
-          <legend className="sr-only">Options</legend>
-          <label className={`flex items-center gap-2 min-h-[32px] ${regroupApplies ? "" : "opacity-50"}`}>
-            <input type="checkbox" className="h-4 w-4 accent-emerald-700" checked={noRegroup} disabled={!regroupApplies} onChange={(e) => setNoRegroup(e.target.checked)} />
-            No carrying or borrowing
+      <form className="no-print rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm" onSubmit={(e) => e.preventDefault()}>
+        <div className="grid gap-4 sm:grid-cols-3">
+          <label className="text-sm font-semibold text-slate-800">
+            Operation
+            <select className={field} value={op} onChange={(e) => setOp(e.target.value as OpChoice)}>
+              {OPS.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
+            </select>
           </label>
-          <label className="flex items-center gap-2 min-h-[32px]">
-            <input type="checkbox" className="h-4 w-4 accent-emerald-700" checked={answerKey} onChange={(e) => setAnswerKey(e.target.checked)} />
-            Add answer key page
+          <label className="text-sm font-semibold text-slate-800">
+            Number range
+            <select className={field} value={max} onChange={(e) => setMax(Number(e.target.value))}>
+              {RANGES.map(([k, l]) => <option key={k} value={k}>{l}</option>)}
+            </select>
           </label>
-        </fieldset>
-        <div className="sm:col-span-2 lg:col-span-4 flex flex-wrap gap-3 pt-1">
-          <button type="button" onClick={print} className="inline-flex items-center justify-center min-h-[44px] px-6 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold shadow-md shadow-emerald-900/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700">
-            Print or save as PDF
-          </button>
-          <button type="button" onClick={() => setSeed(newSeed())} className="inline-flex items-center justify-center min-h-[44px] px-6 rounded-xl border border-slate-300 bg-white text-slate-900 hover:bg-slate-50 text-sm font-bold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900">
-            New problems
-          </button>
-          <p className="self-center text-xs text-slate-600">The page link keeps these settings, so you can bookmark or share this exact sheet.</p>
+          <label className="text-sm font-semibold text-slate-800">
+            Problems
+            <select className={field} value={count} onChange={(e) => setCount(Number(e.target.value))}>
+              {COUNTS.map((c) => <option key={c} value={c}>{c} problems</option>)}
+            </select>
+          </label>
         </div>
+
+        <div className="mt-5 flex flex-col gap-4 border-t border-slate-100 pt-5 lg:flex-row lg:items-center lg:justify-between">
+          <fieldset className="flex flex-col gap-2 text-sm text-slate-800 sm:flex-row sm:gap-6">
+            <legend className="sr-only">Options</legend>
+            <label className={`flex items-center gap-2 min-h-[32px] ${regroupApplies ? "cursor-pointer" : "opacity-50"}`}>
+              <input type="checkbox" className="h-4 w-4 accent-emerald-700" checked={noRegroup} disabled={!regroupApplies} onChange={(e) => setNoRegroup(e.target.checked)} />
+              No carrying or borrowing
+            </label>
+            <label className="flex items-center gap-2 min-h-[32px] cursor-pointer">
+              <input type="checkbox" className="h-4 w-4 accent-emerald-700" checked={answerKey} onChange={(e) => setAnswerKey(e.target.checked)} />
+              Add answer key page
+            </label>
+          </fieldset>
+          <div className="grid grid-cols-2 gap-3 lg:flex lg:shrink-0">
+            <button type="button" onClick={() => setSeed(newSeed())} className={`${btn} border border-slate-300 bg-white text-slate-900 hover:bg-slate-50 focus-visible:outline-slate-900`}>
+              New problems
+            </button>
+            <button type="button" onClick={print} className={`${btn} bg-emerald-700 hover:bg-emerald-800 text-white shadow-md shadow-emerald-900/10 focus-visible:outline-emerald-700`}>
+              Print / Save PDF
+            </button>
+          </div>
+        </div>
+        <p className="mt-3 text-xs text-slate-600 lg:text-right">The page link keeps these settings, so you can bookmark or share this exact sheet.</p>
       </form>
 
       <div className="mt-8 ws-sheet rounded-2xl border border-slate-200 bg-white p-6 sm:p-10 shadow-sm" aria-label="Worksheet preview">
@@ -123,7 +129,11 @@ export const WorksheetGenerator: React.FC = () => {
             <p className="font-display text-xl font-bold text-slate-900">{title}</p>
             <p className="text-xs text-slate-500">dluckyx.cloud/en/tools/math-worksheet-generator</p>
           </div>
-          <p className="text-sm text-slate-700">Name ____________ &nbsp; Date ________ &nbsp; Score ___/{count}</p>
+          <p className="flex flex-wrap gap-x-5 gap-y-1 text-sm text-slate-700">
+            <span>Name ____________</span>
+            <span>Date ________</span>
+            <span>Score ___/{count}</span>
+          </p>
         </div>
         <ol className="mt-6 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 print:grid-cols-5 gap-x-6 gap-y-6 print:gap-y-2">
           {problems.map((p, i) => (
