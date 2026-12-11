@@ -112,6 +112,12 @@ const W: Record<string, React.ComponentType> = {
   "game-name-generator": dynamic(() => import("./ai/GameNameGenerator")),
   "ai-email-writer": dynamic(() => import("./ai/EmailWriter")),
   "youtube-title-generator": dynamic(() => import("./ai/YoutubeTitleGenerator")),
+  "weather-forecast": dynamic(() => import("./live/WeatherForecast")),
+  "air-quality-index": dynamic(() => import("./live/AirQuality")),
+  "currency-converter": dynamic(() => import("./live/CurrencyConverter")),
+  "crypto-prices": dynamic(() => import("./live/CryptoPrices")),
+  "earthquake-tracker": dynamic(() => import("./live/EarthquakeTracker")),
+  "english-dictionary": dynamic(() => import("./live/EnglishDictionary")),
 };
 
 export const toolSlugsWithWidget = Object.keys(W);

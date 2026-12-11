@@ -2,10 +2,11 @@ import { batch2 } from "./tools-batch2.ts";
 import { batch3 } from "./tools-batch3.ts";
 import { batch4 } from "./tools-batch4.ts";
 import { aiTools } from "./tools-ai.ts";
+import { liveTools } from "./tools-live.ts";
 
 // Registry of free browser tools under /en/tools/. Pure data: the sitemap script reads it too.
 
-export type ToolCategory = "Calculators" | "Money" | "Text" | "Random" | "Time" | "Converters" | "Gaming" | "Education" | "Health" | "Images" | "Device tests" | "AI";
+export type ToolCategory = "Calculators" | "Money" | "Text" | "Random" | "Time" | "Converters" | "Gaming" | "Education" | "Health" | "Images" | "Device tests" | "AI" | "Live data";
 
 export interface ToolMeta {
   slug: string;
@@ -21,7 +22,7 @@ export interface ToolMeta {
   app?: string; // apps slug
 }
 
-export const CATEGORY_ORDER: ToolCategory[] = ["AI", "Calculators", "Money", "Text", "Converters", "Time", "Random", "Education", "Health", "Images", "Gaming", "Device tests"];
+export const CATEGORY_ORDER: ToolCategory[] = ["AI", "Live data", "Calculators", "Money", "Text", "Converters", "Time", "Random", "Education", "Health", "Images", "Gaming", "Device tests"];
 
 export const tools: ToolMeta[] = [
   {
@@ -496,7 +497,7 @@ export const tools: ToolMeta[] = [
   },
 ];
 
-tools.push(...batch2, ...batch3, ...batch4, ...aiTools);
+tools.push(...batch2, ...batch3, ...batch4, ...aiTools, ...liveTools);
 
 export const getTool = (slug: string) => tools.find((t) => t.slug === slug);
 

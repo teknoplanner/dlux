@@ -706,6 +706,42 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://dluckyx.cloud/en/tools/weather-forecast/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/air-quality-index/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/currency-converter/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/crypto-prices/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/earthquake-tracker/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/tools/english-dictionary/</loc>
+    <lastmod>2026-12-11T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://dluckyx.cloud/video/</loc>
     <lastmod>2026-12-11T02:45:00.000Z</lastmod>
     <changefreq>daily</changefreq>

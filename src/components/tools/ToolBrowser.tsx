@@ -10,6 +10,7 @@ import {
   AudioWaveform, Baby, BedDouble, Code, CreditCard, Diff, FileDown, GlassWater, Images, ListOrdered, Mic, Monitor, MonitorSmartphone, Mouse, Music, PiggyBank, Radio, Scaling, SquareFunction, Volume2,
   Calendar, CalendarDays, CalendarHeart, CircleHelp, Clock4, Dumbbell, EyeOff, Fingerprint, Fuel, HeartPulse, LetterText, Plug, Regex, Salad, Sheet, Weight, WholeWord,
   Gamepad2, ImagePlus, Languages, ListCollapse, Mail, MessageSquareText, Repeat2, SpellCheck, Youtube,
+  Activity, ArrowLeftRight, Bitcoin, BookA, CloudSun, Wind,
   type LucideIcon,
 } from "lucide-react";
 import { fieldClass } from "@/components/ui/form";
@@ -88,6 +89,12 @@ const ICONS: Record<string, LucideIcon> = {
   "game-name-generator": Gamepad2,
   "ai-email-writer": Mail,
   "youtube-title-generator": Youtube,
+  "weather-forecast": CloudSun,
+  "air-quality-index": Wind,
+  "currency-converter": ArrowLeftRight,
+  "crypto-prices": Bitcoin,
+  "earthquake-tracker": Activity,
+  "english-dictionary": BookA,
 };
 
 const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {

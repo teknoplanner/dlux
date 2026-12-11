@@ -131,3 +131,17 @@ assert.equal(jw.header.alg, "HS256"); assert.equal(jw.payload.name, "John Doe");
 assert.equal(c4.fancy("Ab1", "Bold"), "𝐀𝐛𝟏"); assert.equal(c4.fancy("hi", "Italic"), "ℎ𝑖"); assert.equal(c4.fancy("abc", "Circled"), "ⓐⓑⓒ"); assert.equal(c4.fancy("hey!", "Upside down"), "¡ʎǝɥ");
 assert.equal(c4.fancy("Rex", "Double-struck"), "ℝ𝕖𝕩"); assert.equal(c4.fancy("go", "Small caps"), "ɢᴏ");
 console.log("tools calc4 ok");
+
+const lv = await import("../src/lib/tools/live.ts");
+assert.deepEqual(lv.wmo(0), ["Clear sky", "clear"]);
+assert.equal(lv.wmo(63)[1], "rain");
+assert.equal(lv.wmo(96)[1], "storm");
+assert.equal(lv.aqiBand(50).label, "Good");
+assert.equal(lv.aqiBand(51).label, "Moderate");
+assert.equal(lv.aqiBand(420).label, "Hazardous");
+assert.equal(lv.convert(100, "USD", "IDR", { USD: 1, IDR: 16000 }), 1600000);
+assert.equal(lv.convert(32000, "IDR", "EUR", { USD: 1, IDR: 16000, EUR: 0.9 }), 1.8);
+assert.ok(Number.isNaN(lv.convert(1, "USD", "XXX", { USD: 1 })));
+assert.equal(lv.timeAgo(0, 90_000), "2 min ago");
+assert.equal(Math.round(lv.distanceKm(-6.2088, 106.8456, -6.9175, 107.6191)), 116); // Jakarta to Bandung
+console.log("tools live ok");

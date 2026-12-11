@@ -95,7 +95,7 @@ export default function PrivacyPage() {
             to you. Those shops set their own cookies after you leave this site.
           </p>
           <p>
-            The free tools under /en/tools/ run in your browser. Text and numbers you type into them are not sent to our server. The AI tools (marked AI) send your prompt or text to the free Pollinations.ai API to create the answer; we do not store it, and their own privacy policy applies to that request.
+            The free tools under /en/tools/ run in your browser. Text and numbers you type into them are not sent to our server. The AI tools (marked AI) send your prompt or text to the free Pollinations.ai API to create the answer; we do not store it, and their own privacy policy applies to that request. The live data tools (weather, air quality, currency, crypto, earthquakes and dictionary) fetch public data straight from Open-Meteo, ExchangeRate-API, CoinGecko, USGS and the Free Dictionary API. If you choose My location, your rough coordinates go only to the weather service, and your last place is saved on your own device.
             If you write to us through the contact form, we use your name and email only to reply.
           </p>
         </section>
