@@ -49,7 +49,7 @@ export default function PdfToImages() {
           <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             {outs.map((o, i) => (
               <li key={o.url} className="overflow-hidden rounded-xl border border-slate-200 bg-white">
-                <img src={o.url} alt={`Page ${i + 1}`} className="aspect-[3/4] w-full bg-slate-50 object-contain" />
+                <img src={o.url} alt={`Page ${i + 1}`} className="thumb-in aspect-[3/4] w-full bg-slate-50 object-contain" />
                 <button type="button" onClick={() => download(o.blob, name(i))} className="flex min-h-[44px] w-full items-center justify-center gap-1.5 border-t border-slate-100 text-sm font-semibold text-emerald-800 hover:bg-emerald-50"><Download className="h-4 w-4" aria-hidden />Page {i + 1} · {kb(o.blob.size)}</button>
               </li>
             ))}

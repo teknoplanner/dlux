@@ -43,7 +43,7 @@ export default function CompressPdf() {
           {busy ? <Working text={busy} /> : <Button onClick={run} className="w-full sm:w-auto">Compress PDF</Button>}
           {out && (
             <div className="live-in space-y-3">
-              <div className="grid grid-cols-3 gap-3">
+              <div className="stagger grid grid-cols-3 gap-3">
                 <Stat label="Before" value={kb(before)} />
                 <Stat label="After" value={kb(after)} strong />
                 <Stat label="Saved" value={saved > 0 ? `${saved}%` : "0%"} />

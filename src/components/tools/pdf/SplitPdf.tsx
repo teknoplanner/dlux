@@ -67,7 +67,7 @@ export default function SplitPdf() {
                 <li key={i}>
                   <button type="button" onClick={() => toggle(i)} aria-pressed={on} aria-label={`Page ${i + 1}`}
                     className={`relative block w-full overflow-hidden rounded-xl border-2 bg-white transition focus:outline-none focus-visible:ring-4 focus-visible:ring-emerald-600/20 ${on ? "border-emerald-600 shadow-md" : "border-slate-200 hover:border-slate-400"}`}>
-                    {thumbs[i] ? <img src={thumbs[i]} alt="" className="aspect-[3/4] w-full object-contain" /> : <span className="block aspect-[3/4] w-full animate-pulse bg-slate-100" />}
+                    {thumbs[i] ? <img src={thumbs[i]} alt="" className="thumb-in aspect-[3/4] w-full object-contain" /> : <span className="block aspect-[3/4] w-full animate-pulse bg-slate-100" />}
                     <span className={`absolute right-1.5 top-1.5 flex h-6 w-6 items-center justify-center rounded-full border-2 ${on ? "border-emerald-600 bg-emerald-600 text-white" : "border-slate-300 bg-white/90"}`}>{on && <Check className="h-3.5 w-3.5" />}</span>
                     <span className="block border-t border-slate-100 py-1 text-xs tabular-nums text-slate-600">{i + 1}</span>
                   </button>

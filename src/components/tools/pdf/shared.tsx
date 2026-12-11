@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import { FileUp, Lock } from "lucide-react";
+import { FileCheck2, FileDown, FileUp, Lock } from "lucide-react";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 
 let lib: Promise<typeof import("pdfjs-dist")> | null = null;
@@ -42,13 +42,17 @@ export function download(data: Blob | Uint8Array, name: string) {
 
 export function FileDrop({ accept, multiple, onFiles, title, hint }: { accept: string; multiple?: boolean; onFiles: (f: File[]) => void; title: string; hint: string }) {
   const [over, setOver] = useState(false);
+  const loaded = !title.startsWith("Choose"); // every caller's empty-state title starts with "Choose"
+  const Icon = over ? FileDown : loaded ? FileCheck2 : FileUp;
   return (
     <label
       onDragOver={(e) => { e.preventDefault(); setOver(true); }} onDragLeave={() => setOver(false)}
       onDrop={(e) => { e.preventDefault(); setOver(false); onFiles([...e.dataTransfer.files]); }}
-      className={`flex min-h-[10rem] cursor-pointer flex-col items-center justify-center gap-2 rounded-2xl border-2 border-dashed p-6 text-center transition-colors focus-within:border-emerald-600 ${over ? "border-emerald-600 bg-emerald-50" : "border-slate-300 bg-slate-50 hover:border-emerald-600"}`}>
-      <FileUp className="h-8 w-8 text-emerald-700" aria-hidden />
-      <span className="font-semibold text-slate-900">{title}</span>
+      className={`group relative flex cursor-pointer flex-col items-center justify-center gap-2 overflow-hidden rounded-2xl border-2 border-dashed p-6 text-center transition-[border-color,background-color,min-height] duration-300 focus-within:border-emerald-600 ${loaded ? "min-h-[7rem]" : "min-h-[10rem]"} ${over ? "border-emerald-600 bg-emerald-50" : loaded ? "border-emerald-300 bg-emerald-50/40 hover:border-emerald-600" : "border-slate-300 bg-slate-50 hover:border-emerald-600 hover:bg-white"}`}>
+      <span key={`${over}${title}`} className={`drop-icon flex h-12 w-12 items-center justify-center rounded-2xl bg-white shadow-sm ring-1 ring-slate-200 ${over ? "drop-over" : loaded ? "drop-pop" : ""}`}>
+        <Icon className="h-6 w-6 text-emerald-700" aria-hidden />
+      </span>
+      <span className="max-w-full truncate font-semibold text-slate-900">{over ? "Drop to add" : title}</span>
       <span className="text-sm text-slate-600">{hint}</span>
       <input type="file" accept={accept} multiple={multiple} className="sr-only" onChange={(e) => { onFiles([...(e.target.files ?? [])]); e.target.value = ""; }} />
     </label>
@@ -62,7 +66,10 @@ export const Private: React.FC = () => (
 export const Err: React.FC<{ msg: string }> = ({ msg }) => (msg ? <p role="alert" className="rounded-xl border border-red-200 bg-red-50 p-3 text-sm text-red-800">{msg}</p> : null);
 
 export const Working: React.FC<{ text: string }> = ({ text }) => (
-  <p className="flex items-center gap-2 text-sm text-slate-600" aria-live="polite"><span className="h-4 w-4 animate-spin rounded-full border-2 border-emerald-700 border-t-transparent" aria-hidden />{text}</p>
+  <div className="live-in space-y-2" aria-live="polite">
+    <p className="flex items-center gap-2 text-sm text-slate-600"><span className="h-4 w-4 animate-spin rounded-full border-2 border-emerald-700 border-t-transparent" aria-hidden />{text}</p>
+    <span className="work-track block h-1 overflow-hidden rounded-full bg-emerald-100" aria-hidden><span className="work-bar block h-full w-1/3 rounded-full bg-emerald-600" /></span>
+  </div>
 );
 
 /** Load one PDF: bytes for pdf-lib, page count, and (optionally) thumbnails rendered one by one. */

@@ -155,7 +155,7 @@ const variants = {
   dark: "bg-slate-900 text-white hover:bg-slate-800",
 };
 export const Button: React.FC<React.ButtonHTMLAttributes<HTMLButtonElement> & { variant?: keyof typeof variants }> = ({ variant = "primary", className, ...p }) => (
-  <button type="button" className={cx("inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-xl px-5 text-sm font-bold transition-colors disabled:pointer-events-none disabled:opacity-50", ring, variants[variant], className)} {...p} />
+  <button type="button" className={cx("btn-press inline-flex min-h-[44px] items-center justify-center gap-2 whitespace-nowrap rounded-xl px-5 text-sm font-bold transition-[color,background-color,border-color,transform] duration-150 disabled:pointer-events-none disabled:opacity-50", ring, variants[variant], className)} {...p} />
 );
 
 export const CopyButton: React.FC<{ text: string; label?: string; className?: string }> = ({ text, label = "Copy", className }) => {
