@@ -12,15 +12,20 @@ interface PageProps {
   };
 }
 
+// Old /en/blog/ URLs used the Indonesian slug; Google still has them, so each gets a redirect stub.
 export function generateStaticParams() {
-  return articles.map((article) => ({
-    slug: article.slugEn,
-  }));
+  const slugs = new Set(articles.flatMap((a) => [a.slugEn, a.slug]));
+  return Array.from(slugs, (slug) => ({ slug }));
 }
+
+const isLegacy = (article: { slugEn: string }, slug: string) => slug !== article.slugEn;
 
 export function generateMetadata({ params }: PageProps): Metadata {
   const article = getArticleBySlug(params.slug);
   if (!article) return { title: "Article Not Found" };
+  if (isLegacy(article, params.slug)) {
+    return { title: article.titleEn, alternates: { canonical: `${developer.website}/en/blog/${article.slugEn}/` } };
+  }
 
   const ogImageUrl = article.coverImage.startsWith("http")
     ? article.coverImage
@@ -66,5 +71,16 @@ export function generateMetadata({ params }: PageProps): Metadata {
 export default function Page({ params }: PageProps) {
   const article = getArticleBySlug(params.slug);
   if (!article) notFound();
+  if (isLegacy(article, params.slug)) {
+    const to = `/en/blog/${article.slugEn}/`;
+    return (
+      <div className="max-w-xl mx-auto px-4 pt-32 pb-24">
+        <meta httpEquiv="refresh" content={`0;url=${to}`} />
+        <p>
+          This article moved to <a href={to} className="font-bold text-emerald-800 underline">{article.titleEn}</a>.
+        </p>
+      </div>
+    );
+  }
   return <ArticleView article={article} lang="en" />;
 }

@@ -85,6 +85,7 @@ try {
     { lang: "id", href: `${baseUrl}/gear/` },
   ]);
 
+  addUrl(`${baseUrl}/en/tools/math-worksheet-generator/`, nowIso, "monthly", "0.9");
   addUrl(`${baseUrl}/video/`, nowIso, "daily", "0.8");
   addUrl(`${baseUrl}/world/`, nowIso, "monthly", "0.6");
   addUrl(`${baseUrl}/privacy/`, nowIso, "monthly", "0.7");

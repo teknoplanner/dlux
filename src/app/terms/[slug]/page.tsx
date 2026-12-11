@@ -57,7 +57,7 @@ export default function AppTermsPage({ params }: PageProps) {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="mb-8 flex items-center justify-between">
           <Link
-            href="/terms"
+            href="/terms/"
             className="inline-flex items-center min-h-[44px] text-sm font-bold text-slate-700 hover:text-slate-950"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -65,7 +65,7 @@ export default function AppTermsPage({ params }: PageProps) {
           </Link>
 
           <Link
-            href={`/apps/${app.slug}`}
+            href={`/apps/${app.slug}/`}
             className="text-xs text-slate-700 hover:text-slate-900 font-semibold underline flex items-center gap-1"
           >
             {app.name} Overview &rarr;

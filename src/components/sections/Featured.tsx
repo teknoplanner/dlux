@@ -172,7 +172,7 @@ export const Featured: React.FC = () => {
                   Unduh di Google Play
                 </Button>
                 <Button
-                  href={`/apps/${currentApp.slug}`}
+                  href={`/apps/${currentApp.slug}/`}
                   variant="outline"
                   size="md"
                   className="w-full sm:w-auto bg-white border-slate-300 text-slate-900 hover:bg-slate-50 font-bold"

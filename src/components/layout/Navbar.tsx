@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Play, Menu, X, Gamepad2, Sparkles, BookOpen, Home, Compass, Video } from "lucide-react";
+import { Play, Menu, X, Gamepad2, Sparkles, BookOpen, Home, Compass, Video, Calculator } from "lucide-react";
 import { developer } from "@/data/apps";
 import { Button } from "@/components/ui/Button";
 import { BrandLogo } from "@/components/ui/BrandLogo";
@@ -73,26 +73,32 @@ export const Navbar: React.FC = () => {
               Featured
             </Link>
             <Link
-              href="/blog"
+              href="/blog/"
               className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors"
             >
               Blog
             </Link>
             <Link
-              href="/gear"
+              href="/gear/"
               className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors"
             >
               Gear
             </Link>
             <Link
-              href="/video"
+              href="/en/tools/math-worksheet-generator/"
+              className="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors"
+            >
+              Free Tools
+            </Link>
+            <Link
+              href="/video/"
               className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors"
             >
               Video
               <span className="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded-full bg-red-100 text-red-700">Shorts</span>
             </Link>
             <Link
-              href="/world"
+              href="/world/"
               className="inline-flex items-center gap-1.5 text-sm font-bold text-emerald-600 hover:text-emerald-700 transition-colors"
             >
               <Compass className="w-4 h-4 text-emerald-600" />
@@ -147,7 +153,7 @@ export const Navbar: React.FC = () => {
             Featured Spotlight
           </Link>
           <Link
-            href="/blog"
+            href="/blog/"
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-3 text-sm font-semibold text-slate-800 hover:text-emerald-600 py-2.5 border-b border-slate-100"
           >
@@ -155,7 +161,7 @@ export const Navbar: React.FC = () => {
             Blog
           </Link>
           <Link
-            href="/gear"
+            href="/gear/"
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-3 text-sm font-semibold text-slate-800 hover:text-emerald-600 py-2.5 border-b border-slate-100"
           >
@@ -163,7 +169,15 @@ export const Navbar: React.FC = () => {
             Gear
           </Link>
           <Link
-            href="/video"
+            href="/en/tools/math-worksheet-generator/"
+            onClick={() => setMobileMenuOpen(false)}
+            className="flex items-center gap-3 text-sm font-semibold text-slate-800 hover:text-emerald-600 py-2.5 border-b border-slate-100"
+          >
+            <Calculator className="w-4 h-4 text-emerald-600" />
+            Free Math Worksheets
+          </Link>
+          <Link
+            href="/video/"
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center justify-between text-sm font-semibold text-slate-800 hover:text-emerald-600 py-2.5 border-b border-slate-100"
           >
@@ -174,7 +188,7 @@ export const Navbar: React.FC = () => {
             <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-red-100 text-red-700">Shorts</span>
           </Link>
           <Link
-            href="/world"
+            href="/world/"
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center justify-between text-sm font-bold text-emerald-600 hover:text-emerald-700 py-2.5 border-b border-slate-100"
           >

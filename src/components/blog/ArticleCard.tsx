@@ -20,7 +20,7 @@ export const ArticleCard: React.FC<ArticleCardProps> = ({ article, featured = fa
   const title = isEn ? article.titleEn : article.title;
   const description = isEn ? article.metaDescriptionEn : article.metaDescription;
   const readTime = isEn ? article.readTimeEn : article.readTime;
-  const href = isEn ? `/en/blog/${article.slugEn || article.slug}` : `/blog/${article.slug}`;
+  const href = isEn ? `/en/blog/${article.slugEn || article.slug}/` : `/blog/${article.slug}/`;
   const date = new Date(article.publishedDate).toLocaleDateString(isEn ? "en-US" : "id-ID", {
     day: "numeric",
     month: "long",
@@ -61,7 +61,7 @@ export const ArticleCard: React.FC<ArticleCardProps> = ({ article, featured = fa
       </p>
       <div className="mt-auto pt-3 flex flex-wrap items-center justify-between gap-3 text-sm">
         {targetApp ? (
-          <Link href={`/apps/${targetApp.slug}`} className="inline-flex items-center gap-2 text-slate-700 hover:text-slate-950 min-h-[44px]">
+          <Link href={`/apps/${targetApp.slug}/`} className="inline-flex items-center gap-2 text-slate-700 hover:text-slate-950 min-h-[44px]">
             <Image src={targetApp.icon} alt="" width={28} height={28} className="rounded-lg" />
             <span className="font-semibold">{targetApp.name}</span>
           </Link>
@@ -77,7 +77,7 @@ export const ArticleCard: React.FC<ArticleCardProps> = ({ article, featured = fa
 
   return (
     <article
-      className={`overflow-hidden rounded-xl border border-slate-200 bg-white ${
+      className={`overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:shadow-lg hover:border-slate-300 motion-safe:hover:-translate-y-0.5 ${
         featured ? "grid grid-cols-1 lg:grid-cols-12" : "flex flex-col"
       }`}
     >

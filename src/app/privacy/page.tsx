@@ -129,7 +129,7 @@ export default function PrivacyPage() {
               {apps.map((app) => (
                 <Link
                   key={app.slug}
-                  href={`/privacy/${app.slug}`}
+                  href={`/privacy/${app.slug}/`}
                   className="flex items-center justify-between gap-3 min-h-[44px] border-b border-slate-200 text-sm font-semibold text-slate-900 hover:text-emerald-800"
                 >
                   <span className="truncate pr-2">{app.name}</span>

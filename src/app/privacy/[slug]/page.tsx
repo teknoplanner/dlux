@@ -76,7 +76,7 @@ export default function AppPrivacyPage({ params }: PageProps) {
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="mb-8 flex flex-wrap items-center justify-between gap-3">
           <Link
-            href="/privacy"
+            href="/privacy/"
             className="inline-flex items-center min-h-[44px] text-sm font-bold text-slate-700 hover:text-slate-950"
           >
             <ArrowLeft className="w-4 h-4" />
@@ -85,13 +85,13 @@ export default function AppPrivacyPage({ params }: PageProps) {
 
           <div className="flex items-center gap-4 text-xs font-semibold">
             <Link
-              href={`/terms/${app.slug}`}
+              href={`/terms/${app.slug}/`}
               className="text-emerald-700 hover:text-emerald-900 underline"
             >
               Terms of Service &rarr;
             </Link>
             <Link
-              href={`/apps/${app.slug}`}
+              href={`/apps/${app.slug}/`}
               className="text-slate-700 hover:text-slate-900 underline"
             >
               {app.name} Overview &rarr;

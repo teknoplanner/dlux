@@ -77,7 +77,7 @@ export default function TermsPage() {
               {apps.map((app) => (
                 <Link
                   key={app.slug}
-                  href={`/terms/${app.slug}`}
+                  href={`/terms/${app.slug}/`}
                   className="flex items-center justify-between gap-3 min-h-[44px] border-b border-slate-200 text-sm font-semibold text-slate-900 hover:text-emerald-800"
                 >
                   <div className="flex items-center gap-2 min-w-0">
