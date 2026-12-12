@@ -350,5 +350,41 @@ export const apps: AppItem[] = [
     "hasAds": false,
     "playUrl": "https://play.google.com/store/apps/details?id=com.guardianorbit",
     "color": "#6366f1"
+  },
+  {
+    "slug": "tap-knight",
+    "name": "Tap Knight: Idle Action RPG",
+    "packageId": "com.tapknight.idleherorpg",
+    "tagline": "2.5D Idle Action RPG! Explore overworld maps, dodge boss ultimates & forge gear",
+    "description": "The Ancient Seal has shattered, and the Titans have awakened across six perilous realms. Step into the boots of Rowan, the last Swordmaster of Aldoria, in a rich 2.5D Idle Action RPG packed with active combat, overworld exploration, deep character builds, and interactive world story events!\n\nKEY FEATURES:\n\n⚔️ DYNAMIC 2.5D ACTION COMBAT (NOT JUST TAP-TAP!)\n• Tap to slash, build a live Combo Meter, and erupt into Overdrive Fever (2x Damage & 100% Crit!).\n• Hold & Release for a Charged Heavy Slash that shatters monster Armor & Shields and fills the Boss Stagger Bar  -  stun bosses for 4 seconds to deal 2x ALL damage!\n• High-Stakes Boss Ultimate Dodge Challenge: when giant bosses unleash lethal ultimates, slow-motion triggers  -  pick the safe dodge lane in time to counter-strike for 20x damage, or suffer a deadly blow!\n• Tap glowing Weak-Point Orbs & Treasure Fairies mid-battle for massive armor-piercing bursts and bonus loot.\n\n🗺️ INTERACTIVE OVERWORLD JOURNEY & WORLD STORY EVENTS\n• Walk your Knight and partner across hand-painted realm roads, collect roadside treasure chests, discover pulsing Story Event shrines, and engage patrolling monsters!\n• Make meaningful choices in Interactive World Story Events for Relics, Rare Gear, Gold, and Supplies.\n• Explore 6 distinct realms  -  Whispering Meadow, Goblin Woods, Bone Crypt, Golem Peaks, Titan's Citadel, and the celestial Astral Sanctum  -  plus endless Echo Realms and a full Story Codex!\n\n🛡️ 12 EQUIPMENT ITEMS, SET BONUSES, 6 CONSUMABLES & 7 ARTIFACTS\n• Loot random Rare, Epic, and Legendary Weapons, Armor, Rings, and Amulets from monsters and bosses  -  or forge & enhance them to +10!\n• Activate powerful Set Bonuses (Sunfire Fire Nova & Astral Sovereign +35% DMG) and Enchant your weapon with Iron Ore, Magma Cores, and Astral Crystals.\n• Use 6 real-time Combat Items anytime: Health Potion, Fire Bomb, Midas Elixir, Chrono Hourglass, Berserk Scroll, and Aegis Shield.\n\n🔥 3-BRANCH TALENT TREE, 5 ELEMENTS & EVOLVED HEROES\n• Switch between 5 Blade Elements (Fire, Ice, Lightning, Light, Shadow) to exploit monster weaknesses for +40% Super Effective damage.\n• Customize your build across 3 Talent Branches: Berserker, Commander, and Alchemist.\n• Recruit & evolve 5 loyal Hero Companions (Archer, Mage, Paladin, Rogue, Valkyrie) who unlock unique passive skills at Lv 10+ and keep earning gold offline!\n\n🏰 ENDLESS TRIAL TOWER, TREASURE VAULT & DAILY BOUNTIES\n• Challenge the Endless Trial Tower floor by floor for Relics and Rare Gear, raid the Treasure Vault for crafting materials, and complete Daily Bounties & 7-Day Login Rewards!\n• Smooth one-hand portrait gameplay, adaptive fantasy soundtrack, and full offline support.\n\nDraw your blade, build your legend, and restore the Ancient Seal of Aldoria!",
+    "category": "game",
+    "tags": [
+      "Tap",
+      "Knight",
+      "Idle",
+      "Action",
+      "RPG"
+    ],
+    "features": [
+      "Tap to slash, build a live Combo Meter, and erupt into Overdrive Fever (2x Damage & 100% Crit!).",
+      "Tap glowing Weak-Point Orbs & Treasure Fairies mid-battle for massive armor-piercing bursts and bonus loot.",
+      "\uddfa️ INTERACTIVE OVERWORLD JOURNEY & WORLD STORY EVENTS",
+      "Make meaningful choices in Interactive World Story Events for Relics, Rare Gear, Gold, and Supplies."
+    ],
+    "icon": "/images/apps/tap-knight/icon.webp",
+    "screenshots": [
+      "/images/apps/tap-knight/screenshot-1.webp",
+      "/images/apps/tap-knight/screenshot-2.webp",
+      "/images/apps/tap-knight/screenshot-3.webp",
+      "/images/apps/tap-knight/screenshot-4.webp",
+      "/images/apps/tap-knight/screenshot-5.webp"
+    ],
+    "rating": null,
+    "reviewsCount": null,
+    "downloads": "10+",
+    "contentRating": "Everyone",
+    "hasAds": false,
+    "playUrl": "https://play.google.com/store/apps/details?id=com.tapknight.idleherorpg",
+    "color": "#8b5cf6"
   }
 ];

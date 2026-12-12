@@ -47,6 +47,60 @@
     "playUrl": "https://play.google.com/store/apps/details?id=com.monsteradventuremath"
   },
   {
+    "packageId": "com.tapknight.idleherorpg",
+    "name": "Tap Knight: Idle Action RPG",
+    "tagline": "2.5D Idle Action RPG! Explore overworld maps, dodge boss ultimates & forge gear",
+    "description": "The Ancient Seal has shattered, and the Titans have awakened across six perilous realms. Step into the boots of Rowan, the last Swordmaster of Aldoria, in a rich 2.5D Idle Action RPG packed with active combat, overworld exploration, deep character builds, and interactive world story events!\n\nKEY FEATURES:\n\n⚔️ DYNAMIC 2.5D ACTION COMBAT (NOT JUST TAP-TAP!)\n• Tap to slash, build a live Combo Meter, and erupt into Overdrive Fever (2x Damage & 100% Crit!).\n• Hold & Release for a Charged Heavy Slash that shatters monster Armor & Shields and fills the Boss Stagger Bar  -  stun bosses for 4 seconds to deal 2x ALL damage!\n• High-Stakes Boss Ultimate Dodge Challenge: when giant bosses unleash lethal ultimates, slow-motion triggers  -  pick the safe dodge lane in time to counter-strike for 20x damage, or suffer a deadly blow!\n• Tap glowing Weak-Point Orbs & Treasure Fairies mid-battle for massive armor-piercing bursts and bonus loot.\n\n🗺️ INTERACTIVE OVERWORLD JOURNEY & WORLD STORY EVENTS\n• Walk your Knight and partner across hand-painted realm roads, collect roadside treasure chests, discover pulsing Story Event shrines, and engage patrolling monsters!\n• Make meaningful choices in Interactive World Story Events for Relics, Rare Gear, Gold, and Supplies.\n• Explore 6 distinct realms  -  Whispering Meadow, Goblin Woods, Bone Crypt, Golem Peaks, Titan's Citadel, and the celestial Astral Sanctum  -  plus endless Echo Realms and a full Story Codex!\n\n🛡️ 12 EQUIPMENT ITEMS, SET BONUSES, 6 CONSUMABLES & 7 ARTIFACTS\n• Loot random Rare, Epic, and Legendary Weapons, Armor, Rings, and Amulets from monsters and bosses  -  or forge & enhance them to +10!\n• Activate powerful Set Bonuses (Sunfire Fire Nova & Astral Sovereign +35% DMG) and Enchant your weapon with Iron Ore, Magma Cores, and Astral Crystals.\n• Use 6 real-time Combat Items anytime: Health Potion, Fire Bomb, Midas Elixir, Chrono Hourglass, Berserk Scroll, and Aegis Shield.\n\n🔥 3-BRANCH TALENT TREE, 5 ELEMENTS & EVOLVED HEROES\n• Switch between 5 Blade Elements (Fire, Ice, Lightning, Light, Shadow) to exploit monster weaknesses for +40% Super Effective damage.\n• Customize your build across 3 Talent Branches: Berserker, Commander, and Alchemist.\n• Recruit & evolve 5 loyal Hero Companions (Archer, Mage, Paladin, Rogue, Valkyrie) who unlock unique passive skills at Lv 10+ and keep earning gold offline!\n\n🏰 ENDLESS TRIAL TOWER, TREASURE VAULT & DAILY BOUNTIES\n• Challenge the Endless Trial Tower floor by floor for Relics and Rare Gear, raid the Treasure Vault for crafting materials, and complete Daily Bounties & 7-Day Login Rewards!\n• Smooth one-hand portrait gameplay, adaptive fantasy soundtrack, and full offline support.\n\nDraw your blade, build your legend, and restore the Ancient Seal of Aldoria!",
+    "downloads": "10+",
+    "contentRating": "Everyone",
+    "rating": null,
+    "reviewsCount": null,
+    "genre": [
+      "Role Playing",
+      [
+        null,
+        null,
+        null,
+        null,
+        [
+          null,
+          null,
+          "/store/apps/category/GAME_ROLE_PLAYING"
+        ]
+      ],
+      "GAME_ROLE_PLAYING"
+    ],
+    "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYagXQ3y_BQXklsYnk5Yjmd__yAr2TbBAmRZ37p2c1O2Yk_Ky3fb9jLnnRilqgqJ7FgtrKbG3XuxyZ3BCZcyDxhKvVs7-c",
+    "screenshotUrls": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYHwMvJdw_JssEwr3rIT3C85Vojtym08pcWG475oRyLnlpQNecA7WwLjHnmgYsnPCZ3NFKQDuYTCoP7zCYqxXaSat6llCk",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbrpAV0P777cWcDULol-gtV7ORTReQmjkhVaOSbCZD-s51ZKabWl0k8oPKbRedEOQS2HcTEQYw3JkG-9ZDWunB8NxUYAw",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZ1HD0rF21QSC8PpSuewAnZXv7xcf_1fvY1foPIFiuwR7tfB95CtjFbJVlI5shve79rlF4KOb5_tQVu5KUK8U59Jo1xKFKt",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha3JMAxA11dZCeBlAZi6ydc8U3ML1ItTrnbedGY1VZRH_1aVe_sz_e3fSxaL4VI_5FUVZEdka2JMcCBoBTuOAkQ9d_sq3U",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZHep0QYetsCykuhIToiNgeQFLMIFiq6kdFKiT3CBW4IyYUMXvzo5sHaHXBVHqNC-s5Kxbw_dbMNJiochzdG7FKEuirHi-5",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaGPOIhT9A1CKmJEllk5Rzh9VeWV9ISI5sYV9bqXRzF3yL13wtX88Vp4FEdpr4gik9L3Twf3aGnSe10vsLYNo_zqtxQmg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha4aLyQ54AgwDFdkDP4J5h9xhzElvJrG0c7I_3kOWvFBwzp3wpW30AbFB38yv8CeHteoPN-lTMo3W7Oo_GknvuRMoevS8k",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY2JVp_PkC3LQzJy_ODGRSCWuYk1cLrp9B11xVMdtWyOXl3amToh926iMzplmzBYJnUkraOZylaMNqvXjSphSJ9UU4Kh6E",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYJqlJWK96YJjY8RhpmJ-qn8Wr_hZLoqzdsT-09InJOz8BGUjggLelcaZ0LuYOFjBZIIRBSt345OABOikO-IRZzH2r22A",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaoxT3GwiV4PMNqyCxqsc2egq99XKGG_-ttfFSTf9OyyCKWJcdctamHAFx8nwytOkfkZB1UPSNqnSJ5Cf9H6L6HQoL61fvY",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbmUeR8J5CC3nMOFZumSLLFsIr4hwJWY87KqEANJ7Y8q-3O7IMa1gw9-pp2DEOy4KqqcdgW9RSOkokEOjJNus01YXH2rIk",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZk8SyjlM0e2KULSWXiC5QwT5AtPjkqhslmMvNLiiXMfedUgTHtS6MlkXmKI_7hQtqEKUUO_SQurWR_x1_78ETpl8yEtYE",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZpfdKgvnEWWzFB2YxZWNHZ5CMt7LBl5Xubrg56YiSMcnQ9DYfj7SdFs9WzuKDDn0ugw2kNinErUdOKyBQ0UfJ8Ag69Eq_w",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaLBzGROM44vgT4_fycUThevYGrhvHtHHgTjeIJ1NaDjYYC9vQJdLWirk6nZU_OYoq2ibowEysw_LL_lCFY-NUHDVDNQow",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaHFs5Mz4yVZpbzolgQBXBVfYIbKHJdvduNgpNy60QpATaHhF-orH0C_tmgDJtDPlzm44nEkEkVJBTEk2dIKcsbw9j99g",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYvEcZ7-sj9DrYNmrHvo8Fschln0Lg_BFHfT4rOIQ_0kTAz720Nr-ulWA2Qi7uJ4snW4hJ_b3CqK0PCxGaxoYwllKYy4uA",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY_0GCEDUor42b6Q59UpO9y6kf6lZTOdj_THoJvynXM9RC59ptvtA62zevuhVnf4YqaaKQikJ5qtNKS0PQrLmq-GmerrIM",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZxczohFRAP8I7L7URZvD2k2zSX9GzfjtxhAOsi8DLjRdOSzAtg7ucdbOAf_tsDTUt3UK0ah3ApdZXp_ktWH8lJyq9pzTs",
+      "https://play-lh.googleusercontent.com/h-rvAxi7IfbxXeIkBigr_xHFxIcakVJPEiPMN1mnUdHVlx8Z3OGDV6XLLphzKsZ5phsLvAnx6KBJeGWtbM32oOY",
+      "https://play-lh.googleusercontent.com/8YwTumXwLrfDWwhYyQ0KWpCtgt9kRIr86HMK0IhDD7bEudy1ZIHEYWJfPwjyISQLbNEMi-MA2WK_32ym60GH",
+      "https://play-lh.googleusercontent.com/xduS3ZIC5gSWet9MLxeSTgylmSOO2o9D_TOwmicKEd853z4l02EBrnhWNM1huKxSCF34EG15ZwGCDwc52dncTRc",
+      "https://play-lh.googleusercontent.com/DN9C8Smvi3nrNbvDMeSVgusfP6q39JaY52-qFMGpRpZ__JCHit9_qg89q0jcSEP5jmbSipCr5pVjibdJPv_g",
+      "https://play-lh.googleusercontent.com/FOz-msqkEtLLC-OfoUrWX1evP1PNx3qIc7kDdlINmSzWiukJ2QgJF1tCJU6dyqDWsJT92jEZNl9ZvuEhC6CPow",
+      "https://play-lh.googleusercontent.com/SFYOBfkT4TnIWrt-40YbkHbhj560r1mYedjLQXBljDNseNLa6usqSnWDAEfUuS4qEHVDw8MWspu-IlhR7JKKig",
+      "https://play-lh.googleusercontent.com/iBeWdYjbpMtkWtQnhfU0uSYsR77PtuNcsGUKGa_DdOWFu0oAR00-KiqX4uEC9UT_NqdTwxF6mTg0OGkwBMWC1g"
+    ],
+    "playUrl": "https://play.google.com/store/apps/details?id=com.tapknight.idleherorpg"
+  },
+  {
     "packageId": "com.soundfx.studio",
     "name": "Voice Changer: SoundFX Studio",
     "tagline": "Voice changer & sound effects: 100+ effects, recorder, EQ. 100% offline.",
