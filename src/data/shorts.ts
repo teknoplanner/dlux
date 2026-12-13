@@ -23,10 +23,21 @@ export const youtubeChannel = {
 
 export const shorts: ShortVideo[] = [
   {
+    "id": "0EDhKxJRbXA",
+    "title": "Pemain Roblox ini cuma bawa joran kayu ke spot Mythic😏",
+    "views": "",
+    "thumbnail": "https://i.ytimg.com/vi/0EDhKxJRbXA/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCdG51JGlXYJV_UPKDYv-T0hPn-eQ",
+    "category": "trivia",
+    "tags": [
+      "Roblox"
+    ],
+    "youtubeUrl": "https://www.youtube.com/shorts/0EDhKxJRbXA"
+  },
+  {
     "id": "502AIfmDHoc",
     "title": "Pemain Roblox ini sengaja bangun rumah tanpa pintu🤫",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/502AIfmDHoc/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD7AaFTimLFvOxjZfTtuhIl339K6g",
+    "thumbnail": "https://i.ytimg.com/es/vi/502AIfmDHoc/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLChIUZQDqNTF50EqQNzRZQhRXnK-w&usqp=CCE",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -48,7 +59,7 @@ export const shorts: ShortVideo[] = [
     "id": "FUWn0o0qfek",
     "title": "Jebakan Lantai Cermin Roblox Ini Bikin Squad Panik!",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/FUWn0o0qfek/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAKZx52woSGvUlaZ9CBgJa1ujrVxg",
+    "thumbnail": "https://i.ytimg.com/vi/FUWn0o0qfek/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC68CaLu8TRh-oIdc-bF_mVFg5EPA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -59,7 +70,7 @@ export const shorts: ShortVideo[] = [
     "id": "nP37uIxXE0k",
     "title": "Mabar Roblox Lagi Panik, Arka Malah Matikan Lampu?!",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/nP37uIxXE0k/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAeoL6w-Q_yaD4ITKFE7StC1nkB6w",
+    "thumbnail": "https://i.ytimg.com/vi/nP37uIxXE0k/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLChMUKywQ_twNa3WzeEP-fiKhqICg",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -70,7 +81,7 @@ export const shorts: ShortVideo[] = [
     "id": "HsuIUEH-Yyo",
     "title": "Satu Arena Roblox Ngetawain Pedangku… Tunggu Akhirnya! ⚔️",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/HsuIUEH-Yyo/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDkHTMBx66Ax_cIXE51CceXpGWlBg",
+    "thumbnail": "https://i.ytimg.com/vi/HsuIUEH-Yyo/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC6YBS7JKEo96oMfY4YqzQw-QcWjA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -81,7 +92,7 @@ export const shorts: ShortVideo[] = [
     "id": "6fYIaFVIcWU",
     "title": "Cuma Telur Batu Roblox, Kok Bikin Satu Kawah Terdiam?! 🥚",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/6fYIaFVIcWU/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDSGgy1LF-6WzAncwdiTgAnHMGqPg",
+    "thumbnail": "https://i.ytimg.com/vi/6fYIaFVIcWU/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAaDwRTVEUMuV3SJP5_Zq-rEJqc6w",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -136,7 +147,7 @@ export const shorts: ShortVideo[] = [
     "id": "CtY-GfWko2s",
     "title": "Lenteraku Mati Total di Kota Gelap Roblox! 🏮",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/CtY-GfWko2s/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAdFH6oFcMHChW4syeq1CsjodxySA",
+    "thumbnail": "https://i.ytimg.com/vi/CtY-GfWko2s/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAddR2-MKWV-xrwmP2xRx3ilC3l_A",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -191,7 +202,7 @@ export const shorts: ShortVideo[] = [
     "id": "VZ1c3PqTMSA",
     "title": "Apa jadinya kalau Name Tag Minecraft nempel di kamu? 🏷️",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/VZ1c3PqTMSA/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAf2QHFBjUekQ_KuoVpKyVAgvjXmg",
+    "thumbnail": "https://i.ytimg.com/vi/VZ1c3PqTMSA/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD5hgOeGqaXQ1YbOW33QXnlEfsuag",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -538,16 +549,5 @@ export const shorts: ShortVideo[] = [
       "Minecraft"
     ],
     "youtubeUrl": "https://www.youtube.com/shorts/rcV3yd_xlSI"
-  },
-  {
-    "id": "jElbTzSWRRI",
-    "title": "Level ratusan tapi paron nulis Too Expensive? Rahasia batasan Anvil Minecraft! ⚔️ #shorts",
-    "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/jElbTzSWRRI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBe7fAdP9xk44D2O1kg3W8ezRA7WA",
-    "category": "trivia",
-    "tags": [
-      "Minecraft"
-    ],
-    "youtubeUrl": "https://www.youtube.com/shorts/jElbTzSWRRI"
   }
 ];
