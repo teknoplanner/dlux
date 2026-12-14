@@ -122,14 +122,13 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
         />
-        {/* Google AdSense (Dinonaktifkan sementara - jangan dihapus jika sewaktu-waktu dipakai lagi) */}
-        {/*
+        {/* Google AdSense */}
+        <meta name="google-adsense-account" content="ca-pub-3408198783704510" />
         <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3408198783704510"
           crossOrigin="anonymous"
         />
-        */}
       </head>
       <body className="bg-[#fafaf9] text-slate-900 font-sans antialiased min-h-screen flex flex-col selection:bg-slate-900 selection:text-white">
         {/* Google Analytics tag (gtag.js) */}
