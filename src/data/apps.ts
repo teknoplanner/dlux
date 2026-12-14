@@ -9,7 +9,7 @@ export type AppItem = {
   features: string[];
   icon: string;          // /images/apps/<slug>/icon.webp
   screenshots: string[]; // /images/apps/<slug>/screenshot-1.webp ...
-  rating?: number;
+  rating?: number | null;
   reviewsCount?: number | null;
   downloads?: string;    // "500+", "10+", etc.
   contentRating?: string; // "3+"
