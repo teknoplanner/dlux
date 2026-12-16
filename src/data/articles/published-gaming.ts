@@ -42932,5 +42932,242 @@ export const publishedGamingArticles: ArticleItem[] = [
     ],
     "coverImage": "/images/apps/kucing-atur-duit/screenshot-1.webp",
     "author": "D Lucky X Editorial"
+  },
+  {
+    "slug": "cara-memeriksa-kontrak-kerja-atau-perjanjian-sewa-pdf-sebelum-tanda-tangan",
+    "slugEn": "how-to-review-a-job-contract-or-rental-agreement-pdf-before-signing",
+    "targetAppSlug": "offline-pdf-editor",
+    "category": "productivity",
+    "affiliateCategory": "productivity",
+    "affiliateProductIds": [
+      "capacitive-stylus"
+    ],
+    "publishedDate": "2026-12-16T09:45:00+07:00",
+    "title": "Cara Memeriksa Kontrak Kerja atau Perjanjian Sewa PDF sebelum Tanda Tangan: Poin yang Wajib Dicek",
+    "metaTitle": "Cek Kontrak Kerja & Perjanjian Sewa sebelum TTD",
+    "metaDescription": "Kontrak sering dikirim dalam PDF dan diminta ditandatangani segera. Pelajari poin penting yang wajib dicek di kontrak kerja dan perjanjian sewa, cara menandai bagian yang perlu ditanyakan, dan menyimpan salinan dengan aman.",
+    "keywords": [
+      "cara membaca kontrak kerja",
+      "poin penting perjanjian sewa",
+      "tanda tangan kontrak pdf",
+      "cek kontrak sebelum tanda tangan",
+      "kontrak kerja pkwt"
+    ],
+    "readTime": "10 menit baca",
+    "sections": [
+      {
+        "id": "kenapa",
+        "title": "Jangan terburu-buru menandatangani",
+        "content": [
+          "Kontrak kerja, perjanjian sewa rumah atau kos, dan perjanjian kerja sama freelance kini sering dikirim dalam bentuk PDF dengan pesan \"mohon ditandatangani hari ini\". Karena terburu-buru atau sungkan bertanya, banyak orang langsung menandatangani tanpa membaca isinya dengan teliti.",
+          "Padahal setelah ditandatangani, isi kontrak mengikat kedua belah pihak. Meluangkan waktu untuk membaca dan menandai bagian yang belum jelas bisa mencegah kerugian dan perselisihan di kemudian hari."
+        ],
+        "tipBox": {
+          "title": "Bukan nasihat hukum",
+          "text": "Artikel ini adalah panduan umum. Untuk kontrak bernilai besar atau yang isinya rumit, konsultasikan dengan ahli hukum atau lembaga bantuan hukum.",
+          "type": "warning"
+        }
+      },
+      {
+        "id": "cara",
+        "title": "Cara membaca kontrak dengan efektif",
+        "content": [
+          "Baca kontrak setidaknya dua kali. Bacaan pertama untuk memahami gambaran umum, bacaan kedua untuk memeriksa detail. Saat membaca, tandai setiap bagian yang belum Anda pahami, terasa merugikan, atau berbeda dengan kesepakatan lisan sebelumnya.",
+          "Perhatikan definisi di awal kontrak. Istilah seperti \"jam kerja\", \"masa sewa\", atau \"hasil kerja\" bisa didefinisikan dengan cara yang memengaruhi seluruh isi kontrak."
+        ]
+      },
+      {
+        "id": "kerja",
+        "title": "Poin wajib dicek di kontrak kerja",
+        "content": [
+          "Untuk kontrak kerja, periksa bagian-bagian berikut dengan teliti:"
+        ],
+        "bulletPoints": [
+          "Jenis kontrak: waktu tertentu atau tidak tertentu, serta lama masa kontraknya.",
+          "Posisi, tugas, dan lokasi kerja.",
+          "Gaji, tunjangan, dan waktu pembayaran.",
+          "Jam kerja, lembur, dan cuti.",
+          "Masa percobaan dan ketentuannya.",
+          "Ketentuan pemutusan hubungan kerja dan masa pemberitahuan.",
+          "Klausul kerahasiaan dan larangan bekerja di perusahaan pesaing.",
+          "Jaminan sosial seperti BPJS Kesehatan dan Ketenagakerjaan."
+        ]
+      },
+      {
+        "id": "sewa",
+        "title": "Poin wajib dicek di perjanjian sewa",
+        "content": [
+          "Untuk sewa rumah, apartemen, atau kos, perhatikan:"
+        ],
+        "bulletPoints": [
+          "Masa sewa, harga, dan cara pembayaran.",
+          "Besar uang jaminan dan syarat pengembaliannya.",
+          "Siapa yang menanggung biaya listrik, air, internet, dan iuran lingkungan.",
+          "Tanggung jawab perbaikan kerusakan.",
+          "Aturan tentang tamu, hewan peliharaan, atau renovasi.",
+          "Ketentuan jika salah satu pihak ingin mengakhiri sewa lebih awal.",
+          "Kondisi properti saat serah terima, sebaiknya dilengkapi foto."
+        ],
+        "tipBox": {
+          "title": "Foto kondisi saat masuk",
+          "text": "Ambil foto dan video kondisi setiap ruangan saat mulai menyewa. Bukti ini sangat membantu saat pengembalian uang jaminan.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "tandai",
+        "title": "Menandai dan mencatat pertanyaan di PDF",
+        "content": [
+          "Dengan **Offline PDF Editor & Sign**, Anda bisa membuka kontrak di HP dan memberi tanda pada bagian yang perlu ditanyakan atau dinegosiasikan. Catat pertanyaan Anda, lalu sampaikan kepada pihak lain sebelum menandatangani. Perubahan sebaiknya dituangkan dalam kontrak versi baru, bukan hanya disepakati secara lisan.",
+          "Karena aplikasi bekerja tanpa koneksi internet, isi kontrak yang berisi data pribadi seperti nomor KTP, alamat, dan gaji tidak perlu diunggah ke layanan daring. Stylus membantu memberi tanda dan tanda tangan dengan lebih rapi."
+        ]
+      },
+      {
+        "id": "ttd",
+        "title": "Saat menandatangani",
+        "content": [
+          "Setelah semua pertanyaan terjawab dan isi kontrak sesuai, Anda bisa menandatangani. Jika pihak lain menerima tanda tangan digital, tambahkan tanda tangan langsung di PDF. Pastikan versi yang ditandatangani adalah versi final yang sudah disepakati.",
+          "Periksa juga apakah kontrak memerlukan materai atau tanda tangan basah. Ketentuan ini bisa berbeda tergantung jenis perjanjian dan kebijakan masing-masing pihak."
+        ]
+      },
+      {
+        "id": "simpan",
+        "title": "Menyimpan salinan dengan aman",
+        "content": [
+          "Simpan salinan kontrak yang sudah ditandatangani kedua belah pihak, bukan hanya versi yang Anda tandatangani sendiri. Simpan di setidaknya dua tempat, misalnya di HP dan penyimpanan awan. Beri nama file yang jelas, misalnya \"Kontrak_Kerja_NamaPerusahaan_2026.pdf\".",
+          "Kunci file dengan kata sandi jika berisi informasi sensitif. Catat juga tanggal penting dari kontrak, seperti akhir masa sewa atau akhir masa kontrak kerja, di kalender HP agar tidak terlewat."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bolehkah meminta waktu untuk membaca kontrak?",
+        "a": "Boleh dan wajar. Pihak yang profesional biasanya memberi waktu untuk membaca dan bertanya."
+      },
+      {
+        "q": "Apakah tanda tangan digital di PDF sah?",
+        "a": "Tergantung jenis perjanjian dan kesepakatan para pihak. Untuk kontrak penting, tanyakan apakah tanda tangan digital diterima."
+      },
+      {
+        "q": "Bagaimana jika ada poin yang merugikan?",
+        "a": "Tandai dan diskusikan sebelum menandatangani. Minta perubahannya dituangkan dalam kontrak versi baru."
+      },
+      {
+        "q": "Perlukah menyimpan kontrak setelah selesai?",
+        "a": "Ya, simpan beberapa waktu setelah kontrak berakhir sebagai bukti jika terjadi perselisihan."
+      }
+    ],
+    "titleEn": "How to Review a Job Contract or Rental Agreement PDF Before Signing: Key Points to Check",
+    "metaTitleEn": "Review Contracts and Leases Before Signing",
+    "metaDescriptionEn": "Contracts often arrive as PDFs with a request to sign today. Learn the key points to check in job contracts and rental agreements, how to mark questions, and how to store copies safely.",
+    "keywordsEn": [
+      "how to read a job contract",
+      "rental agreement checklist",
+      "sign contract pdf",
+      "check contract before signing",
+      "fixed-term employment contract"
+    ],
+    "readTimeEn": "8 min read",
+    "englishSummary": "Covers why not to rush, reading contracts twice, key points for job contracts and rental agreements, marking questions offline in a PDF, signing the final version, and storing signed copies securely (general guidance, not legal advice).",
+    "sectionsEn": [
+      {
+        "id": "why",
+        "title": "Do not rush to sign",
+        "content": [
+          "Once signed, terms bind both sides. Reading carefully prevents losses and disputes."
+        ],
+        "tipBox": {
+          "title": "Not legal advice",
+          "text": "Consult a lawyer or legal aid for large or complex contracts.",
+          "type": "warning"
+        }
+      },
+      {
+        "id": "how",
+        "title": "Reading effectively",
+        "content": [
+          "Read twice, mark anything unclear or different from verbal agreements, and check definitions."
+        ]
+      },
+      {
+        "id": "job",
+        "title": "Job contract checklist",
+        "content": [
+          "Check:"
+        ],
+        "bulletPoints": [
+          "Contract type and length.",
+          "Role, duties, location.",
+          "Pay, allowances, payment dates.",
+          "Hours, overtime, leave.",
+          "Probation terms.",
+          "Termination and notice.",
+          "Confidentiality and non-compete.",
+          "Social security coverage."
+        ]
+      },
+      {
+        "id": "rental",
+        "title": "Rental agreement checklist",
+        "content": [
+          "Check:"
+        ],
+        "bulletPoints": [
+          "Term, price, payment.",
+          "Deposit and return conditions.",
+          "Utility and fee responsibilities.",
+          "Repair responsibilities.",
+          "Rules on guests, pets, renovations.",
+          "Early termination.",
+          "Handover condition with photos."
+        ],
+        "tipBox": {
+          "title": "Photograph move-in condition",
+          "text": "Photos and video help recover your deposit.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "mark",
+        "title": "Marking questions in the PDF",
+        "content": [
+          "Mark sections in **Offline PDF Editor & Sign**, raise questions before signing, and put changes in a new version. Offline processing keeps ID numbers and salaries private."
+        ]
+      },
+      {
+        "id": "sign",
+        "title": "Signing",
+        "content": [
+          "Sign the agreed final version digitally if accepted, and check whether stamp duty or wet signatures are required."
+        ]
+      },
+      {
+        "id": "store",
+        "title": "Storing copies safely",
+        "content": [
+          "Keep the fully signed copy in two places with a clear name, password-protect sensitive files, and add key dates to your calendar."
+        ]
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Can I ask for time to read a contract?",
+        "a": "Yes, it is normal."
+      },
+      {
+        "q": "Are PDF digital signatures valid?",
+        "a": "It depends on the agreement and parties; ask whether they are accepted."
+      },
+      {
+        "q": "What if a clause is unfair?",
+        "a": "Mark it, discuss it, and get changes into a new version."
+      },
+      {
+        "q": "Should I keep contracts after they end?",
+        "a": "Yes, as evidence in case of disputes."
+      }
+    ],
+    "coverImage": "/images/apps/offline-pdf-editor/screenshot-1.webp",
+    "author": "D Lucky X Editorial"
   }
 ];
