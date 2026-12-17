@@ -26,7 +26,7 @@ export const shorts: ShortVideo[] = [
     "id": "AMg9z4n1j4o",
     "title": "Di pulau Roblox ini tiap lompat panen buah kecuali aku🤫",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/AMg9z4n1j4o/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD1i14r1SOsYGzj3M_plDZYzpeJaA",
+    "thumbnail": "https://i.ytimg.com/vi/AMg9z4n1j4o/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCqixPlilvY1d835TZcySMc6qtRRw",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -37,7 +37,7 @@ export const shorts: ShortVideo[] = [
     "id": "55RU46o-YTE",
     "title": "Di server Roblox ini semua benda muncul lewat chat😳",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/55RU46o-YTE/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCBjak-SimrP8B4JyKuVYBYM0jM0g",
+    "thumbnail": "https://i.ytimg.com/vi/55RU46o-YTE/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLByhHAnHlBsq_QQld1fIogZGI2vtA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -48,7 +48,7 @@ export const shorts: ShortVideo[] = [
     "id": "_xrzu1Ldx3c",
     "title": "Pemain Roblox ini sengaja buka gerbang tanpa gembok🤫",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/_xrzu1Ldx3c/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAoGuEgkHqvmOUbGlUAMTQMyqdNGQ",
+    "thumbnail": "https://i.ytimg.com/vi/_xrzu1Ldx3c/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBwJ5RfURSi1vkqB5FiHYq56Q9tQA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -70,7 +70,7 @@ export const shorts: ShortVideo[] = [
     "id": "502AIfmDHoc",
     "title": "Pemain Roblox ini sengaja bangun rumah tanpa pintu🤫",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/502AIfmDHoc/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBVgEqG7bcLBLzU2XFgcRN4u_aTgA",
+    "thumbnail": "https://i.ytimg.com/vi/502AIfmDHoc/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD7AaFTimLFvOxjZfTtuhIl339K6g",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -125,7 +125,7 @@ export const shorts: ShortVideo[] = [
     "id": "6fYIaFVIcWU",
     "title": "Cuma Telur Batu Roblox, Kok Bikin Satu Kawah Terdiam?! 🥚",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/6fYIaFVIcWU/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAQQ3gwph9oVX2n-2tUAUgeHrlecA",
+    "thumbnail": "https://i.ytimg.com/vi/6fYIaFVIcWU/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAaDwRTVEUMuV3SJP5_Zq-rEJqc6w",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -345,7 +345,7 @@ export const shorts: ShortVideo[] = [
     "id": "yznxAreIUQA",
     "title": "Apa jadinya kalau kamu gerak kayak avatar Roblox? 🏃",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/yznxAreIUQA/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDV4XPhqT61RJNbPWbFiPCL5tFdLw",
+    "thumbnail": "https://i.ytimg.com/vi/yznxAreIUQA/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCNZCRTvOy0v_uMJ_AjKIKAFvrZ4Q",
     "category": "trivia",
     "tags": [
       "Roblox"
