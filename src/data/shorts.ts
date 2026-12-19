@@ -26,7 +26,7 @@ export const shorts: ShortVideo[] = [
     "id": "AMg9z4n1j4o",
     "title": "Di pulau Roblox ini tiap lompat panen buah kecuali aku🤫",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/AMg9z4n1j4o/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD1i14r1SOsYGzj3M_plDZYzpeJaA",
+    "thumbnail": "https://i.ytimg.com/vi/AMg9z4n1j4o/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCqixPlilvY1d835TZcySMc6qtRRw",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -37,7 +37,7 @@ export const shorts: ShortVideo[] = [
     "id": "55RU46o-YTE",
     "title": "Di server Roblox ini semua benda muncul lewat chat😳",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/55RU46o-YTE/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLByhHAnHlBsq_QQld1fIogZGI2vtA",
+    "thumbnail": "https://i.ytimg.com/vi/55RU46o-YTE/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCBjak-SimrP8B4JyKuVYBYM0jM0g",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -48,7 +48,7 @@ export const shorts: ShortVideo[] = [
     "id": "_xrzu1Ldx3c",
     "title": "Pemain Roblox ini sengaja buka gerbang tanpa gembok🤫",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/_xrzu1Ldx3c/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBwJ5RfURSi1vkqB5FiHYq56Q9tQA",
+    "thumbnail": "https://i.ytimg.com/vi/_xrzu1Ldx3c/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDP8R6_zv6rE3QnijpJ-g0zufdP9Q",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -59,7 +59,7 @@ export const shorts: ShortVideo[] = [
     "id": "0EDhKxJRbXA",
     "title": "Pemain Roblox ini cuma bawa joran kayu ke spot Mythic😏",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/0EDhKxJRbXA/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAvttcGuLyGKHh0_54fW6TB8OCw6g",
+    "thumbnail": "https://i.ytimg.com/vi/0EDhKxJRbXA/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBXtDyuDfuhENvvsor_gnuv4FlnfQ",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -70,7 +70,7 @@ export const shorts: ShortVideo[] = [
     "id": "502AIfmDHoc",
     "title": "Pemain Roblox ini sengaja bangun rumah tanpa pintu🤫",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/502AIfmDHoc/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAebAFmq4YXUVZwrEZHyS_7aHbpOQ",
+    "thumbnail": "https://i.ytimg.com/eb/vi/502AIfmDHoc/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDz_zAciMmELq2kFhfmDiRJLxX0rg&usqp=CCA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -81,7 +81,7 @@ export const shorts: ShortVideo[] = [
     "id": "hKOLhVOtbXc",
     "title": "Pemain Roblox ini sengaja jual pedang langka 1 koin🤫",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/hKOLhVOtbXc/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCEZ_YzcCEtbN_yhSLEP8bK5x2Jhw",
+    "thumbnail": "https://i.ytimg.com/vi/hKOLhVOtbXc/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBkv2vqFhpyD01Rx6kjiNjiB34mQw",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -125,7 +125,7 @@ export const shorts: ShortVideo[] = [
     "id": "6fYIaFVIcWU",
     "title": "Cuma Telur Batu Roblox, Kok Bikin Satu Kawah Terdiam?! 🥚",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/6fYIaFVIcWU/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAaDwRTVEUMuV3SJP5_Zq-rEJqc6w",
+    "thumbnail": "https://i.ytimg.com/vi/6fYIaFVIcWU/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAQQ3gwph9oVX2n-2tUAUgeHrlecA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -136,7 +136,7 @@ export const shorts: ShortVideo[] = [
     "id": "js90zv7IhNI",
     "title": "Benih Layuku di Roblox Diejek… Sampai Hutan Mengamuk! 🌱",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/js90zv7IhNI/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBPY6A2kh8Nx4KlqSLnZEQVt3FBxw",
+    "thumbnail": "https://i.ytimg.com/vi/js90zv7IhNI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBgLzcVlVWp1hQcCpas-tIJ8xyQjw",
     "category": "trivia",
     "tags": [
       "Roblox"
