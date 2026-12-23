@@ -44560,5 +44560,253 @@ export const publishedGamingArticles: ArticleItem[] = [
     ],
     "coverImage": "/images/apps/offline-pdf-editor/screenshot-1.webp",
     "author": "D Lucky X Editorial"
+  },
+  {
+    "slug": "mengenal-posisi-dan-peran-pemain-dalam-sepak-bola-panduan-untuk-pemula",
+    "slugEn": "football-positions-and-roles-explained-a-beginners-guide",
+    "targetAppSlug": "stickman-penalty-rush",
+    "category": "lifestyle",
+    "affiliateCategory": "gaming",
+    "affiliateProductIds": [
+      "mobile-controller",
+      "finger-sleeves"
+    ],
+    "publishedDate": "2026-12-23T09:45:00+07:00",
+    "title": "Mengenal Posisi dan Peran Pemain dalam Sepak Bola: Panduan untuk Pemula",
+    "metaTitle": "Posisi & Peran Pemain Sepak Bola untuk Pemula",
+    "metaDescription": "Bingung membedakan bek sayap, gelandang bertahan, dan penyerang tengah? Pelajari posisi dalam sepak bola, tugas setiap peran, formasi yang sering dipakai, dan cara memahaminya lewat menonton maupun bermain.",
+    "keywords": [
+      "posisi dalam sepak bola",
+      "peran pemain sepak bola",
+      "formasi sepak bola",
+      "tugas gelandang bertahan",
+      "istilah sepak bola untuk pemula"
+    ],
+    "readTime": "10 menit baca",
+    "sections": [
+      {
+        "id": "pengantar",
+        "title": "Lebih seru jika paham posisi",
+        "content": [
+          "Menonton sepak bola akan jauh lebih menyenangkan jika Anda memahami peran setiap pemain. Komentator sering menyebut istilah seperti bek sayap, gelandang bertahan, atau penyerang sayap, dan tanpa memahaminya, pertandingan bisa terasa seperti 22 orang mengejar satu bola.",
+          "Setiap tim terdiri dari 11 pemain di lapangan: satu penjaga gawang dan sepuluh pemain lapangan. Kesepuluh pemain itu dibagi ke dalam tiga lini utama, yaitu belakang, tengah, dan depan. Setiap lini punya tugas yang berbeda, tapi semuanya harus bekerja sama."
+        ]
+      },
+      {
+        "id": "kiper",
+        "title": "Penjaga gawang",
+        "content": [
+          "Penjaga gawang adalah satu-satunya pemain yang boleh menyentuh bola dengan tangan, itupun hanya di dalam kotak penalti. Tugas utamanya mencegah bola masuk ke gawang. Penjaga gawang modern juga diharapkan pandai mengoper dengan kaki untuk memulai serangan dari belakang.",
+          "Selain refleks, penjaga gawang perlu kemampuan membaca permainan, mengatur posisi rekan di lini belakang, dan keberanian keluar dari gawang untuk memotong umpan. Dalam adu penalti, penjaga gawang menjadi sorotan utama karena harus menebak arah tendangan dalam sepersekian detik."
+        ]
+      },
+      {
+        "id": "belakang",
+        "title": "Lini belakang",
+        "content": [
+          "Lini belakang bertugas menghentikan serangan lawan sebelum mendekati gawang:"
+        ],
+        "bulletPoints": [
+          "Bek tengah: menjaga area di depan gawang, memenangkan duel udara, dan menghalau bola dari penyerang lawan.",
+          "Bek sayap kanan dan kiri: menjaga sisi lapangan, sekaligus sering ikut membantu serangan dengan berlari ke depan dan memberi umpan silang.",
+          "Wing-back: variasi bek sayap yang lebih menyerang, biasanya dipakai dalam formasi dengan tiga bek tengah."
+        ],
+        "tipBox": {
+          "title": "Komunikasi adalah kunci",
+          "text": "Pemain belakang harus saling berbicara untuk menjaga garis pertahanan tetap rapi. Satu pemain yang terlambat naik atau turun bisa membuat lawan lolos dari jebakan offside.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "tengah",
+        "title": "Lini tengah",
+        "content": [
+          "Lini tengah sering disebut jantung permainan karena menghubungkan pertahanan dan serangan:"
+        ],
+        "bulletPoints": [
+          "Gelandang bertahan: berdiri di depan lini belakang, merebut bola, dan memutus serangan lawan.",
+          "Gelandang tengah: mengatur tempo permainan, mengalirkan bola, dan membantu bertahan maupun menyerang.",
+          "Gelandang serang: bermain di belakang penyerang, menciptakan peluang dengan umpan terobosan, dan sesekali mencetak gol.",
+          "Gelandang sayap: bermain di sisi lapangan, mengandalkan kecepatan dan umpan silang."
+        ]
+      },
+      {
+        "id": "depan",
+        "title": "Lini depan",
+        "content": [
+          "Lini depan bertugas mencetak gol. Penyerang tengah biasanya berada paling dekat dengan gawang lawan, mengandalkan penyelesaian akhir, sundulan, dan kemampuan menahan bola. Penyerang sayap bermain dari sisi lapangan, menggiring bola melewati bek, lalu menembak atau memberi umpan.",
+          "Ada juga peran penyerang bayangan atau false nine, yaitu penyerang yang sering turun ke lini tengah untuk menarik bek lawan keluar dari posisinya, sehingga membuka ruang bagi rekan setim."
+        ]
+      },
+      {
+        "id": "formasi",
+        "title": "Formasi yang sering dipakai",
+        "content": [
+          "Formasi ditulis dengan angka yang menunjukkan jumlah pemain di setiap lini, dimulai dari belakang, tanpa menghitung penjaga gawang. Beberapa formasi yang populer:"
+        ],
+        "bulletPoints": [
+          "4-4-2: empat bek, empat gelandang, dua penyerang. Seimbang dan mudah dipahami.",
+          "4-3-3: empat bek, tiga gelandang, tiga penyerang. Mengandalkan serangan dari sayap.",
+          "4-2-3-1: dua gelandang bertahan melindungi lini belakang, satu penyerang tunggal di depan.",
+          "3-5-2: tiga bek tengah, lima gelandang termasuk wing-back, dua penyerang."
+        ],
+        "tipBox": {
+          "title": "Formasi bersifat dinamis",
+          "text": "Saat menyerang dan bertahan, bentuk formasi bisa berubah. Angka formasi hanya gambaran posisi dasar.",
+          "type": "highlight"
+        }
+      },
+      {
+        "id": "belajar",
+        "title": "Cara cepat memahami posisi",
+        "content": [
+          "Saat menonton pertandingan, cobalah fokus pada satu pemain selama beberapa menit dan perhatikan ke mana ia bergerak saat timnya menyerang dan bertahan. Cara ini membantu memahami tugas setiap posisi lebih cepat daripada hanya mengikuti bola.",
+          "Bermain langsung, meskipun hanya di lapangan kecil bersama teman, juga membantu. Anda akan merasakan sendiri bagaimana sulitnya menjaga posisi dan pentingnya kerja sama tim."
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Merasakan duel kiper dan penendang lewat game",
+        "content": [
+          "Momen yang paling mempertemukan dua posisi secara langsung adalah adu penalti: satu penendang melawan satu penjaga gawang. **Stickman Penalty Rush** menghadirkan duel ini di HP. Anda bisa bergantian menjadi penendang yang menentukan arah dan kekuatan tendangan, lalu menjadi kiper yang harus menebak arah bola.",
+          "Game ini ringan, bisa dimainkan offline, dan cocok untuk mengisi waktu sebelum atau setelah menonton pertandingan. Sarung jari gaming membantu geseran lebih lancar, sementara controller HP bisa menjadi pilihan bagi yang lebih suka tombol fisik di game sepak bola lainnya."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Berapa jumlah pemain dalam satu tim sepak bola?",
+        "a": "Sebelas pemain di lapangan, terdiri dari satu penjaga gawang dan sepuluh pemain lapangan."
+      },
+      {
+        "q": "Apa beda bek sayap dan wing-back?",
+        "a": "Wing-back lebih menyerang dan biasanya dipakai dalam formasi tiga bek tengah, sedangkan bek sayap lebih seimbang antara bertahan dan menyerang."
+      },
+      {
+        "q": "Apa arti formasi 4-3-3?",
+        "a": "Empat pemain bertahan, tiga gelandang, dan tiga penyerang, tidak termasuk penjaga gawang."
+      },
+      {
+        "q": "Posisi apa yang cocok untuk pemula?",
+        "a": "Coba beberapa posisi terlebih dahulu. Banyak pemula mulai dari posisi yang sesuai dengan kelebihannya, seperti kecepatan untuk posisi sayap."
+      }
+    ],
+    "titleEn": "Football Positions and Roles Explained: A Beginner's Guide",
+    "metaTitleEn": "Football Positions and Roles for Beginners",
+    "metaDescriptionEn": "Confused by full-backs, defensive midfielders, and centre-forwards? Learn football positions, each role's duties, popular formations, and how to understand them by watching and playing.",
+    "keywordsEn": [
+      "football positions",
+      "football player roles",
+      "football formations",
+      "defensive midfielder role",
+      "football terms for beginners"
+    ],
+    "readTimeEn": "8 min read",
+    "englishSummary": "Explains the goalkeeper, defenders, midfielders, and forwards, popular formations like 4-4-2 and 4-3-3, tips for learning positions by watching one player, and experiencing the keeper-versus-taker duel in a penalty game.",
+    "sectionsEn": [
+      {
+        "id": "intro",
+        "title": "Understanding positions makes it fun",
+        "content": [
+          "Eleven players per side: a goalkeeper and ten outfield players across defence, midfield, and attack."
+        ]
+      },
+      {
+        "id": "keeper",
+        "title": "Goalkeeper",
+        "content": [
+          "The only player allowed to handle the ball in the box, now also expected to pass well, organise the defence, and face penalties."
+        ]
+      },
+      {
+        "id": "defence",
+        "title": "Defence",
+        "content": [
+          "Roles:"
+        ],
+        "bulletPoints": [
+          "Centre-backs guard the area and win headers.",
+          "Full-backs defend the flanks and overlap.",
+          "Wing-backs are more attacking, used with three centre-backs."
+        ],
+        "tipBox": {
+          "title": "Communication matters",
+          "text": "One defender out of line can break the offside trap.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "midfield",
+        "title": "Midfield",
+        "content": [
+          "The heart of the game:"
+        ],
+        "bulletPoints": [
+          "Defensive midfielders win the ball.",
+          "Central midfielders control tempo.",
+          "Attacking midfielders create chances.",
+          "Wide midfielders use pace and crosses."
+        ]
+      },
+      {
+        "id": "attack",
+        "title": "Attack",
+        "content": [
+          "Centre-forwards finish and hold up play, wingers beat defenders, and false nines drop deep to open space."
+        ]
+      },
+      {
+        "id": "formations",
+        "title": "Common formations",
+        "content": [
+          "Counted from the back, excluding the keeper:"
+        ],
+        "bulletPoints": [
+          "4-4-2: balanced.",
+          "4-3-3: wing-focused.",
+          "4-2-3-1: two holding midfielders.",
+          "3-5-2: three centre-backs with wing-backs."
+        ],
+        "tipBox": {
+          "title": "Formations shift",
+          "text": "Shapes change between attacking and defending.",
+          "type": "highlight"
+        }
+      },
+      {
+        "id": "learn",
+        "title": "Learning positions quickly",
+        "content": [
+          "Watch one player for a few minutes and play small-sided games yourself."
+        ]
+      },
+      {
+        "id": "game",
+        "title": "The keeper-versus-taker duel in a game",
+        "content": [
+          "**Stickman Penalty Rush** lets you alternate between shooting and saving, offline and lightweight. Finger sleeves help swipes; controllers suit other football games."
+        ]
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "How many players are on a team?",
+        "a": "Eleven: one goalkeeper and ten outfield players."
+      },
+      {
+        "q": "Full-back versus wing-back?",
+        "a": "Wing-backs are more attacking, usually in back-three systems."
+      },
+      {
+        "q": "What does 4-3-3 mean?",
+        "a": "Four defenders, three midfielders, three forwards."
+      },
+      {
+        "q": "Which position suits beginners?",
+        "a": "Try several and play to your strengths."
+      }
+    ],
+    "coverImage": "/images/apps/stickman-penalty-rush/screenshot-1.webp",
+    "author": "D Lucky X Editorial"
   }
 ];
