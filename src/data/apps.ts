@@ -381,7 +381,7 @@ export const apps: AppItem[] = [
     ],
     "rating": null,
     "reviewsCount": null,
-    "downloads": "10+",
+    "downloads": "50+",
     "contentRating": "Everyone",
     "hasAds": false,
     "playUrl": "https://play.google.com/store/apps/details?id=com.tapknight.idleherorpg",
