@@ -137,7 +137,7 @@ export const apps: AppItem[] = [
       "/images/apps/milo-cat-adventure/screenshot-4.webp"
     ],
     "reviewsCount": null,
-    "downloads": "10+",
+    "downloads": "50+",
     "contentRating": "Everyone",
     "hasAds": true,
     "playUrl": "https://play.google.com/store/apps/details?id=com.miloadventure.game",
