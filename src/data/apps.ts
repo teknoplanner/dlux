@@ -313,7 +313,7 @@ export const apps: AppItem[] = [
     "reviewsCount": null,
     "downloads": "500+",
     "contentRating": "Everyone",
-    "hasAds": false,
+    "hasAds": true,
     "playUrl": "https://play.google.com/store/apps/details?id=com.soundfx.studio",
     "color": "#8b5cf6"
   },

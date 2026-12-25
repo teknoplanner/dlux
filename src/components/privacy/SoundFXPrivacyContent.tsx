@@ -25,13 +25,13 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
       <div className="border-b border-slate-100 pb-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-800 mb-3">
           <WifiOff className="w-4 h-4 text-emerald-600" />
-          100% Offline &amp; On-Device Audio Processing
+          On-Device Audio Processing
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">
           Privacy Policy for SoundFX Studio
         </h1>
         <p className="text-xs text-slate-500 mt-2">
-          Last Updated: September 18, 2026 • Effective Date: September 18, 2026 • Application: {app.name} ({app.packageId})
+          Last Updated: December 25, 2026 • Effective Date: December 25, 2026 • Application: {app.name} ({app.packageId})
         </p>
         <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
           Welcome to <strong>SoundFX Studio</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;). We are committed to protecting your privacy and ensuring you have a secure experience when using our mobile application.
@@ -51,9 +51,9 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <WifiOff className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold text-slate-900">100% Offline Architecture</h3>
+              <h3 className="text-xs font-bold text-slate-900">On-Device Audio Features</h3>
               <p className="text-xs text-slate-700 mt-1">
-                SoundFX Studio operates locally on your mobile device without requiring any remote cloud dependencies.
+                Recording, effects, and editing run on your device. The internet is used only to show ads, process the optional VIP purchase, and download optional voice and music models.
               </p>
             </div>
           </div>
@@ -61,9 +61,9 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <EyeOff className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold text-slate-900">Zero Personal Data Collection</h3>
+              <h3 className="text-xs font-bold text-slate-900">No Accounts or Data Sales</h3>
               <p className="text-xs text-slate-700 mt-1">
-                We do not collect, store, transmit, or sell your name, email address, phone number, location, device identifiers, or any personal data.
+                We do not run servers that collect your name, email address, phone number, or recordings, and we do not sell your data.
               </p>
             </div>
           </div>
@@ -71,9 +71,9 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 flex items-start gap-3">
             <ShieldCheck className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />
             <div>
-              <h3 className="text-xs font-bold text-slate-900">No Analytics or Trackers</h3>
+              <h3 className="text-xs font-bold text-slate-900">Ads in the Free Version</h3>
               <p className="text-xs text-slate-700 mt-1">
-                The application contains no third-party telemetry, tracking libraries, profiling tools, or advertising SDKs.
+                The free version shows ads from Google AdMob and Unity Ads. These partners may collect device data as described in Section 4.
               </p>
             </div>
           </div>
@@ -123,6 +123,17 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
               <li><strong>Scope:</strong> The application accesses only the specific audio files you explicitly select via the system file picker. We do not scan, collect, or read any other files, photos, or documents on your device.</li>
             </ul>
           </div>
+
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
+            <div className="flex items-center gap-2 text-emerald-700 font-bold text-sm">
+              <FileAudio className="w-4 h-4" />
+              <span>C. Videos and Songs for the Music Splitter</span>
+            </div>
+            <ul className="list-disc pl-5 space-y-1 text-xs text-slate-700">
+              <li><strong>Purpose:</strong> Used only to separate vocals and instruments in a video or song you pick through the system file picker.</li>
+              <li><strong>Handling:</strong> Separation runs entirely on your device and the file is never uploaded.</li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -149,21 +160,31 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
       <section className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">4</span>
-          Third-Party Services and Analytics
+          Advertising and Third-Party Services
         </h2>
-        <p className="text-slate-700">
-          SoundFX Studio does not integrate third-party advertising networks, analytics platforms (such as Google Analytics or Firebase Crashlytics), or data brokers. No network requests are initiated by the application to send your data to any third party.
-        </p>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Advertising:</strong> The free version shows ads through Google AdMob, with Unity Ads as a mediation partner. To show, limit, and measure ads and to prevent fraud, these partners may collect and share your advertising ID and other device identifiers, IP address (which can indicate approximate location), device and app information, and how you interact with ads. Your recordings and media files are never shared with them.</li>
+          <li><strong>Consent:</strong> In the European Economic Area, the United Kingdom, and Switzerland, the app asks for your choice with a Google consent form before it requests ads.</li>
+          <li><strong>Purchases:</strong> The optional VIP purchase is processed by Google Play. We receive only the purchase status, never your payment details.</li>
+          <li><strong>Model downloads:</strong> If you choose to download a voice or music model, the file comes from GitHub or Hugging Face. As with any download, these hosts can see your IP address. No recordings or media files are sent.</li>
+          <li><strong>System voice:</strong> If you choose the system voice for text to speech, your text is handled by the text-to-speech engine installed on your device, under that provider&apos;s own policy.</li>
+        </ul>
+        <p className="text-slate-700">We do not add our own analytics or crash-reporting SDK. Partner policies:</p>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">How Google uses data from partner apps</a></li>
+          <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">Unity Privacy Policy</a></li>
+        </ul>
       </section>
 
       {/* Section 5: Children's Privacy */}
       <section className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">5</span>
-          Children&apos;s Privacy (COPPA Compliance)
+          Children&apos;s Privacy
         </h2>
         <p className="text-slate-700">
-          Our application does not knowingly collect or solicit personal information from children under the age of 13. Since SoundFX Studio does not collect any personal data from any user, it fully complies with the Children’s Online Privacy Protection Act (COPPA) and the European General Data Protection Regulation (GDPR).
+          We do not knowingly collect personal information from children under the age of 13. The advertising partners in Section 4 may process device identifiers. If you believe a child has provided personal information, contact us and we will help.
         </p>
       </section>
 
@@ -174,11 +195,14 @@ export const SoundFXPrivacyContent: React.FC<SoundFXPrivacyContentProps> = ({ ap
           Your Rights and Choices
         </h2>
         <p className="text-slate-700">
-          Because we do not collect or store your personal information on any server, you have direct, autonomous control over your data:
+          Your recordings stay on your device, so you control them directly. You can also control advertising data:
         </p>
         <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
           <li><strong>Deletion:</strong> You can delete any saved recording within the app with a single tap.</li>
           <li><strong>Revoking Permissions:</strong> You can review and revoke Microphone or Storage permissions at any time through your Android device settings (<em>Settings &gt; Apps &gt; SoundFX Studio &gt; Permissions</em>).</li>
+          <li><strong>Ad choices:</strong> Where the consent form applies, you can change your choice at any time in the app under Settings &gt; Ads &gt; Ad privacy options.</li>
+          <li><strong>Advertising ID:</strong> You can reset or delete your advertising ID in your Android device settings under Privacy &gt; Ads.</li>
+          <li><strong>No ads:</strong> Lifetime VIP removes ads from the app.</li>
         </ul>
       </section>
 
