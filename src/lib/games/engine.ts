@@ -84,7 +84,7 @@ export class G {
       if ((k === "space" || k === "enter") && t.closest("button,a,summary")) { if (el.contains(t)) this.start(); return; }
       if (def.live && k === "p" && this.running) return this.pause(!this.paused);
       if (def.live && !this.running && !["space", "enter", "up", "down", "left", "right"].includes(k) && !(k.length === 1 && el.contains(t))) return;
-      if (this.keyFns.length && ["up", "down", "left", "right", "space"].includes(k)) e.preventDefault();
+      if ((this.keyFns.length || def.live) && ["up", "down", "left", "right", "space"].includes(k)) e.preventDefault();
       if (["shift", "tab", "escape"].includes(k)) return;
       this.press(k, e);
     });

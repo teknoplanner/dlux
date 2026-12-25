@@ -994,7 +994,7 @@ export const gamesB: GameMeta[] = [
   {
     slug: "eight-ball-pool",
     name: "Eight Ball Pool",
-    category: "Arcade",
+    category: "Sports",
     title: "Eight Ball Pool: Free Online, vs Computer or 2 Players",
     description: "Play eight ball pool in your browser with an aiming line and a simple drag to shoot. Three computer levels, or pass the cue to a friend on the same device.",
     short: "Solids, stripes and the black 8",
@@ -1028,7 +1028,7 @@ export const gamesB: GameMeta[] = [
   {
     slug: "penalty-shootout",
     name: "Penalty Shootout",
-    category: "Arcade",
+    category: "Sports",
     title: "Penalty Shootout: Free Soccer Game vs the Computer",
     description: "Take the kick, then pull on the gloves. Five penalties each and sudden death if it is level. Aim, build up power and dive for the save. Three difficulty levels.",
     short: "Score five, save five, stay calm",
@@ -1102,7 +1102,7 @@ export const gamesB: GameMeta[] = [
   {
     slug: "basketball-shots",
     name: "Basketball Shots",
-    category: "Arcade",
+    category: "Sports",
     title: "Basketball Shots: Free Hoop Shooting Game Online",
     description: "Drag back, let go and sink it. Every basket moves you to a new spot, clean shots pay extra and the hoop starts to drift. Three misses and the game is over.",
     short: "Drag, release, nothing but net",
@@ -1371,7 +1371,7 @@ export const gamesB: GameMeta[] = [
   {
     slug: "table-tennis",
     name: "Table Tennis",
-    category: "Arcade",
+    category: "Sports",
     title: "Table Tennis: Free Paddle Game, Solo or 2 Players",
     description: "A retro paddle duel on a blue table. Play the computer on Easy, Medium or Hard, or share one screen with a friend. First to seven points wins the match.",
     short: "Paddle duel, solo or two players",
@@ -1405,7 +1405,7 @@ export const gamesB: GameMeta[] = [
   {
     slug: "mini-golf",
     name: "Mini Golf",
-    category: "Arcade",
+    category: "Sports",
     title: "Mini Golf Online: Free 9 Hole Putting Game",
     description: "Nine short holes with walls, bumpers, sand, water, slopes and a moving gate. Drag back to putt, count your strokes and try to finish the course under par 26.",
     short: "Nine tricky holes, par 26",

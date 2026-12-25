@@ -637,3 +637,87 @@ export function chessBest(s: Chess, depth: number, slop: number, ms = 1000): Mov
   }
   return best;
 }
+
+// ---------- Bowling ----------
+// Points per finished frame, running total. The last frame may hold three balls.
+export function bowlScore(rolls: number[], frames = 10): number[] {
+  const out: number[] = [];
+  let i = 0, sum = 0;
+  for (let f = 0; f < frames; f++) {
+    const [a, b, c] = [rolls[i], rolls[i + 1], rolls[i + 2]], strike = a === 10, bonus = strike || a + b === 10;
+    if (a === undefined || b === undefined || (bonus && c === undefined)) break;
+    sum += a + b + (bonus ? c : 0); out.push(sum); i += strike ? 1 : 2;
+  }
+  return out;
+}
+export interface Pin { x: number; z: number; vx: number; vz: number; down: boolean; id: number }
+const REACH = 0.15, SLOW = 0.4;
+export const PIN_Z = 18.3;
+export const pinRack = (): Pin[] => [0, 1, 2, 3].flatMap((r) => Array.from({ length: r + 1 }, (_, k) => ({ x: (k - r / 2) * 0.305 + (Math.random() - 0.5) * 0.012, z: PIN_Z + r * 0.264 + (Math.random() - 0.5) * 0.012, vx: 0, vz: 0, down: false, id: (r * (r + 1)) / 2 + k })));
+// One physics step in meters. Ball 6.5 kg, pins 1.55 kg. A falling pin reaches further than a standing one. Returns the hits.
+export function bowlStep(b: { x: number; z: number; vx: number; vz: number; gutter: boolean }, pins: Pin[], dt: number) {
+  let hits = 0;
+  b.x += b.vx * dt; b.z += b.vz * dt;
+  if (!b.gutter) for (const p of pins) {
+    const dx = p.x - b.x, dz = p.z - b.z, l = Math.hypot(dx, dz);
+    if (l > 0.168 || !l) continue;
+    const nx = dx / l, nz = dz / l, v = (b.vx - p.vx) * nx + (b.vz - p.vz) * nz;
+    p.x = b.x + nx * 0.168; p.z = b.z + nz * 0.168;
+    if (v <= 0) continue;
+    const j = (1.6 * v) / (1 / 6.5 + 1 / 1.55);
+    b.vx -= (j / 6.5) * nx; b.vz -= (j / 6.5) * nz; p.vx += (j / 1.55) * nx; p.vz += (j / 1.55) * nz;
+    if (!p.down) { p.down = true; hits++; }
+  }
+  for (const p of pins) {
+    const s = Math.hypot(p.vx, p.vz);
+    if (!s) continue;
+    const k = Math.max(0, s - 4 * dt) / s;
+    p.vx *= k; p.vz *= k; p.x += p.vx * dt; p.z += p.vz * dt;
+    if (Math.abs(p.x) > 0.72) { p.x = Math.sign(p.x) * 0.72; p.vx *= -0.5; } // side boards throw pins back
+    for (const q of pins) {
+      if (q === p || (q.down && p.id > q.id)) continue;
+      const dx = q.x - p.x, dz = q.z - p.z, l = Math.hypot(dx, dz), reach = q.down ? 0.12 : REACH;
+      if (l > reach || !l) continue;
+      const nx = dx / l, nz = dz / l, v = (p.vx - q.vx) * nx + (p.vz - q.vz) * nz;
+      if (v <= SLOW) continue; // a slow touch leaves the pin standing
+      const j = 0.8 * v;
+      p.vx -= j * nx; p.vz -= j * nz; q.vx += j * nx; q.vz += j * nz;
+      if (!q.down) { q.down = true; hits++; }
+    }
+  }
+  return hits;
+}
+
+// ---------- Darts ----------
+export const DART_ORDER = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5];
+// Position in millimeters from the bull, y pointing down.
+export function dartAt(x: number, y: number): { n: number; m: number; pts: number; name: string } {
+  const r = Math.hypot(x, y);
+  if (r <= 6.35) return { n: 25, m: 2, pts: 50, name: "Bullseye" };
+  if (r <= 15.9) return { n: 25, m: 1, pts: 25, name: "25" };
+  if (r > 170) return { n: 0, m: 0, pts: 0, name: "Miss" };
+  const n = DART_ORDER[Math.floor(((Math.atan2(x, -y) / (Math.PI * 2) + 1 + 1 / 40) % 1) * 20)];
+  const m = r >= 99 && r <= 107 ? 3 : r >= 162 ? 2 : 1;
+  return { n, m, pts: n * m, name: `${["", "", "Double ", "Triple "][m]}${n}` };
+}
+
+// ---------- One line drawing ----------
+// A random walk that never repeats a line, so the figure can always be drawn in one go.
+export function oneLineMake(n: number, lines: number): { edges: [number, number][]; start: number } {
+  for (;;) {
+    const edges: [number, number][] = [], used = new Set<string>(), start = Math.floor(Math.random() * n * n);
+    let at = start;
+    while (edges.length < lines) {
+      const x = at % n, y = (at / n) | 0, free: number[] = [];
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+        const X = x + dx, Y = y + dy, j = Y * n + X;
+        if ((dx || dy) && X >= 0 && Y >= 0 && X < n && Y < n && !used.has(`${Math.min(at, j)}-${Math.max(at, j)}`)) free.push(j);
+      }
+      if (!free.length) break;
+      const j = free[Math.floor(Math.random() * free.length)];
+      used.add(`${Math.min(at, j)}-${Math.max(at, j)}`); edges.push([at, j]); at = j;
+    }
+    if (edges.length === lines && new Set(edges.flat()).size >= Math.min(n * n - 1, lines * 0.6)) return { edges, start };
+  }
+}
+export const oddDots = (edges: [number, number][]) => { const c = new Map<number, number>(); edges.flat().forEach((v) => c.set(v, (c.get(v) ?? 0) + 1)); return [...c].filter(([, k]) => k % 2).map(([v]) => v); };

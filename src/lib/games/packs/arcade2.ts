@@ -1,22 +1,10 @@
-import { Bits, Draw, G, GameDef, P, Pt, between, canvas, clamp, dirOf, pick, pointer, range, rnd, tone } from "./shared.ts";
+import { Ball, Bits, Draw, G, GameDef, P, Pt, between, bump, canvas, clamp, dirOf, ell, pick, pointer, range, rnd, tone } from "./shared.ts";
 
-interface Ball { x: number; y: number; vx: number; vy: number }
 
-// Pushes a ball out of a segment (or a point when both ends match) and reflects it. Returns the impact speed.
-const bump = (b: Ball, [x1, y1, x2, y2]: number[], r: number, e: number) => {
-  const dx = x2 - x1, dy = y2 - y1, k = clamp(((b.x - x1) * dx + (b.y - y1) * dy) / (dx * dx + dy * dy || 1), 0, 1);
-  const nx = b.x - x1 - dx * k, ny = b.y - y1 - dy * k, l = Math.hypot(nx, ny);
-  if (l >= r || !l) return 0;
-  const ux = nx / l, uy = ny / l, v = b.vx * ux + b.vy * uy;
-  b.x += ux * (r - l); b.y += uy * (r - l);
-  if (v >= 0) return 0;
-  b.vx -= (1 + e) * v * ux; b.vy -= (1 + e) * v * uy;
-  return -v;
-};
 const spread = () => Math.random() + Math.random() - 1;
 const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 const box = (x: number, y: number, w: number, h: number) => [[x, y, x + w, y], [x + w, y, x + w, y + h], [x + w, y + h, x, y + h], [x, y + h, x, y]];
-const ell = (d: Draw, x: number, y: number, rx: number, ry: number, c: string, a = 0, b = Math.PI * 2) => { d.c.fillStyle = c; d.c.beginPath(); d.c.ellipse(x, y, rx, ry, 0, a, b); d.c.fill(); };
+
 
 // Slingshot aim shared by golf, pool and basketball: drag back anywhere, or arrows and space.
 const sling = (g: G, d: Draw, max: number, s: { a: number; p: number }, ready: () => boolean, fire: () => void) => {

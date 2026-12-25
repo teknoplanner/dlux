@@ -1634,69 +1634,6 @@
     <image:image><image:loc>https://dluckyx.cloud/games/thumbs/tower-of-hanoi.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://dluckyx.cloud/en/games/klondike-solitaire/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/klondike-solitaire.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://dluckyx.cloud/en/games/spider-solitaire/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/spider-solitaire.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://dluckyx.cloud/en/games/freecell/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/freecell.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://dluckyx.cloud/en/games/mahjong-solitaire/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/mahjong-solitaire.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://dluckyx.cloud/en/games/pyramid-solitaire/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/pyramid-solitaire.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://dluckyx.cloud/en/games/tripeaks-solitaire/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/tripeaks-solitaire.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://dluckyx.cloud/en/games/blackjack/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/blackjack.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://dluckyx.cloud/en/games/crazy-eights/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/crazy-eights.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://dluckyx.cloud/en/games/higher-or-lower/</loc>
-    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/higher-or-lower.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://dluckyx.cloud/en/games/chess/</loc>
     <lastmod>2026-12-24T02:45:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
@@ -2145,13 +2082,76 @@
     <image:image><image:loc>https://dluckyx.cloud/games/thumbs/bakery-clicker.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://dluckyx.cloud/en/games/bowling/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/bowling.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/games/darts/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/darts.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/games/archery/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/archery.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/games/air-hockey/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/air-hockey.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/games/pinball/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/pinball.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/games/gold-miner/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/gold-miner.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/games/marble-shooter/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/marble-shooter.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/games/hill-driver/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/hill-driver.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://dluckyx.cloud/en/games/one-line-drawing/</loc>
+    <lastmod>2026-12-24T02:45:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://dluckyx.cloud/games/thumbs/one-line-drawing.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://dluckyx.cloud/en/games/category/puzzle/</loc>
     <lastmod>2026-12-24T02:45:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dluckyx.cloud/en/games/category/cards/</loc>
+    <loc>https://dluckyx.cloud/en/games/category/sports/</loc>
     <lastmod>2026-12-24T02:45:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

@@ -23,6 +23,10 @@ const z = L.mazeMake(10, 10); assert.equal(z.reduce((a, v) => a + [1, 2, 4, 8].f
 assert.ok(L.make24([3, 3, 8, 8])); assert.equal(L.make24([1, 1, 1, 1]), null);
 assert.equal(L.diceScore([1, 2, 3, 4, 6], 9), 30); assert.equal(L.diceScore([2, 3, 4, 5, 6], 10), 40); assert.equal(L.diceScore([2, 2, 3, 3, 3], 8), 25); assert.equal(L.diceScore([2, 2, 2, 2, 3], 6), 11); assert.equal(L.diceScore([5, 5, 1, 2, 5], 4), 15);
 
+assert.deepEqual(L.bowlScore(Array(12).fill(10)).at(-1), 300); assert.equal(L.bowlScore(Array(21).fill(5)).at(-1), 150); assert.equal(L.bowlScore(Array(10).fill([9, 0]).flat()).at(-1), 90); assert.equal(L.bowlScore([10, 3]).length, 0); assert.equal(L.bowlScore(Array(7).fill(10), 5).at(-1), 150);
+assert.equal(L.dartAt(0, -103).pts, 60); assert.equal(L.dartAt(0, -166).pts, 40); assert.equal(L.dartAt(130, 0).pts, 6); assert.equal(L.dartAt(-130, 0).pts, 11); assert.equal(L.dartAt(0, 130).pts, 3); assert.equal(L.dartAt(3, 3).pts, 50); assert.equal(L.dartAt(0, 175).pts, 0);
+for (const [n, k] of [[3, 8], [4, 15], [5, 26]]) for (let i = 0; i < 40; i++) { const o = L.oneLineMake(n, k); assert.equal(new Set(o.edges.map(([a, b]) => `${Math.min(a, b)}-${Math.max(a, b)}`)).size, k); assert.ok([0, 2].includes(L.oddDots(o.edges).length)); assert.ok(o.edges.every((e, j) => !j || o.edges[j - 1][1] === e[0])); }
+
 // Chess move generator against published perft counts.
 const perft = (s, d) => (d ? L.chessMoves(s).reduce((a, m) => a + perft(L.chessPlay(s, m), d - 1), 0) : 1);
 assert.equal(perft(L.chessStart(), 3), 8902);

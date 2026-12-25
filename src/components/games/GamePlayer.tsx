@@ -1,5 +1,5 @@
 "use client";
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { G, sound, type GameDef, type Result } from "@/lib/games/engine";
 import { loadGame } from "@/lib/games";
 import { trackEvent } from "@/lib/analytics";
@@ -42,7 +42,7 @@ export default function GamePlayer({ slug, name, category }: { slug: string; nam
     setMute(off);
     const recent = (read("dlx-recent") ?? "").split(",").filter((s) => s && s !== slug);
     write("dlx-recent", [slug, ...recent].slice(0, 6).join(","));
-    const fs = () => setFull(document.fullscreenElement === frame.current);
+    const fs = () => setFull(!!frame.current && document.fullscreenElement === frame.current);
     document.addEventListener("fullscreenchange", fs);
     return () => document.removeEventListener("fullscreenchange", fs);
   }, [slug]);
@@ -68,6 +68,34 @@ export default function GamePlayer({ slug, name, category }: { slug: string; nam
     return () => { g.destroy(); game.current = null; };
   }, [def, mode, round, slug]);
   useEffect(() => { if (result) again.current?.focus({ preventScroll: true }); }, [result]);
+
+  // iPhone browsers have no full screen for pages, so there the frame covers the window with CSS alone.
+  const toggleFull = () => {
+    const f = frame.current!;
+    if (full) { if (document.fullscreenElement) void document.exitFullscreen(); else setFull(false); }
+    else if (f.requestFullscreen) f.requestFullscreen().catch(() => setFull(true)); else setFull(true);
+    stage.current?.focus({ preventScroll: true });
+  };
+  useLayoutEffect(() => {
+    const f = frame.current!, s = stage.current!;
+    if (!full) return;
+    const fit = () => {
+      s.style.zoom = "";
+      let need = 70;
+      for (let i = 0; i < 6; i++) { f.style.setProperty("--fit", `${need}px`); const over = f.scrollHeight - f.clientHeight; if (over <= 0) break; need += over; }
+      if (s.querySelector(":scope > :is(.gx-canvas,.gx-grid,.gx-tiles,.gx-park,.gx-simon,.gx-one)") || !s.children.length) return;
+      // Boards of a fixed size are scaled up instead.
+      const box = [...s.children].map((c) => c.getBoundingClientRect()).filter((r) => r.height), wide = box.reduce((a, r) => (r.height > a.height ? r : a), box[0]);
+      if (!wide) return;
+      let z = Math.min(2, (s.clientWidth - 16) / wide.width, (s.clientHeight - 16) / (box[box.length - 1].bottom - box[0].top));
+      for (; z > 1.02; z -= 0.05) { s.style.zoom = String(z); if (f.scrollHeight <= f.clientHeight && f.scrollWidth <= f.clientWidth) return; }
+      s.style.zoom = "";
+    };
+    fit();
+    const ro = new ResizeObserver(fit), late = [80, 600].map((t) => setTimeout(fit, t)), esc = (e: KeyboardEvent) => { if (e.key === "Escape" && !document.fullscreenElement) setFull(false); };
+    ro.observe(f); addEventListener("keydown", esc);
+    return () => { ro.disconnect(); late.forEach(clearTimeout); removeEventListener("keydown", esc); s.style.zoom = ""; };
+  }, [full, def, mode, round]);
 
   const restart = () => { setRound((r) => r + 1); stage.current?.focus({ preventScroll: true }); };
   // Taps left over from the run do not restart it: wait for a half second pause first.
@@ -102,7 +130,9 @@ export default function GamePlayer({ slug, name, category }: { slug: string; nam
           <button type="button" aria-label={mute ? "Turn sound on" : "Turn sound off"} onClick={() => { sound.on = mute; write("dlx-sound", mute ? "on" : "off"); setMute(!mute); }}>
             <Icon d={mute ? "M3 7h3l5-4v14l-5-4H3zM13 8l4 4M17 8l-4 4" : "M3 7h3l5-4v14l-5-4H3zM13.5 7q2.5 3 0 6M16 5q4 5 0 10"} /><span>Sound {mute ? "off" : "on"}</span>
           </button>
-          <button type="button" className="gx-fs" onClick={() => (full ? document.exitFullscreen() : frame.current?.requestFullscreen?.().catch(() => undefined))}>{full ? "Exit full screen" : "Full screen"}</button>
+          <button type="button" className="gx-fs" aria-label={full ? "Exit full screen" : "Full screen"} onClick={toggleFull}>
+            <Icon d={full ? "M8 3v5H3 M12 3v5h5 M8 17v-5H3 M12 17v-5h5 M4 4" : "M3 8V3h5 M12 3h5v5 M3 12v5h5 M17 12v5h-5 M4 4"} /><span>{full ? "Exit full screen" : "Full screen"}</span>
+          </button>
           <button type="button" className="gx-new" onClick={restart}>New<span> game</span></button>
         </div>
       </div>

@@ -1,4 +1,4 @@
-export type GameCategory = "Puzzle" | "Cards" | "Board" | "Word" | "Brain" | "Arcade";
+export type GameCategory = "Puzzle" | "Sports" | "Board" | "Word" | "Brain" | "Arcade";
 
 export interface GameMeta {
   slug: string;

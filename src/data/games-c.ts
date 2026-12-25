@@ -1,0 +1,303 @@
+import type { GameMeta } from "./games-types.ts";
+
+// Sports and arcade games with their own physics (packs/sports.ts, packs/arcade4.ts).
+export const gamesC: GameMeta[] = [
+  {
+    slug: "bowling",
+    name: "Bowling",
+    category: "Sports",
+    title: "Bowling Online Free: 10 Pin Game With Real Scoring",
+    description: "Play ten pin bowling free in your browser. Place the ball, pick the angle, curve it down the lane and chase strikes. Full 10 frame scoring or a quick 5.",
+    short: "Ten pins, a curving ball and real scoring",
+    tags: ["bowling", "bowling game", "bowling online", "10 pin bowling", "free bowling game"],
+    how: [
+      "Move the ball left or right and lock its position.",
+      "An arrow swings from side to side. Tap when it points where you want to roll.",
+      "You get two balls per frame to knock down ten pins.",
+      "All ten with the first ball is a strike, with two balls a spare. Both earn bonus points from the next balls.",
+      "A strike or spare in the last frame gives you extra balls.",
+    ],
+    controls: [
+      ["Move the mouse or drag", "Place the ball"],
+      ["Click, tap or Space", "Lock the position, then roll"],
+      ["Left and right arrows", "Place the ball, or curve it while it rolls"],
+    ],
+    tips: {
+      heading: "Miss the middle on purpose",
+      body: [
+        "A ball that hits the front pin dead center drives straight through and often leaves pins standing on both sides. Real bowlers aim for the pocket, the gap just left or right of the front pin. The same is true here: a hit a few centimeters beside the center gives by far the most strikes, because the pins fall sideways into each other.",
+        "For a spare, look at the small pin map on the right of the lane. Line the ball up with what is left and wait for the arrow to pass straight ahead. If two pins stand apart, hit the nearer one on its outer side so it slides across. A curve is best kept for small corrections, since a ball that drifts over the edge rolls down the gutter and counts nothing.",
+      ],
+    },
+    faq: [
+      ["How does bowling scoring work?", "Each pin is a point. A spare adds the pins of your next ball, a strike adds the pins of your next two balls. That is why a frame after a strike stays empty for a moment."],
+      ["What is the highest possible score?", "300 in ten frames, which takes twelve strikes in a row. The short game with five frames tops out at 150."],
+      ["Can I curve the ball?", "Yes. Hold the left or right arrow key while the ball rolls."],
+    ],
+  },
+  {
+    slug: "darts",
+    name: "Darts",
+    category: "Sports",
+    title: "Darts Online Free: Play 301 and 501 vs Computer",
+    description: "Throw darts free in your browser. Steady your hand, aim for the triple 20 and finish 301 or 501 before the computer does, or practice alone for fewest darts.",
+    short: "301 and 501 with a hand that will not stay still",
+    tags: ["darts", "darts online", "501 darts", "darts game free", "301 darts"],
+    how: [
+      "You start on 301 or 501 and every dart takes points off.",
+      "Hold to steady your hand and let go to throw. Each turn has three darts.",
+      "The thin outer ring counts double, the thin inner ring triple.",
+      "You must land on exactly 0. Going below is a bust and your score returns to where the turn began.",
+    ],
+    controls: [
+      ["Move the mouse or drag", "Aim"],
+      ["Hold, then let go", "Steady and throw"],
+      ["Arrow keys", "Aim with the keyboard"],
+      ["Hold Space, then let go", "Steady and throw with the keyboard"],
+    ],
+    tips: {
+      heading: "Wait for the gold ring to close",
+      body: [
+        "The sight swings widely until you hold. It calms down for about a second, and the gold ring around it shows how far along you are. Throw soon after the ring is full. If you hold much longer your arm tires and the sight starts to wander again.",
+        "Triple 20 scores most, but its neighbors are 1 and 5, so a dart that slips sideways is punished. If you keep missing it, aim at triple 19 at the lower left, where the neighbors 3 and 7 cost less. Near the end, do the sum before you throw: with 32 left the 16 double finishes in one dart, and if you hit the single 16 instead you still have another 16 to go.",
+      ],
+    },
+    faq: [
+      ["Do I have to finish on a double?", "No. This version uses straight out rules, so any dart that brings you to exactly 0 wins."],
+      ["What is the fewest darts for 501?", "Nine. Seven triple 20s and two more good darts will do it, though most people are happy with thirty."],
+      ["What does the best result mean?", "It is the smallest number of darts you needed to win, saved separately for each mode."],
+    ],
+  },
+  {
+    slug: "archery",
+    name: "Archery",
+    category: "Sports",
+    title: "Archery Game Online: Free Bow and Arrow Target Shooting",
+    description: "Draw the bow, read the wind and shoot ten arrows at targets from 18 to 70 meters. A free archery game for phone and computer, with a moving target mode.",
+    short: "Ten arrows, four distances and a shifting wind",
+    tags: ["archery", "archery game", "bow and arrow game", "archery online", "target shooting game"],
+    how: [
+      "You have ten arrows. The target moves back from 18 to 30, 50 and 70 meters.",
+      "Hold to draw the bow, let go to shoot.",
+      "The gold center scores 10 and each ring outward one less.",
+      "Wind pushes the arrow sideways. The flag shows where it blows and how hard.",
+    ],
+    controls: [
+      ["Move the mouse or drag", "Aim"],
+      ["Hold, then let go", "Draw and shoot"],
+      ["Arrow keys", "Aim with the keyboard"],
+      ["Hold Space, then let go", "Draw and shoot with the keyboard"],
+    ],
+    tips: {
+      heading: "Aim beside the gold, not at it",
+      body: [
+        "The arrow drifts with the wind, and the drift grows with distance. At 18 meters you can nearly ignore it. At 70 meters a wind of 3 m/s moves the arrow more than halfway from the center to the edge, so aim well into the wind: if the flag points right, hold the sight to the left.",
+        "Always draw fully. An arrow released early has no force and drops low. After the first arrow at a new distance, look at where it landed and correct by that much instead of guessing again. In the moving target mode, hold still at a point the target will pass and let go a little early, because the arrow needs time to get there.",
+      ],
+    },
+    faq: [
+      ["What is the best possible score?", "100, from ten arrows in the gold center. Anything above 90 is very good with this much wind."],
+      ["Does the arrow drop with distance?", "The sight is already set for each distance, so a fully drawn arrow flies to its height. Only a weak draw falls short."],
+      ["Is the wind the same for every arrow?", "No. It changes after each shot and tends to get stronger as the round goes on."],
+    ],
+  },
+  {
+    slug: "air-hockey",
+    name: "Air Hockey",
+    category: "Sports",
+    title: "Air Hockey Online Free: 1 or 2 Players, First to 7",
+    description: "Fast air hockey in your browser, free. Play the computer on three levels or share one screen with a friend. Mouse, touch or keyboard, first to seven goals.",
+    short: "First to seven, alone or two on one screen",
+    tags: ["air hockey", "air hockey online", "2 player air hockey", "table hockey", "two player games"],
+    how: [
+      "Move your mallet and knock the puck into the goal at the far end.",
+      "You can only move in your own half.",
+      "The puck bounces off the side walls.",
+      "The first player with seven goals wins.",
+    ],
+    controls: [
+      ["Mouse or finger", "Move your mallet"],
+      ["Arrow keys", "Move the red mallet"],
+      ["W, A, S and D", "Move the blue mallet with 2 players"],
+      ["P", "Pause"],
+    ],
+    tips: {
+      heading: "Guard first, then swing",
+      body: [
+        "Most goals come from a mallet that is too far forward. Keep yours a little in front of the goal and in line with the puck, and move out only when you can reach it safely. A still mallet stops a fast puck better than one that chases it.",
+        "Speed comes from your own movement at the moment of contact, so push through the puck instead of tapping it. Shots off the side wall are the hardest to defend, because the computer follows the puck and arrives a moment late. When the puck is slow in your half, take your time: move behind it, choose an angle, then strike.",
+      ],
+    },
+    faq: [
+      ["Can two people play on one phone?", "Yes. Choose 2 players in the Mode menu. Each half of the table follows its own finger."],
+      ["What happens if the puck stops where nobody can reach it?", "After a few seconds it is placed back near the middle."],
+      ["Which level should I start with?", "Easy leaves gaps you can aim at. Hard follows the puck closely, so you need wall shots to beat it."],
+    ],
+  },
+  {
+    slug: "pinball",
+    name: "Pinball",
+    category: "Arcade",
+    title: "Pinball Online Free: Classic Table, No Download",
+    description: "A classic pinball table in your browser: bumpers, slingshots and five lamps to light for a bonus. Three balls, quick flippers, free on phone and computer.",
+    short: "Three balls, three bumpers and five lamps",
+    tags: ["pinball", "pinball online", "free pinball", "classic pinball", "pinball game"],
+    how: [
+      "Hold the launch button and let go to shoot the ball onto the table.",
+      "Use the two flippers to keep the ball from falling between them.",
+      "Bumpers give 100 points, the slingshots above the flippers 20.",
+      "Hit all five letters of LUCKY for 2,500 points and a higher multiplier.",
+      "The game ends after three balls.",
+    ],
+    controls: [
+      ["Hold Space, then let go", "Launch the ball"],
+      ["Left arrow or A", "Left flipper"],
+      ["Right arrow or D", "Right flipper"],
+      ["Press the left or right half of the table", "Flippers on a phone"],
+    ],
+    tips: {
+      heading: "Do not flip both at once",
+      body: [
+        "New players press both flippers whenever the ball comes near. That opens a wide gap in the middle, right where the ball wants to go. Use only the flipper the ball is rolling toward and leave the other one down.",
+        "Timing decides the direction. Hit the ball when it is near the tip and it flies across to the opposite side. Hit it early, near the base, and it goes almost straight up. If the ball rolls slowly down to a raised flipper, hold the flipper up and let the ball come to rest, then drop it and aim at the letters you still need. The multiplier stays for the rest of the game, so finishing LUCKY early is worth more than chasing bumpers.",
+      ],
+    },
+    faq: [
+      ["How many balls do I get?", "Three. The dots at the lower left show how many are still waiting."],
+      ["How high does the multiplier go?", "Each completed LUCKY raises it by one, up to five times the points."],
+      ["Does the launch strength matter?", "Yes. A short hold sends the ball gently over the top, a full one makes it travel further around the arch before it drops."],
+    ],
+  },
+  {
+    slug: "gold-miner",
+    name: "Gold Miner",
+    category: "Arcade",
+    title: "Gold Miner Online Free: Classic Claw Digging Game",
+    description: "Swing the claw, drop it at the right moment and haul up gold, gems and mystery bags. Reach the goal before the time is up. Free in your browser, no download.",
+    short: "Time the claw, haul the gold, skip the rocks",
+    tags: ["gold miner", "gold miner online", "gold digger game", "claw game", "classic gold miner"],
+    how: [
+      "The claw swings by itself. Drop it when it points at something worth having.",
+      "Heavy things come up slowly, so size and weight matter.",
+      "Reach the goal at the top left within 45 seconds to go to the next day.",
+      "Blow up a bad catch with dynamite. You get one more stick each day.",
+    ],
+    controls: [
+      ["Click, tap, Space or Down", "Drop the claw"],
+      ["Up arrow or X", "Use dynamite on what you are hauling"],
+      ["Tap while hauling a rock", "Use dynamite on a phone"],
+      ["P", "Pause"],
+    ],
+    tips: {
+      heading: "Count seconds, not nuggets",
+      body: [
+        "The biggest nugget is worth 450 but takes several seconds to lift, and longer the deeper it lies. A middle sized one for 200 comes up twice as fast. Early in the day take the large pieces while there is time, and in the last ten seconds go only for small gold close to the surface.",
+        "Gems weigh next to nothing and pay 500, so a blue stone at the bottom is nearly always the best target on the map. Rocks are the real enemy: they are as heavy as gold and worth almost nothing. If you catch one deep down, use dynamite at once instead of watching the clock run. Bags are a gamble between 60 and 600.",
+      ],
+    },
+    faq: [
+      ["What do the mystery bags contain?", "60, 150, 300 or 600 points, chosen at random. They are light, so they rarely waste much time."],
+      ["Does money carry over to the next day?", "Yes. Your total stays and the goal grows, so a strong first day helps on the later ones."],
+      ["Does the day end when all the gold is gone?", "Yes. If only rocks are left, the day is settled at once."],
+    ],
+  },
+  {
+    slug: "marble-shooter",
+    name: "Marble Shooter",
+    category: "Arcade",
+    title: "Marble Shooter Online Free: Match 3 on a Rolling Track",
+    description: "Shoot marbles into a rolling chain and match three of a color before it reaches the hole. Chain reactions, endless levels and three speeds, free to play.",
+    short: "Match three before the chain reaches the hole",
+    tags: ["marble shooter", "marble game", "marble popper", "ball shooter game", "match 3 marbles"],
+    how: [
+      "A chain of marbles rolls along the spiral track toward the hole.",
+      "Shoot a marble into the chain. Three or more of the same color in a row pop.",
+      "When a gap has the same color on both ends, the chain pulls together and may pop again.",
+      "Clear the whole chain to reach the next level. If it gets to the hole, the game is over.",
+    ],
+    controls: [
+      ["Move the mouse", "Aim"],
+      ["Click or tap", "Shoot toward that point"],
+      ["Tap the launcher, or Down", "Swap the two marbles"],
+      ["Left and right arrows, Space", "Aim and shoot with the keyboard"],
+    ],
+    tips: {
+      heading: "Set up the second pop",
+      body: [
+        "A single match gives 10 points per marble. If the ends of the gap share a color, the front part rolls back, and when that makes three it pops for double. Look for a pair with the same color on each side of a group you can remove. Three such links in a row are worth more than ten plain matches.",
+        "Rolling back also buys time, because the head of the chain moves away from the hole. When the chain gets long, leave the tail alone and work on the marbles closest to the end. The small marble at the back of the launcher is the next one. Swap whenever it fits better, since swapping costs nothing.",
+      ],
+    },
+    faq: [
+      ["Do the levels end?", "No. Each level brings a longer and slightly faster chain, and new colors appear up to level 7."],
+      ["Which colors do I get to shoot?", "Only colors that are still in the chain, so no shot is useless near the end."],
+      ["Is it playable with color blindness?", "Each color also carries its own mark, such as a ring, a bar or a triangle."],
+    ],
+  },
+  {
+    slug: "hill-driver",
+    name: "Hill Driver",
+    category: "Arcade",
+    title: "Hill Driving Game Online: Free Physics Car on Bumpy Roads",
+    description: "Drive a small car over steep hills, collect coins and fuel, and land your jumps without tipping over. Free physics driving game with a low gravity moon mode.",
+    short: "Steep hills, little fuel and a wobbly car",
+    tags: ["hill driving game", "hill climb game", "car physics game", "driving game online", "uphill racing"],
+    how: [
+      "Hold gas to drive and brake to slow down or reverse.",
+      "Collect red fuel cans before the tank is empty.",
+      "In the air, gas tips the car back and brake tips it forward.",
+      "The run ends when the driver's head touches the ground or the fuel is gone.",
+    ],
+    controls: [
+      ["Right arrow or D", "Gas"],
+      ["Left arrow or A", "Brake and reverse"],
+      ["Press the right or left half of the screen", "Gas or brake on a phone"],
+      ["P", "Pause"],
+    ],
+    tips: {
+      heading: "Let go before the top",
+      body: [
+        "Full gas over the top of a hill throws the nose up and the car lands on its back. Release the gas shortly before the crest, roll over it, and use the brake for a moment if the front lifts too much. Try to land with both wheels at the same angle as the slope.",
+        "Gas uses almost three times as much fuel as rolling. On every downhill stretch let the car run by itself and save the tank for the climbs. The distance between fuel cans grows, so after the first kilometer careful driving matters more than speed. A full flip in the air gives 25 points, but only try it when you are high enough to finish the turn.",
+      ],
+    },
+    faq: [
+      ["How is the score counted?", "One point per meter, one per coin and 25 for each full flip."],
+      ["What is different on the moon?", "Gravity is less than half as strong. Jumps last much longer, so you have more time to turn and more time to get it wrong."],
+      ["Is the road always the same?", "No. The hills are made fresh for each run and get steeper the further you drive."],
+    ],
+  },
+  {
+    slug: "one-line-drawing",
+    name: "One Line Drawing",
+    category: "Puzzle",
+    title: "One Line Drawing Puzzle: Draw It Without Lifting",
+    description: "Draw the whole figure in one stroke without going over a line twice. A free one line puzzle with fresh figures in three sizes, for phone and computer.",
+    short: "Trace every line once without lifting",
+    tags: ["one line drawing", "one line puzzle", "one stroke game", "draw without lifting", "connect the lines"],
+    how: [
+      "Choose a dot to start from.",
+      "Drag along the lines, or tap the next dot, to draw.",
+      "Every line must be drawn exactly once. You may pass a dot as often as you like.",
+      "Go back over your last line to take it away, or use Undo.",
+    ],
+    controls: [
+      ["Drag", "Draw along the lines"],
+      ["Tap or click a dot", "Draw to that dot"],
+      ["Arrow keys and Enter", "Choose a dot and draw with the keyboard"],
+      ["Where to start", "Mark a dot that works"],
+    ],
+    tips: {
+      heading: "Count the lines at each dot",
+      body: [
+        "Leonhard Euler solved this puzzle in 1736 with the bridges of Koenigsberg. Every time you pass a dot you use two of its lines, one in and one out. So a dot with an odd number of lines can only be the start or the end. Find the two odd dots, begin at one and you will finish at the other. If all dots are even, you can start anywhere and end where you began.",
+        "Starting right is half of it. On the way, avoid lines that are the only link to a part you have not finished, because you cannot come back over them. Finish the side loops first and leave the connecting line for last. If you get stuck, undo to the last dot with a choice instead of starting over.",
+      ],
+    },
+    faq: [
+      ["Can every figure be solved?", "Yes. Each one is made by drawing a single unbroken line, so at least one solution always exists."],
+      ["Do I have to end where I started?", "Only if every dot has an even number of lines. Otherwise you end at the second odd dot."],
+      ["May the lines cross?", "Yes. Lines that cross between dots do not touch each other. You can only turn at a dot."],
+    ],
+  },
+];

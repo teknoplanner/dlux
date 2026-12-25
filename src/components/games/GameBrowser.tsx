@@ -35,7 +35,7 @@ export default function GameBrowser({ games, categories, featured }: { games: Ga
   return (
     <>
       <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search: chess, word, cards" aria-label="Search games" className={`${fieldClass} sm:max-w-md`} />
+        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search: chess, word, bowling" aria-label="Search games" className={`${fieldClass} sm:max-w-md`} />
         <button type="button" onClick={() => router.push(`/en/games/${games[Math.floor(Math.random() * games.length)].slug}/`)} className="min-h-[44px] shrink-0 rounded-lg bg-slate-900 px-5 text-sm font-bold text-white hover:bg-slate-700">
           Pick one for me
         </button>
