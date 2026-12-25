@@ -45,7 +45,7 @@ export const apps: AppItem[] = [
     "name": "PDF Editor Offline - Sign PDF",
     "packageId": "com.pdflocal.editor.offline",
     "tagline": "Edit, sign, merge, split & compress PDF 100% offline. No login, no upload.",
-    "description": "Offline PDF Editor & Sign is your all-in-one toolkit to process, edit, and manage PDF documents 100% offline, lightning-fast, and securely on your device without requiring an internet connection.\n\nAll document processing runs strictly inside your phone’s local memory (On-Device RAM Sandbox). Your private documents, business agreements, forms, and handwritten signatures are never uploaded to any cloud server.\n\nKey Features of Offline PDF Editor & Sign:\n🖋️ Digital Signature (E-Sign) Draw your signature or initials directly with your finger and place them onto any PDF page with precision scaling and positioning.\n\n📝 PDF Editor & Annotation Add custom text notes, choose font families (Sans, Serif, Monospace), adjust font sizes and colors, and redact confidential sections.\n\n📑 Merge & Split Documents Combine multiple PDF files into one neatly organized document, or extract and split specific page ranges in seconds.\n\n🗜️ Compress PDF & Images Reduce the file size of PDF documents or photos while preserving optimal visual clarity for easy sharing via email or messaging apps.\n\n🖼️ Convert PDF & Photos\n\nConvert PDF pages into high-resolution images (exported as a ZIP archive).\nTurn gallery photos and scans into a multi-page PDF document.\n🔒 Protect & Lock PDF Encrypt your sensitive PDF files with password protection and strip unnecessary metadata.\n\n💧 Watermark & Document Stamp Overlay copyright stamps, text watermarks, or confidentiality labels across all document pages.\n\n📄 Resume Builder & LaTeX Equations Build ATS-friendly professional resumes ready for export, or render mathematical LaTeX formulas into crisp vector graphics.\n\nWhy Choose Offline PDF Editor & Sign?\n✅ 100% Offline  -  PDF tools work without internet. Ads and purchases use a connection.\n✅ Guaranteed Privacy  -  Your documents are processed on your device and are never uploaded to us.\n✅ Fast & Lightweight  -  No account registration, logins, or paid subscriptions needed.\n✅ Dark Mode & Multi-Language  -  Native support for Dark Theme and bilingual interface (English & Indonesian).",
+    "description": "Offline PDF Editor & Sign is your all-in-one toolkit to process, edit, and manage PDF documents 100% offline, lightning-fast, and securely on your device without requiring an internet connection.\n\nAll document processing runs strictly inside your phone’s local memory (On-Device RAM Sandbox). Your private documents, business agreements, forms, and handwritten signatures are never uploaded to any cloud server.\n\nKey Features of Offline PDF Editor & Sign:\n🖋️ Digital Signature (E-Sign) Draw your signature or initials directly with your finger and place them onto any PDF page with precision scaling and positioning.\n\n📝 PDF Editor & Annotation Add custom text notes, choose font families (Sans, Serif, Monospace), adjust font sizes and colors, and redact confidential sections.\n\n📑 Merge & Split Documents Combine multiple PDF files into one neatly organized document, or extract and split specific page ranges in seconds.\n\n🗜️ Compress PDF & Images Reduce the file size of PDF documents or photos while preserving optimal visual clarity for easy sharing via email or messaging apps.\n\n🖼️ Convert PDF & Photos\n\nConvert PDF pages into high-resolution images (exported as a ZIP archive).\nTurn gallery photos and scans into a multi-page PDF document.\n🔒 Protect & Lock PDF Encrypt your sensitive PDF files with password protection and strip unnecessary metadata.\n\n💧 Watermark & Document Stamp Overlay copyright stamps, text watermarks, or confidentiality labels across all document pages.\n\n📄 Resume Builder & LaTeX Equations Build ATS-friendly professional resumes ready for export, or render mathematical LaTeX formulas into crisp vector graphics.\n\nWhy Choose Offline PDF Editor & Sign?\n✅ 100% Offline  -  Zero internet or mobile data required.\n✅ Guaranteed Privacy  -  Zero telemetry and no data collection; your documents stay strictly on your device.\n✅ Fast & Lightweight  -  No account registration, logins, or paid subscriptions needed.\n✅ Dark Mode & Multi-Language  -  Native support for Dark Theme and bilingual interface (English & Indonesian).",
     "category": "tool",
     "tags": [
       "PDF",
@@ -386,5 +386,41 @@ export const apps: AppItem[] = [
     "hasAds": true,
     "playUrl": "https://play.google.com/store/apps/details?id=com.tapknight.idleherorpg",
     "color": "#8b5cf6"
+  },
+  {
+    "slug": "kos-warisan-simulator",
+    "name": "KOS Warisan Simulator",
+    "packageId": "com.koswarisan.simulator",
+    "tagline": "3D boarding house tycoon & life sim! Manage rooms, fish, farm, ride & trade.",
+    "description": "Welcome to KOS Warisan Simulator  -  a 3D Indonesian boarding house tycoon and life simulator!\n\nYou inherited your grandfather's boarding house along with a mortgage to pay off. Prove yourself as a successful landlord: manage rooms, care for tenants, renovate interiors, and grow your business from scratch!\n\nKEY FEATURES:\n• 3D Boarding House Management: Repair rooms, customize interiors, build facilities, and manage tenants right from your in-game smartphone.\n• Living Neighborhood & Story: Meet quirky tenants and friendly neighbors, handle daily events, and make meaningful choices.\n• Rich Side Activities: Go fishing at the pond, catch eels in the rice fields, grow bananas & vegetables, deliver passengers and food on your motorbike, shop at the local market, and teach at school.\n• In-Game Stock Trading & Finance: Invest your profits in the stock market and manage your ledger to clear the bank mortgage on time.\n• Day - Night Cycle & Indonesian Atmosphere: Explore a vibrant 3D neighborhood filled with authentic local charm.\n\nReady to build the ultimate boarding house empire? Download KOS Warisan Simulator today and start your landlord journey!",
+    "category": "game",
+    "tags": [
+      "KOS",
+      "Warisan",
+      "Simulator",
+      "Arcade",
+      "Offline"
+    ],
+    "features": [
+      "Lightning-fast and user-friendly experience designed for Android devices",
+      "100% on-device private processing with zero personal data tracking",
+      "Seamless offline accessibility without requiring persistent internet connection",
+      "Regular updates with continuous performance enhancements"
+    ],
+    "icon": "/images/apps/kos-warisan-simulator/icon.webp",
+    "screenshots": [
+      "/images/apps/kos-warisan-simulator/screenshot-1.webp",
+      "/images/apps/kos-warisan-simulator/screenshot-2.webp",
+      "/images/apps/kos-warisan-simulator/screenshot-3.webp",
+      "/images/apps/kos-warisan-simulator/screenshot-4.webp",
+      "/images/apps/kos-warisan-simulator/screenshot-5.webp"
+    ],
+    "rating": null,
+    "reviewsCount": null,
+    "downloads": "10+",
+    "contentRating": "Everyone",
+    "hasAds": false,
+    "playUrl": "https://play.google.com/store/apps/details?id=com.koswarisan.simulator",
+    "color": "#06b6d4"
   }
 ];

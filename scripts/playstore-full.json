@@ -47,6 +47,59 @@
     "playUrl": "https://play.google.com/store/apps/details?id=com.monsteradventuremath"
   },
   {
+    "packageId": "com.koswarisan.simulator",
+    "name": "KOS Warisan Simulator",
+    "tagline": "3D boarding house tycoon & life sim! Manage rooms, fish, farm, ride & trade.",
+    "description": "Welcome to KOS Warisan Simulator  -  a 3D Indonesian boarding house tycoon and life simulator!\n\nYou inherited your grandfather's boarding house along with a mortgage to pay off. Prove yourself as a successful landlord: manage rooms, care for tenants, renovate interiors, and grow your business from scratch!\n\nKEY FEATURES:\n• 3D Boarding House Management: Repair rooms, customize interiors, build facilities, and manage tenants right from your in-game smartphone.\n• Living Neighborhood & Story: Meet quirky tenants and friendly neighbors, handle daily events, and make meaningful choices.\n• Rich Side Activities: Go fishing at the pond, catch eels in the rice fields, grow bananas & vegetables, deliver passengers and food on your motorbike, shop at the local market, and teach at school.\n• In-Game Stock Trading & Finance: Invest your profits in the stock market and manage your ledger to clear the bank mortgage on time.\n• Day - Night Cycle & Indonesian Atmosphere: Explore a vibrant 3D neighborhood filled with authentic local charm.\n\nReady to build the ultimate boarding house empire? Download KOS Warisan Simulator today and start your landlord journey!",
+    "downloads": "10+",
+    "contentRating": "Everyone",
+    "rating": null,
+    "reviewsCount": null,
+    "genre": [
+      "Simulation",
+      [
+        null,
+        null,
+        null,
+        null,
+        [
+          null,
+          null,
+          "/store/apps/category/GAME_SIMULATION"
+        ]
+      ],
+      "GAME_SIMULATION"
+    ],
+    "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYrfhCg-AnTSeG4o62f2cKrv-445tKpaZhUAfKKRQ3pUbSnvR31IJBdUqFJVvc293pnIHUhVN9x7KkK5QaaTDAyjZ4GQu4x",
+    "screenshotUrls": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY4955MY3n0_iQOvn1Kgr2cHcoUDZVZpICYougDRkZ3QmNNQ61XWNXY6ActMwqUz33MZZym2T_mPeYlReH_JFrX9s_IAOw",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaGuZjNebORWYODdqDHdCX3cpjej8XLbVThSkXYkgZcLHLyFDmuRZY5yKg9EFop4asfFXNCRznG0WSbIRAxMAduFZkjxA",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZ7ylYfJdhhEtoXzH6leDhkKkMAyOaq7iKEzcZxAfgMdxI9bGFsSbh_i50X8bbZnM75NLygbaQD4_NXzvnU49AkHuUWYpo",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZ2ElUvlP0MeBOODl-qvTviNjFqpVcpxBqQvemtejyf7h60omG4uguZ82Pi3Nua2-fZSUT1pNPZZ-WBQuDzqit7tTedBgM",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYbG0aEJbfyO4QkFVNQqyKz7gJSlJ23h4-PYEDIzrArytEOwg6OdPChexj4WrWxlI4qKAZ4Q90OkisCWN4lYuvDIj9H0LU",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbswAqFJZ02YbWx01gtsnd7fcN0UZ9x-3KNEgwYwYNj_IUoB9m_xVp9CIN_QSEBggFB5zXUWsj5602QbIlsC293Mq8kVM8",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaC_UtArz53vj7VgWty6ZVv8_8vrAURR4hp4fqWLCTG1aKmhgXkKbrA1BiH2BOb2PY33faVZinTOSH1xauTO2rMAtMKuE4",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaTedNqc2X5RwT8_l-VYQghG1QYlUGBQdccli-JsVGkj67zNc4uOiZAAcWn06QSjV4k3MnJVhRSKxaeffsQQ7YqvvaX-Exj",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZXIxfGp4VDcPClH-1tCquac_x43AQiGAm3hG9-jVgTABdoTMNG_oV4h6zBUI7FeASuwZgHbSo8c_vUA9CvMvkweKNgEYn6",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYwW0sJNziWMRoxbh6hQwIM9F8mpz7BaCYfZ3f_dsTPlb-J5ZZluAxCUmLfB9y9rTec22lhp95WWXwsjYQaYtzIEusFD6w",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZxJwjMV20c2GYSOq4z66ZliWXStgR0JUP8_0jpRwM78x9lmShzdjQ8b7dCdzebWMmC47zTYKP3lybM8oQZrwVYpdWHFg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphaua4Ef_eVtnSatr-E5yzC7QdbVv82QNYQXdrYhGKBbuO04N1ocsvnAF4GnUo36KL_Rq2X_OmlHc4_85weaopnY5Z98UlQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZWa0InZotiRTlxQ04pon05LjQcuR4E4-A04XYxdS5kG7eRizMMzm2m0PyOH6xM-3cCiuMd7yiIucYyHcK-Vv3CIQ2ByKQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZXJQrGEy0Jjqwb32lGQ1iqvKGvVqCT9JTYzZdkGaBTmnMMKKG0BUtftsZjhn5k8dpza-C4tmzK-PdylputFgUAql9i5do",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZdk4MkK-imGUFV2gs2pzlQBxknLr9aBSk_Or9kswvaPYdTAg07y4nDBrOWZZ-5wNQGZWy6zm5M4hZWNcDCNqGneTk5uQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphY_8KHcXaXqV1Yy5d_uh7mL4O7TiGtq_43QX0rfO0I-rorgGz-rMF5TJN48QXt07gIo9b-O4a-HwqniY0gBkUen8RvBvvro",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbluSHndt51TJmZjj5FI_Uw0PP--QoEdOp4xgdO7vj32jBWDHIybTD2_gHxYkq1SgqlOhqUCawlMz7SfndstdOuroF24AQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecpha63I3ybdfh8xQtgUD_hwxMoTywSXCKhV90aydzf7weaSxFa5E8a4poF5Ywc251o0muC24F4Ie5eAjwe_sb1xGhQmuWbw",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbqtZAzbSk22fV6K7qbHOC8QSomcn9t-B8urq_8JrOO_bpsumwEZGjKCdxy7cz2eAiB64EMaxbC3rGH3qJhAVh7W5wufCs",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYoXPrp_CqlXcNlCyO-GK4HEjF2MRQ7_tSufHE2nE82mURPUcMJ2oZe4tBhxLqrnwe2Z1XbxrAKNnWUNFdbmCHiOw77uE8",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZmXTT06-sJEBjjXa27iquCs66CdudLRfu9LdJYg8_ox686lFaG665xOKDyZyHBUrdy5xWRAbdIvtoEwPNc4VSaCbzfbg",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZk5WzbydyTXgtZ0Rf1JRL6FSbLqJRNtiQybJFPq_x4mvcdSe-9l_UrMIy4jRoBX36puY-37AuC7ys03X07Il7ujk0rhQ",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZE04BYkv6-skmcIiy1iYV4x6_vu2-wrVvSOKv7SrkMYwVI9P4H28UYJZzfEdFGseblTFzs4_qe-zO3zSqahTZviFdNm_I",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZYV8u2-qNIHyvYpWPvwEsTe7nDm5ox5dduZgiVMgkafcg4_wlJqLzB0E8qh60E0RoB28M7R9TXgUFLaQ873aia_HEPyxY"
+    ],
+    "playUrl": "https://play.google.com/store/apps/details?id=com.koswarisan.simulator"
+  },
+  {
     "packageId": "com.tapknight.idleherorpg",
     "name": "Tap Knight: Idle Action RPG",
     "tagline": "2.5D Idle Action RPG! Explore overworld maps, dodge boss ultimates & forge gear",
