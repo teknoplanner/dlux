@@ -36,6 +36,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4 # the ping script and sitemap come from the repo
       - id: deployment
         uses: actions/deploy-pages@v4
       - name: Ping Search Engines (IndexNow)
