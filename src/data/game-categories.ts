@@ -1,0 +1,36 @@
+import type { GameCategory } from "./games-types";
+
+type Info = { path: string; name: GameCategory; h1: string; title: string; description: string; intro: string[] };
+
+export const categoryInfo: Info[] = [
+  { path: "puzzle", name: "Puzzle", h1: "Free puzzle games",
+    title: "Free Puzzle Games Online: Sudoku, 2048, Minesweeper",
+    description: "Play free puzzle games in your browser: sudoku, 2048, minesweeper, nonograms, water sort, jigsaws and more. Pick a size or level and start right away.",
+    intro: ["Number grids, sliding blocks, pipes, mazes and logic puzzles. Most come in several sizes or levels, and the grids are made fresh each time you press New game, so you will not run out.",
+      "New to logic puzzles? Start with an easy sudoku or a 6x6 queens board. If you have two minutes, try lights out or a small maze."] },
+  { path: "cards", name: "Cards", h1: "Free card games and solitaire",
+    title: "Free Card Games Online: Solitaire, FreeCell, Spider",
+    description: "Play Klondike, Spider, FreeCell, Pyramid and TriPeaks solitaire, blackjack, crazy eights and mahjong solitaire free in your browser. No download.",
+    intro: ["Six kinds of solitaire, plus blackjack and crazy eights against the computer. Cards can be dragged or simply tapped, which is easier on a phone.",
+      "Klondike is the solitaire most people know. FreeCell shows every card from the start, so it rewards planning. TriPeaks and Pyramid are the quick ones."] },
+  { path: "board", name: "Board", h1: "Free board games",
+    title: "Free Board Games Online: Chess, Checkers, Ludo",
+    description: "Play chess, checkers, backgammon, reversi, ludo, mancala, dominoes and more against the computer, or share one screen with a friend. Free, no sign-up.",
+    intro: ["Classic board and dice games you can play alone against the computer. Many also let two people share one phone or laptop: look for the 2 players option in the Mode menu.",
+      "The computer runs on your own device, so games start at once and nobody is waiting for your move."] },
+  { path: "word", name: "Word", h1: "Free word games",
+    title: "Free Word Games Online: Word Search, Crossword, Hangman",
+    description: "Play free word games in English: guess the word, word search, mini crossword, hangman, word ladders, cryptograms and letter puzzles. Works on phones.",
+    intro: ["Guess, spell, search and decode in English. Every game works with a real keyboard or by tapping letters on the screen.",
+      "Learning English? Hangman and word search use everyday words sorted by topic, which makes them a gentle place to begin."] },
+  { path: "brain", name: "Brain", h1: "Free memory, maths and reaction games",
+    title: "Free Brain Games Online: Memory, Maths, Reaction Test",
+    description: "Test your reaction time, memory, mental maths and aim with short free games. Each round takes a minute or two and your best result stays on your device.",
+    intro: ["Short tests with a clear number at the end: milliseconds, digits remembered, sums solved. They are fun to repeat and easy to compare with a friend.",
+      "Results depend on your device too. A mouse usually beats a touchpad in the aim trainer, and a wireless keyboard can add a few milliseconds to a reaction test."] },
+  { path: "arcade", name: "Arcade", h1: "Free arcade games",
+    title: "Free Arcade Games Online: Snake, Pool, Tower Defense",
+    description: "Play free arcade games in your browser: snake, bubble shooter, brick breaker, eight ball pool, tower defense, mini golf and more. Keyboard or touch.",
+    intro: ["Fast games with simple controls. They start slowly and speed up, so the first try is never wasted.",
+      "Press P to pause any game that moves. On a phone, swipe, drag or use the buttons that appear under the game."] },
+];

@@ -52,6 +52,7 @@ export const Footer: React.FC = () => {
             <li><Link href="/blog/" className={link}>Blog (ID)</Link></li>
             <li><Link href="/en/blog/" className={link}>Blog (EN)</Link></li>
             <li><Link href="/gear/" className={link}>Gear</Link></li>
+            <li><Link href="/en/games/" className={link}>Free games</Link></li>
             <li><Link href="/en/tools/" className={link}>Free tools</Link></li>
             <li><Link href="/video/" className={link}>Video Shorts</Link></li>
             <li><Link href="/world/" className={link}>World 3D</Link></li>

@@ -1,0 +1,29 @@
+.gx-a3-icon { width: 44px; height: 44px; flex: none; display: block; }
+.gx-a3-shop { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: 100%; max-width: 640px; }
+.gx-btn.gx-a3-pick, .gx-btn.gx-a3-item { display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 6px 10px; text-align: left; justify-content: flex-start; }
+.gx-a3-pick span, .gx-a3-item span { display: flex; flex-direction: column; min-width: 0; flex: 1; line-height: 1.25; }
+.gx-a3-pick small, .gx-a3-item small, .gx-a3-boost small { font-size: 0.78rem; font-weight: 500; }
+.gx-btn.gx-a3-on { outline: 3px solid #f0b433; outline-offset: 0; }
+.gx-btn.gx-a3-off { opacity: 0.62; cursor: not-allowed; }
+.gx-a3-off .gx-a3-icon { filter: saturate(0.35); }
+.gx-a3-info { min-height: 1.5em; margin: 0; text-align: center; font-size: 0.92rem; }
+.gx-a3-td { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 100%; } .gx-a3-panel { display: grid; gap: 10px; justify-items: center; width: 100%; }
+@media (min-width: 900px) { .gx-a3-td { flex-direction: row; justify-content: center; align-items: flex-start; } .gx-a3-panel { width: 184px; flex: none; } .gx-a3-panel .gx-a3-shop { grid-template-columns: 1fr; } .gx-a3-panel .gx-row { display: grid; grid-template-columns: 1fr 1fr; justify-content: stretch; width: 100%; } .gx-a3-panel .gx-row .gx-btn { padding: 0 4px; font-size: 14px; } .gx-a3-panel .gx-row .gx-btn:nth-child(-n + 2) { grid-column: 1 / -1; } .gx-a3-panel .gx-a3-info { min-height: 4.5em; } }
+.gx-a3-bakery { display: grid; grid-template-columns: minmax(0, 17fr) minmax(0, 24fr); gap: 6px 18px; width: 100%; max-width: 900px; align-items: start; }
+.gx-a3-left, .gx-a3-right { min-width: 0; }
+.gx-a3-right h3 { margin: 0 0 6px; font-size: 1rem; font-weight: 700; }
+.gx-a3-list, .gx-a3-boosts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.gx-a3-list { margin-bottom: 12px; }
+.gx-a3-item em { font-style: normal; font-weight: 700; font-size: 1.2rem; text-align: right; font-variant-numeric: tabular-nums; }
+.gx-a3-boosts .gx-a3-info { grid-column: 1 / -1; }
+.gx-btn.gx-a3-boost { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 2px; padding: 8px 10px; text-align: left; line-height: 1.25; }
+.gx-btn.gx-a3-boost[hidden] { display: none; }
+.gx-a3-foot { margin-top: 10px; text-align: center; } .gx-a3-foot p { margin: 0 0 8px; }
+@media (max-width: 640px) {
+  .gx-a3-td { gap: 6px; } .gx-a3-panel { gap: 6px; } .gx-a3-shop { gap: 5px; }
+  .gx-btn.gx-a3-pick { flex-direction: column; gap: 0; padding: 2px 2px 5px; text-align: center; font-size: 14px; } .gx-a3-pick .gx-a3-icon { width: 36px; height: 36px; }
+  .gx-a3-panel .gx-row { flex-wrap: nowrap; width: 100%; gap: 5px; } .gx-a3-panel .gx-row .gx-btn { flex: 1 1 auto; padding: 0 6px; font-size: 13.5px; white-space: nowrap; }
+  .gx-a3-bakery { grid-template-columns: minmax(0, 1fr); } .gx-a3-left { display: contents; } .gx-a3-right { order: 1; } .gx-a3-foot { order: 2; }
+  .gx-a3-list + h3 { margin-top: 4px; } .gx-a3-right h3:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .gx-btn.gx-a3-item { padding: 3px 6px; gap: 5px; font-size: 13.5px; } .gx-a3-item .gx-a3-icon { width: 30px; height: 30px; } .gx-a3-item small { font-size: 12px; } .gx-a3-item em { font-size: 1.05rem; } .gx-a3-item span { line-height: 1.2; }
+}

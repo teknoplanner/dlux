@@ -52,13 +52,14 @@ try {
   const urls = [];
 
   // Helper function to create URL XML entry
-  function addUrl(loc, lastmod, changefreq, priority, alts = []) {
+  function addUrl(loc, lastmod, changefreq, priority, alts = [], image) {
     let xml = `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>`;
     if (alts && alts.length > 0) {
       for (const alt of alts) {
         xml += `\n    <xhtml:link rel="alternate" hreflang="${alt.lang}" href="${alt.href}" />`;
       }
     }
+    if (image) xml += `\n    <image:image><image:loc>${image}</image:loc></image:image>`;
     xml += `\n  </url>`;
     urls.push(xml);
   }
@@ -90,6 +91,9 @@ try {
   addUrl(`${baseUrl}/en/tools/`, nowIso, "weekly", "0.9");
   addUrl(`${baseUrl}/en/tools/math-worksheet-generator/`, nowIso, "monthly", "0.8");
   for (const t of loadTs("src/data/tools.ts").tools || []) addUrl(`${baseUrl}/en/tools/${t.slug}/`, nowIso, "monthly", "0.8");
+  addUrl(`${baseUrl}/en/games/`, nowIso, "weekly", "0.9");
+  for (const g of loadTs("src/data/games.ts").games || []) addUrl(`${baseUrl}/en/games/${g.slug}/`, nowIso, "monthly", "0.8", [], `${baseUrl}/games/thumbs/${g.slug}.webp`);
+  for (const c of loadTs("src/data/game-categories.ts").categoryInfo || []) addUrl(`${baseUrl}/en/games/category/${c.path}/`, nowIso, "weekly", "0.8");
   addUrl(`${baseUrl}/video/`, nowIso, "daily", "0.8");
   addUrl(`${baseUrl}/world/`, nowIso, "monthly", "0.6");
   addUrl(`${baseUrl}/privacy/`, nowIso, "monthly", "0.7");
@@ -136,7 +140,8 @@ try {
 
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls.join("\n")}
 </urlset>
 `;
