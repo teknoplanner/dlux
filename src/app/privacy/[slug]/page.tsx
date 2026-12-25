@@ -12,6 +12,8 @@ import { MonsterMathPrivacyContent } from "@/components/privacy/MonsterMathPriva
 import { OfflinePdfPrivacyContent } from "@/components/privacy/OfflinePdfPrivacyContent";
 import { StickmanPenaltyPrivacyContent } from "@/components/privacy/StickmanPenaltyPrivacyContent";
 import { SoundFXPrivacyContent } from "@/components/privacy/SoundFXPrivacyContent";
+import { GuardianOrbitPrivacyContent } from "@/components/privacy/GuardianOrbitPrivacyContent";
+import { TapKnightPrivacyContent } from "@/components/privacy/TapKnightPrivacyContent";
 import { DefaultAppPrivacyContent } from "@/components/privacy/DefaultAppPrivacyContent";
 
 interface PageProps {
@@ -63,6 +65,10 @@ export default function AppPrivacyPage({ params }: PageProps) {
         return <OfflinePdfPrivacyContent app={app} />;
       case "stickman-penalty-rush":
         return <StickmanPenaltyPrivacyContent app={app} />;
+      case "guardian-orbit":
+        return <GuardianOrbitPrivacyContent app={app} />;
+      case "tap-knight":
+        return <TapKnightPrivacyContent app={app} />;
       case "soundfx-studio":
       case "soundfx-studio-voice-effects":
         return <SoundFXPrivacyContent app={app} />;

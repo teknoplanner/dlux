@@ -1,12 +1,5 @@
 import React from "react";
-import {
-  ShieldCheck,
-  Mail,
-  ExternalLink,
-  Radio,
-  FileCode,
-  Users,
-} from "lucide-react";
+import { ShieldCheck, Mail } from "lucide-react";
 import { AppItem, developer } from "@/data/apps";
 
 interface MiloCatPrivacyContentProps {
@@ -26,7 +19,7 @@ export const MiloCatPrivacyContent: React.FC<MiloCatPrivacyContentProps> = ({ ap
           Privacy Policy for Milo Cat Adventure
         </h1>
         <p className="text-xs text-slate-500 mt-2">
-          Effective Date: July 23, 2026 • Application: {app.name} ({app.packageId})
+          Effective Date: December 25, 2026 • Application: {app.name} ({app.packageId})
         </p>
         <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
           <strong>{developer.name}</strong> (&quot;Developer&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) built the <strong>Milo Cat Adventure</strong> app as a Free app. This SERVICE is provided by {developer.name} at no cost and is intended for use as is.
@@ -37,111 +30,82 @@ export const MiloCatPrivacyContent: React.FC<MiloCatPrivacyContentProps> = ({ ap
       </div>
 
       {/* Section 1 */}
-      <section className="space-y-4">
+      <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">1</span>
           Information Collection and Use
         </h2>
         <p className="text-slate-700">
-          For a better experience while using our Service, we may require you to provide us with certain personally identifiable information. The information that we request will be retained on your device and is not collected by us in any way.
+          The app has no account or sign-in and does not ask for your name, email address, or phone number. We do not run servers that collect your data. Game progress and settings are stored on your device.
         </p>
         <p className="text-slate-700">
-          The app does use third-party services that may collect information used to identify you.
+          The third-party services in Sections 2 and 3 do collect data through the app.
         </p>
-
-        <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-          <p className="text-xs font-bold text-slate-900">
-            Link to the privacy policy of third-party service providers used by the app:
-          </p>
-          <div className="flex flex-wrap gap-4 pt-1">
-            <a
-              href="https://policies.google.com/privacy"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-700 hover:underline font-semibold text-xs inline-flex items-center gap-1.5"
-            >
-              <span>Google Play Services</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
-            <a
-              href="https://support.google.com/admob/answer/6128543?hl=en"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-700 hover:underline font-semibold text-xs inline-flex items-center gap-1.5"
-            >
-              <span>AdMob</span>
-              <ExternalLink className="w-3.5 h-3.5" />
-            </a>
-          </div>
-        </div>
       </section>
 
       {/* Section 2 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">2</span>
-          Advertising (AdMob)
+          Advertising
         </h2>
-        <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-          <div className="flex items-center gap-2 text-slate-900 font-bold text-sm">
-            <Radio className="w-4 h-4 text-emerald-600" />
-            <span>AdMob Advertising Integration</span>
-          </div>
-          <p className="text-xs text-slate-700 leading-relaxed">
-            We use Google AdMob to display advertisements within the game. AdMob may use and collect anonymous data about your interests to customize content and advertising in this application and other sites and applications. Location data and device identifiers (such as the Android Advertising ID) may be used to serve personalized or non-personalized ads.
-          </p>
-          <div className="pt-2">
-            <a
-              href="https://policies.google.com/technologies/partner-sites"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-700 hover:underline font-semibold text-xs inline-flex items-center gap-1"
-            >
-              <span>Learn how Google uses data when you use partner sites or apps</span>
-              <ExternalLink className="w-3 h-3" />
-            </a>
-          </div>
-        </div>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Ads:</strong> The app shows ads through Google AdMob, with Unity Ads as a mediation partner. To show, limit, and measure ads and to prevent fraud, these partners may collect and share your advertising ID and other device identifiers, IP address (which can indicate approximate location), device and app information, and how you interact with ads. Ads may be personalized, depending on your choices and location.</li>
+          <li><strong>Consent:</strong> Where Google requires it, such as in the European Economic Area, the United Kingdom, and Switzerland, the app uses Google&apos;s consent tool at startup to ask for your advertising choice.</li>
+        </ul>
       </section>
 
       {/* Section 3 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">3</span>
-          Log Data
+          Analytics
         </h2>
-        <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-          <div className="flex items-center gap-2 text-slate-900 font-bold text-sm">
-            <FileCode className="w-4 h-4 text-emerald-600" />
-            <span>Diagnostics &amp; Error Reporting</span>
-          </div>
-          <p className="text-xs text-slate-700 leading-relaxed">
-            We want to inform you that whenever you use our Service, in a case of an error in the app, we collect data and information (through third-party products) on your phone called Log Data.
-          </p>
-          <p className="text-xs text-slate-700 leading-relaxed">
-            This Log Data may include information such as your device Internet Protocol (&quot;IP&quot;) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
-          </p>
-        </div>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Analytics:</strong> The app includes Google Analytics for Firebase, which starts when the app opens. It collects app usage events, device and app information, and an app instance identifier. It may also use the advertising ID.</li>
+        </ul>
+        <p className="text-slate-700">
+          We do not add a crash-reporting SDK.
+        </p>
+        <p className="text-slate-700">
+          Partner policies:
+        </p>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">How Google uses data from partner apps</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">Privacy and Security in Firebase</a></li>
+          <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">Unity Privacy Policy</a></li>
+        </ul>
       </section>
 
       {/* Section 4 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">4</span>
-          Children’s Privacy
+          Your Choices
         </h2>
-        <p className="text-slate-700">
-          These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age.
-        </p>
-        <p className="text-slate-700">
-          In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do the necessary actions.
-        </p>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Changing your consent choice:</strong> The app does not currently have a button to reopen the consent form. Clearing the app&apos;s storage in your Android settings resets the choice, but it also deletes game progress stored on the device.</li>
+          <li><strong>Advertising ID:</strong> You can reset or delete your advertising ID in your Android device settings under Privacy &gt; Ads.</li>
+          <li><strong>Game data:</strong> You can reset your progress in the app settings, or remove it by clearing the app&apos;s storage or uninstalling the app.</li>
+        </ul>
       </section>
 
       {/* Section 5 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">5</span>
+          Children&apos;s Privacy
+        </h2>
+        <p className="text-slate-700">
+          The app is not directed at children under the age of 13, and we do not knowingly collect personal information from them. The partners in Sections 2 and 3 may process device identifiers. If you believe a child has provided personal information, contact us and we will help.
+        </p>
+      </section>
+
+      {/* Section 6 */}
+      <section className="space-y-3.5">
+        <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">6</span>
           Changes to This Privacy Policy
         </h2>
         <p className="text-slate-700">
@@ -149,10 +113,10 @@ export const MiloCatPrivacyContent: React.FC<MiloCatPrivacyContentProps> = ({ ap
         </p>
       </section>
 
-      {/* Section 6 */}
+      {/* Section 7 */}
       <section className="space-y-3.5 pt-4 border-t border-slate-100">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
-          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">6</span>
+          <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">7</span>
           Contact Us
         </h2>
         <p className="text-slate-700">

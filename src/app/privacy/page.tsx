@@ -44,7 +44,7 @@ export default function PrivacyPage() {
 
         <header className="mb-12">
           <h1 className="font-display font-bold tracking-tight text-slate-950 text-4xl sm:text-5xl">Privacy Policy</h1>
-          <p className="mt-3 text-slate-600">Last updated: December 11, 2026</p>
+          <p className="mt-3 text-slate-600">Last updated: December 25, 2026</p>
           <p className="mt-6 max-w-2xl text-lg text-slate-700 leading-relaxed">
             How this website (dluckyx.cloud) and the D Lucky X Android apps handle your data.
           </p>
@@ -54,20 +54,20 @@ export default function PrivacyPage() {
           <h2 id="summary" className="font-display font-bold text-2xl text-slate-950">How our apps handle your data</h2>
           <dl className="mt-5 grid md:grid-cols-2 gap-x-10 gap-y-6">
             <div>
-              <dt className="font-bold text-slate-900">No data shared with third parties</dt>
-              <dd className="mt-1 text-slate-700 leading-relaxed">The developer declares this app does not share user data with other companies or organizations.</dd>
+              <dt className="font-bold text-slate-900">Advertising partners</dt>
+              <dd className="mt-1 text-slate-700 leading-relaxed">Apps marked "Contains ads" on Google Play use Google AdMob and other ad partners, which may process device identifiers, IP address and ad interactions.</dd>
             </div>
             <div>
-              <dt className="font-bold text-slate-900">No data collected</dt>
-              <dd className="mt-1 text-slate-700 leading-relaxed">The developer declares this app does not collect personal user data.</dd>
+              <dt className="font-bold text-slate-900">No servers of our own</dt>
+              <dd className="mt-1 text-slate-700 leading-relaxed">We do not run our own servers that collect your app data. Third-party services in some apps, such as ads, analytics and Google Play Games, process data under their own policies.</dd>
             </div>
             <div>
               <dt className="font-bold text-slate-900">On-device processing</dt>
-              <dd className="mt-1 text-slate-700 leading-relaxed">Files, gameplay progress, and user preferences remain stored 100% locally on your smartphone.</dd>
+              <dd className="mt-1 text-slate-700 leading-relaxed">Files, gameplay progress, and user preferences are stored on your device. Some apps also offer a backup to your own Google account.</dd>
             </div>
             <div>
-              <dt className="font-bold text-slate-900">Play Families Policy</dt>
-              <dd className="mt-1 text-slate-700 leading-relaxed">Our educational titles comply with Google Play Designed for Families and COPPA regulations.</dd>
+              <dt className="font-bold text-slate-900">Details for each app</dt>
+              <dd className="mt-1 text-slate-700 leading-relaxed">Each app has its own privacy policy, listed in Section 5. It applies if it differs from this summary.</dd>
             </div>
           </dl>
         </section>
@@ -113,31 +113,31 @@ export default function PrivacyPage() {
               This Privacy Policy explains how <strong>{developer.name}</strong> (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) respects and protects user privacy across all Android applications and games published on the Google Play Store.
             </p>
             <p>
-              We design our applications with privacy by default. We do not require user accounts, logins, or social profile connections to enjoy our games or use our productivity tools.
+              You do not need to create an account with us to use our apps. Some apps offer an optional Google sign-in for backup, saved games, or leaderboards.
             </p>
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-slate-900 font-display">2. Children&apos;s Privacy (COPPA &amp; Google Play Families)</h2>
+            <h2 className="text-xl font-bold text-slate-900 font-display">2. Children&apos;s Privacy</h2>
             <p>
-              Protecting young learners is one of our highest priorities. Applications such as <em>Baby Shark ABC: Kids Learning</em> and <em>Monster Math: Brain Training</em> are designed for children and families. We strictly adhere to the <strong>Children&apos;s Online Privacy Protection Act (COPPA)</strong> and the <strong>Google Play Families Policy</strong>:
+              Some of our apps, such as <em>Baby Shark ABC: Kids Learning</em>, are made for children, and children may also play our other educational games:
             </p>
             <ul className="list-disc pl-5 space-y-1.5 text-slate-600">
-              <li><strong>No Personal Information:</strong> We do not collect names, email addresses, phone numbers, photos, or precise GPS location data from children under the age of 13.</li>
-              <li><strong>No Social Chat:</strong> Our children&apos;s apps do not contain open messaging, social feeds, or unmonitored multiplayer interactions.</li>
-              <li><strong>Age-Appropriate Ads:</strong> Where advertisements are present, they are served exclusively through Google Play Families Self-Certified Ads SDKs, ensuring strict compliance with child protection standards.</li>
+              <li><strong>Personal information:</strong> Our apps do not ask children to type in names, email addresses, phone numbers, or precise location.</li>
+              <li><strong>Contact:</strong> If you believe a child has provided personal information, contact us and we will help.</li>
+              <li><strong>Ads:</strong> How each app requests ads is described in its own policy, listed in Section 5.</li>
             </ul>
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-slate-900 font-display">3. Information We Do Not Collect</h2>
+            <h2 className="text-xl font-bold text-slate-900 font-display">3. Information We Do Not Receive</h2>
             <p>
-              In accordance with our Google Play Data Safety filings, our apps do not collect or share:
+              We, the developer, do not receive the following on servers of our own:
             </p>
             <ul className="list-disc pl-5 space-y-1.5 text-slate-600">
               <li>Personal identity information (names, email addresses, physical addresses).</li>
-              <li>Financial or payment data (our financial tracker app stores ledgers purely on-device).</li>
-              <li>Sensory hardware data (no camera, microphone, or sensor data collection).</li>
+              <li>Financial or payment data (our financial tracker app stores its records on your device, or in your own Google Drive if you turn on backup).</li>
+              <li>Camera images or voice recordings. Apps that use the camera or microphone explain this in their own policy.</li>
               <li>Contacts, phone logs, or SMS messages.</li>
             </ul>
           </section>
@@ -145,10 +145,10 @@ export default function PrivacyPage() {
           <section className="space-y-3">
             <h2 className="text-xl font-bold text-slate-900 font-display">4. Permissions &amp; Local Storage</h2>
             <p>
-              Our applications operate primarily offline and request only essential Android permissions required for basic local features:
+              The permissions an app uses depend on its features. Apps with ads also use internet access and, in most cases, the advertising ID. Common permissions are:
             </p>
             <ul className="list-disc pl-5 space-y-1.5 text-slate-600">
-              <li><strong>Storage / Media:</strong> Used exclusively to open or save files selected directly by the user (such as offline PDF editing or local backup files). Files never leave the device.</li>
+              <li><strong>Storage / Media:</strong> Used to open or save files that you select, such as PDF documents or audio.</li>
               <li><strong>Vibration (Haptics):</strong> Used to provide tactile feedback during arcade gameplay.</li>
             </ul>
           </section>

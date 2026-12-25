@@ -29,7 +29,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           Privacy Policy for Offline PDF Editor &amp; Sign
         </h1>
         <p className="text-xs text-slate-500 mt-2">
-          Effective Date: September 15, 2026 • Last Updated: December 11, 2026 • Application: {app.name} ({app.packageId})
+          Effective Date: September 15, 2026 • Last Updated: December 25, 2026 • Application: {app.name} ({app.packageId})
         </p>
         <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
           Thank you for choosing <strong>Offline PDF Editor &amp; Sign</strong> (&quot;we&quot;, &quot;our&quot;, or &quot;the App&quot;). We respect your privacy and are committed to protecting your personal data and documents.
@@ -71,7 +71,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
             <div>
               <h3 className="text-xs font-bold text-slate-900">Ad-Supported</h3>
               <p className="text-xs text-slate-700 mt-1">
-                The free version of the App shows ads through Google AdMob and Unity Ads. The App uses an internet connection only to load ads and to process the optional VIP purchase through Google Play.
+                The free version of the App shows ads through Google AdMob, with Unity Ads as a mediation partner. The App uses an internet connection to load ads, to process the optional VIP purchase through Google Play, and in the two cases described under &quot;Web content&quot; in Section 2.
               </p>
             </div>
           </div>
@@ -101,10 +101,16 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" className="text-emerald-700 underline" target="_blank" rel="noopener noreferrer">Unity Ads</a>. All data is encrypted in transit.
         </p>
         <p className="text-slate-700">
-          <strong>Your choices:</strong> In regions where consent is required (such as the EEA and UK), the App asks for your consent through Google&apos;s consent form before personalized ads are shown. You can reset or delete your Advertising ID, or opt out of personalized ads, at any time in your Android settings (Settings → Google → Ads / Privacy → Ads).
+          <strong>Your choices:</strong> In regions where consent is required (such as the EEA and UK), the App asks for your choice through Google&apos;s consent form before it requests ads. The App does not currently have a button to reopen this form. Clearing the App&apos;s data in your Android settings resets your choice, and the form is shown again where it is required. You can also reset or delete your Advertising ID, or opt out of personalized ads, at any time in your Android settings (Settings → Google → Ads / Privacy → Ads).
         </p>
         <p className="text-slate-700">
-          <strong>What is never shared:</strong> the content of your documents, file names, signatures, or anything you type inside the App.
+          <strong>Web content:</strong> The support page opens the Buy Me a Coffee website inside the App, and that website handles data under its own policy. If HTML code that you convert to PDF links to online images, styles, or scripts, the App loads them from the addresses in that code. These websites can see your IP address.
+        </p>
+        <p className="text-slate-700">
+          We do not add our own analytics or crash-reporting SDK.
+        </p>
+        <p className="text-slate-700">
+          <strong>What is never shared with advertising partners:</strong> the content of your documents, file names, signatures, or anything you type inside the App.
         </p>
       </section>
 
@@ -148,17 +154,17 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
               <span>Permissions Used</span>
             </div>
             <p className="text-xs text-slate-700">
-              The App does not request broad file access such as <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">MANAGE_EXTERNAL_STORAGE</code>. It uses <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">INTERNET</code> and <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">ACCESS_NETWORK_STATE</code> to load ads, <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">AD_ID</code> for the Advertising ID, and <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">BILLING</code> for the VIP purchase.
+              The App does not request broad file access such as <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">MANAGE_EXTERNAL_STORAGE</code>. It uses <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">INTERNET</code> and <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">ACCESS_NETWORK_STATE</code> to load ads, <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">AD_ID</code> for the Advertising ID, <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">BILLING</code> for the VIP purchase, and <code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">VIBRATE</code> for vibration.
             </p>
           </div>
 
           <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">
             <div className="flex items-center gap-2 text-slate-900 font-bold text-xs">
               <FileCheck2 className="w-4 h-4 text-emerald-600" />
-              <span>Temporary Cache Isolation</span>
+              <span>Document Previews</span>
             </div>
             <p className="text-xs text-slate-700">
-              Temporary previews generated during document rendering are held strictly within the application&apos;s private cache directory (<code className="font-mono text-slate-800 bg-slate-100 px-1 py-0.5 rounded">context.cacheDir</code>). These files are inaccessible to other applications and are automatically discarded.
+              Previews are rendered in the App&apos;s memory. The App saves a finished document only to the location you choose in the system file picker.
             </p>
           </div>
         </div>
@@ -207,7 +213,7 @@ export const OfflinePdfPrivacyContent: React.FC<OfflinePdfPrivacyContentProps> =
           Third-Party Libraries
         </h2>
         <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1.5">
-          <li><strong>PDFBox-Android:</strong> local, in-memory rendering and manipulation of PDF documents (offline).</li>
+          <li><strong>PDFBox-Android:</strong> local rendering and manipulation of PDF documents (offline).</li>
           <li><strong>Android Jetpack &amp; Compose:</strong> standard Android UI toolkit provided by Google.</li>
           <li><strong>Google Mobile Ads SDK (AdMob) &amp; User Messaging Platform:</strong> ad delivery and consent management.</li>
           <li><strong>Unity Ads (via AdMob mediation):</strong> ad delivery.</li>

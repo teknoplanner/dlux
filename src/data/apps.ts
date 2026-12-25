@@ -45,7 +45,7 @@ export const apps: AppItem[] = [
     "name": "PDF Editor Offline - Sign PDF",
     "packageId": "com.pdflocal.editor.offline",
     "tagline": "Edit, sign, merge, split & compress PDF 100% offline. No login, no upload.",
-    "description": "Offline PDF Editor & Sign is your all-in-one toolkit to process, edit, and manage PDF documents 100% offline, lightning-fast, and securely on your device without requiring an internet connection.\n\nAll document processing runs strictly inside your phone’s local memory (On-Device RAM Sandbox). Your private documents, business agreements, forms, and handwritten signatures are never uploaded to any cloud server.\n\nKey Features of Offline PDF Editor & Sign:\n🖋️ Digital Signature (E-Sign) Draw your signature or initials directly with your finger and place them onto any PDF page with precision scaling and positioning.\n\n📝 PDF Editor & Annotation Add custom text notes, choose font families (Sans, Serif, Monospace), adjust font sizes and colors, and redact confidential sections.\n\n📑 Merge & Split Documents Combine multiple PDF files into one neatly organized document, or extract and split specific page ranges in seconds.\n\n🗜️ Compress PDF & Images Reduce the file size of PDF documents or photos while preserving optimal visual clarity for easy sharing via email or messaging apps.\n\n🖼️ Convert PDF & Photos\n\nConvert PDF pages into high-resolution images (exported as a ZIP archive).\nTurn gallery photos and scans into a multi-page PDF document.\n🔒 Protect & Lock PDF Encrypt your sensitive PDF files with password protection and strip unnecessary metadata.\n\n💧 Watermark & Document Stamp Overlay copyright stamps, text watermarks, or confidentiality labels across all document pages.\n\n📄 Resume Builder & LaTeX Equations Build ATS-friendly professional resumes ready for export, or render mathematical LaTeX formulas into crisp vector graphics.\n\nWhy Choose Offline PDF Editor & Sign?\n✅ 100% Offline  -  Zero internet or mobile data required.\n✅ Guaranteed Privacy  -  Zero telemetry and no data collection; your documents stay strictly on your device.\n✅ Fast & Lightweight  -  No account registration, logins, or paid subscriptions needed.\n✅ Dark Mode & Multi-Language  -  Native support for Dark Theme and bilingual interface (English & Indonesian).",
+    "description": "Offline PDF Editor & Sign is your all-in-one toolkit to process, edit, and manage PDF documents 100% offline, lightning-fast, and securely on your device without requiring an internet connection.\n\nAll document processing runs strictly inside your phone’s local memory (On-Device RAM Sandbox). Your private documents, business agreements, forms, and handwritten signatures are never uploaded to any cloud server.\n\nKey Features of Offline PDF Editor & Sign:\n🖋️ Digital Signature (E-Sign) Draw your signature or initials directly with your finger and place them onto any PDF page with precision scaling and positioning.\n\n📝 PDF Editor & Annotation Add custom text notes, choose font families (Sans, Serif, Monospace), adjust font sizes and colors, and redact confidential sections.\n\n📑 Merge & Split Documents Combine multiple PDF files into one neatly organized document, or extract and split specific page ranges in seconds.\n\n🗜️ Compress PDF & Images Reduce the file size of PDF documents or photos while preserving optimal visual clarity for easy sharing via email or messaging apps.\n\n🖼️ Convert PDF & Photos\n\nConvert PDF pages into high-resolution images (exported as a ZIP archive).\nTurn gallery photos and scans into a multi-page PDF document.\n🔒 Protect & Lock PDF Encrypt your sensitive PDF files with password protection and strip unnecessary metadata.\n\n💧 Watermark & Document Stamp Overlay copyright stamps, text watermarks, or confidentiality labels across all document pages.\n\n📄 Resume Builder & LaTeX Equations Build ATS-friendly professional resumes ready for export, or render mathematical LaTeX formulas into crisp vector graphics.\n\nWhy Choose Offline PDF Editor & Sign?\n✅ 100% Offline  -  PDF tools work without internet. Ads and purchases use a connection.\n✅ Guaranteed Privacy  -  Your documents are processed on your device and are never uploaded to us.\n✅ Fast & Lightweight  -  No account registration, logins, or paid subscriptions needed.\n✅ Dark Mode & Multi-Language  -  Native support for Dark Theme and bilingual interface (English & Indonesian).",
     "category": "tool",
     "tags": [
       "PDF",
@@ -70,7 +70,7 @@ export const apps: AppItem[] = [
     "reviewsCount": null,
     "downloads": "100+",
     "contentRating": "Everyone",
-    "hasAds": false,
+    "hasAds": true,
     "playUrl": "https://play.google.com/store/apps/details?id=com.pdflocal.editor.offline",
     "color": "#0284c7"
   },
@@ -174,7 +174,7 @@ export const apps: AppItem[] = [
     "reviewsCount": null,
     "downloads": "1,000+",
     "contentRating": "Everyone",
-    "hasAds": false,
+    "hasAds": true,
     "playUrl": "https://play.google.com/store/apps/details?id=com.monsteradventuremath",
     "color": "#8b5cf6"
   },
@@ -265,7 +265,7 @@ export const apps: AppItem[] = [
       "Log income and expenses swiftly with an integrated calculator keyboard",
       "Interactive cat mascots (Orange, Black, White, Calico) that react to your spending",
       "Visual cash flow charts, category summaries, and monthly budget alerts",
-      "100% local on-device data storage with secure PIN and biometric app lock"
+      "Data stored on your device, with optional backup to your own Google Drive"
     ],
     "icon": "/images/apps/kucing-atur-duit/icon.webp",
     "screenshots": [
@@ -347,7 +347,7 @@ export const apps: AppItem[] = [
     "reviewsCount": null,
     "downloads": "10+",
     "contentRating": "Everyone",
-    "hasAds": false,
+    "hasAds": true,
     "playUrl": "https://play.google.com/store/apps/details?id=com.guardianorbit",
     "color": "#6366f1"
   },
@@ -383,7 +383,7 @@ export const apps: AppItem[] = [
     "reviewsCount": null,
     "downloads": "50+",
     "contentRating": "Everyone",
-    "hasAds": false,
+    "hasAds": true,
     "playUrl": "https://play.google.com/store/apps/details?id=com.tapknight.idleherorpg",
     "color": "#8b5cf6"
   }

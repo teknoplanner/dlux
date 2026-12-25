@@ -79,7 +79,7 @@ const customTagsAndFeatures = {
       "Catat pengeluaran dan pemasukan dengan keyboard kalkulator praktis",
       "Maskot kucing interaktif (Oren, Hitam, Putih, Calico) yang responsif",
       "Laporan arus kas, grafik kategori, dan pemantauan anggaran bulanan",
-      "Data tersimpan 100% lokal di HP, aman dengan kunci PIN dan biometrik",
+      "Data tersimpan di HP, dengan cadangan opsional ke Google Drive Anda sendiri",
     ],
   },
 };
@@ -108,7 +108,7 @@ const processedApps = playstoreData.map((app) => {
     reviewsCount: app.reviewsCount || null,
     downloads: app.downloads || "10+",
     contentRating: app.contentRating || "3+",
-    hasAds: app.slug === "stickman-penalty-rush" || app.slug === "fruity-merge-3d-match-puzzle" || app.slug === "soundfx-studio",
+    hasAds: app.slug !== "kucing-atur-duit",
     playUrl: `https://play.google.com/store/apps/details?id=${app.packageId}`,
     color: app.color,
   };

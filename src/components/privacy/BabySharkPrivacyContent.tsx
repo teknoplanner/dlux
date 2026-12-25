@@ -1,14 +1,5 @@
 import React from "react";
-import {
-  ShieldCheck,
-  CheckCircle2,
-  Users,
-  Mail,
-  ExternalLink,
-  Lock,
-  Smartphone,
-  EyeOff,
-} from "lucide-react";
+import { ShieldCheck, Mail } from "lucide-react";
 import { AppItem, developer } from "@/data/apps";
 
 interface BabySharkPrivacyContentProps {
@@ -22,16 +13,16 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
       <div className="border-b border-slate-100 pb-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-800 mb-3">
           <ShieldCheck className="w-4 h-4 text-emerald-600" />
-          COPPA &amp; Google Play Families Compliant
+          Privacy Policy for Families
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">
           Privacy Policy: Shark Smart Alphabet
         </h1>
         <p className="text-xs text-slate-500 mt-2">
-          Last updated: July 29, 2026 • Application: {app.name} ({app.packageId})
+          Last updated: December 25, 2026 • Application: {app.name} ({app.packageId})
         </p>
         <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
-          Thank you for using <strong>Shark Smart Alphabet</strong> (&quot;the App&quot;). The App is developed and published by <strong>{developer.name}</strong>. Your privacy is very important to us. This App is designed for children and families and complies with the <strong>Children&apos;s Online Privacy Protection Act (COPPA)</strong> and other applicable privacy regulations.
+          Thank you for using <strong>Shark Smart Alphabet</strong> (&quot;the App&quot;). The App is developed and published by <strong>{developer.name}</strong>. Your privacy is very important to us. This App is designed for children and families. This policy explains what data the App and its partners handle.
         </p>
       </div>
 
@@ -39,71 +30,33 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">1</span>
-          Children&apos;s Privacy (COPPA Compliance)
+          Children&apos;s Privacy
         </h2>
         <p className="text-slate-700">
-          Shark Smart Alphabet is designed specifically for a child-friendly audience:
+          The App is made for children, so its ad requests carry these settings:
         </p>
-        <ul className="space-y-2 pl-2">
-          <li className="flex items-start gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-            <span>We do not knowingly collect, store, or share personal information from children.</span>
-          </li>
-          <li className="flex items-start gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-            <span>The App does not require account registration or login credentials.</span>
-          </li>
-          <li className="flex items-start gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-            <span>Users are never asked to provide personal information, such as names, email addresses, phone numbers, photos, voice recordings, or precise location data.</span>
-          </li>
-          <li className="flex items-start gap-2.5">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-            <span>If a parent or guardian believes that personal information has been collected unintentionally, please contact us and we will promptly delete such information.</span>
-          </li>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li>Ads are requested as child-directed and for users under the age of consent.</li>
+          <li>Ads are requested as non-personalized.</li>
+          <li>The maximum ad content rating is set to G (general audiences).</li>
         </ul>
+        <p className="text-slate-700">
+          The App does not ask children to type in a name, email address, or phone number, and it does not ask for photos, voice recordings, or location. If you believe a child has provided personal information, contact us and we will help.
+        </p>
       </section>
 
       {/* Section 2 */}
-      <section className="space-y-4">
+      <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">2</span>
-          Information We Collect
+          Information the App Handles
         </h2>
-        <p className="text-slate-700">
-          We collect limited, non-personal information only, strictly for app functionality and improvement.
-        </p>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
-          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
-            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs">
-              <Smartphone className="w-4 h-4 text-emerald-600" />
-              <span>Automatically Collected (Non-Personal):</span>
-            </div>
-            <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1">
-              <li>Device information (such as device model and operating system version)</li>
-              <li>App performance data (crash reports and error logs)</li>
-              <li>Basic gameplay progress (such as levels completed)</li>
-              <li>Anonymous usage statistics</li>
-            </ul>
-          </div>
-
-          <div className="p-4 rounded-xl bg-emerald-50/60 border border-emerald-200/80 space-y-2">
-            <div className="flex items-center gap-2 text-emerald-900 font-bold text-xs">
-              <EyeOff className="w-4 h-4 text-emerald-600" />
-              <span>We Do NOT Collect:</span>
-            </div>
-            <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1">
-              <li>Names or usernames</li>
-              <li>Email addresses or phone numbers</li>
-              <li>Contact lists</li>
-              <li>Photos, videos, or audio recordings</li>
-              <li>Precise location data (GPS)</li>
-              <li>Social media information</li>
-              <li>Personal identifiers of any kind</li>
-            </ul>
-          </div>
-        </div>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Game progress:</strong> Levels, scores, items, and settings are stored on the device.</li>
+          <li><strong>Google Play Games:</strong> The App tries to sign in to Google Play Games when it starts. Playing does not require it, and you can sign out in the App settings. When signed in, the App shows the Play Games display name and picture, saves progress to the player&apos;s Google account, and submits scores to a Google Play Games leaderboard. Google handles this data under its own policy.</li>
+          <li><strong>Purchases:</strong> The optional Remove Ads purchase is processed by Google Play. We receive only the purchase status, never your payment details.</li>
+          <li><strong>Letter sounds:</strong> Letters and words are spoken by the text-to-speech engine installed on the device. The App does not record audio.</li>
+        </ul>
       </section>
 
       {/* Section 3 */}
@@ -112,15 +65,8 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">3</span>
           How We Use Information
         </h2>
-        <p className="text-slate-700">Collected information is used only to:</p>
-        <ul className="list-disc pl-5 text-slate-700 space-y-1">
-          <li>Improve app stability and performance</li>
-          <li>Fix bugs and technical issues</li>
-          <li>Understand general app usage in an anonymous manner</li>
-          <li>Enhance the learning experience</li>
-        </ul>
-        <p className="text-xs text-slate-600 font-medium pt-1">
-          We do not sell, rent, or share information for advertising profiling or marketing purposes.
+        <p className="text-slate-700">
+          Game progress and Play Games data are used to run the game, restore progress, and show the leaderboard. We do not run our own servers that collect player data, and we do not sell it.
         </p>
       </section>
 
@@ -128,30 +74,13 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">4</span>
-          Advertisements &amp; AdMob
+          Advertisements
         </h2>
-        <p className="text-slate-700">
-          Shark Smart Alphabet uses Google AdMob to display advertisements and follows the <strong>Google Play Families Policy</strong>:
-        </p>
-        <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-          <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1">
-            <li>Ads are configured to be child-appropriate</li>
-            <li>Only non-personalized ads are displayed</li>
-            <li>Interest-based or behaviorally targeted ads are disabled</li>
-            <li>Ads do not request personal information from users</li>
-          </ul>
-          <p className="text-xs text-slate-600 pt-2 border-t border-slate-200/60">
-            AdMob may collect limited non-personal data, such as device type, country-level location (not precise), and ad impressions and basic interaction data. Google&apos;s data handling practices are governed by{" "}
-            <a
-              href="https://policies.google.com/privacy"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-700 hover:underline font-semibold inline-flex items-center gap-1"
-            >
-              Google&apos;s Privacy Policy <ExternalLink className="w-3 h-3" />
-            </a>.
-          </p>
-        </div>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Partners:</strong> The App shows ads through Google AdMob, with Unity Ads as a mediation partner. To show, limit, and measure ads and to prevent fraud, these partners may collect and share device identifiers, IP address (which can indicate approximate location), device and app information, and how you interact with ads.</li>
+          <li><strong>No consent form:</strong> The App does not show a personalized-ads consent form, because it requests only non-personalized, child-directed ads.</li>
+          <li><strong>Removing ads:</strong> After the Remove Ads purchase, the App stops showing ads.</li>
+        </ul>
       </section>
 
       {/* Section 5 */}
@@ -161,16 +90,16 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
           Third-Party Services
         </h2>
         <p className="text-slate-700">
-          The App may use third-party services for app analytics and advertising (Google AdMob). These services are required to comply with:
+          The App uses Google AdMob, Unity Ads, Google Play Games, and Google Play Billing. We have not added an analytics or crash-reporting service.
         </p>
-        <ul className="list-disc pl-5 text-slate-700 space-y-1">
-          <li>COPPA (Children&apos;s Online Privacy Protection Act)</li>
-          <li>Google Play Families Policy</li>
-          <li>Applicable privacy laws</li>
+        <p className="text-slate-700">
+          Partner policies:
+        </p>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">How Google uses data from partner apps</a></li>
+          <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">Unity Privacy Policy</a></li>
         </ul>
-        <p className="text-xs text-slate-600">
-          Third-party services are not permitted to use data for independent marketing or profiling.
-        </p>
       </section>
 
       {/* Section 6 */}
@@ -180,7 +109,7 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
           Data Security
         </h2>
         <p className="text-slate-700">
-          We take reasonable measures to protect information against unauthorized access, loss, or misuse. However, no method of electronic storage or transmission is completely secure.
+          Progress is kept in the App&apos;s storage on the device and, when signed in, in the player&apos;s Google account. No method of electronic storage or transmission is completely secure.
         </p>
       </section>
 
@@ -190,13 +119,10 @@ export const BabySharkPrivacyContent: React.FC<BabySharkPrivacyContentProps> = (
           <span className="w-6 h-6 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center text-xs font-bold">7</span>
           Parents and Guardians
         </h2>
-        <p className="text-slate-700">
-          Parents or legal guardians may:
-        </p>
-        <ul className="list-disc pl-5 text-slate-700 space-y-1">
-          <li>Request information about data practices</li>
-          <li>Request deletion of collected data</li>
-          <li>Contact us with privacy-related questions</li>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li>You can reset progress in the App settings, or remove data on the device by clearing the App&apos;s storage or uninstalling it.</li>
+          <li>You can manage or delete Play Games data in your Google Play Games settings.</li>
+          <li>You can contact us with any question or request about your child&apos;s privacy.</li>
         </ul>
       </section>
 

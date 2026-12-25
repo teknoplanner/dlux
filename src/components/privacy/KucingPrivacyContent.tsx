@@ -69,7 +69,7 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               Kebijakan Privasi (Privacy Policy) : Kucing Atur Duit
             </h1>
             <p className="text-xs text-slate-500 mt-2">
-              Terakhir Diperbarui: 8 Oktober 2026
+              Terakhir Diperbarui: 25 Desember 2026
             </p>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
               Kebijakan Privasi ini menjelaskan bagaimana Kucing Atur Duit (&quot;Aplikasi&quot;, &quot;kami&quot;) mengumpulkan, menggunakan, menyimpan, dan melindungi informasi Anda saat Anda menggunakan aplikasi seluler kami. Kami berkomitmen penuh untuk menjaga privasi pengguna dan memastikan data finansial Anda tetap aman dan berada di bawah kendali Anda sendiri.
@@ -89,7 +89,7 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Data Tersimpan Lokal:</strong> Seluruh data transaksi, kategori, anggaran, catatan belanja, celengan impian, dan saldo akun keuangan Anda disimpan secara lokal di memori perangkat Anda (Local SQLite Database).
+                  <strong>Data Tersimpan Lokal:</strong> Seluruh data transaksi, kategori, anggaran, catatan belanja, celengan impian, dan saldo akun keuangan Anda disimpan secara lokal di memori perangkat Anda (database SQLite dan preferensi aplikasi). Data ini keluar dari perangkat hanya melalui pencadangan yang dijelaskan di Bagian 3 atau saat Anda sendiri membagikan laporan PDF.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
@@ -121,10 +121,10 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
                   <strong>Tujuan:</strong> Digunakan khusus untuk fitur Pindai Struk / Nota (Receipt Scanner).
                 </p>
                 <p className="text-xs text-slate-700">
-                  <strong>Penggunaan:</strong> Kamera digunakan untuk mengambil foto struk belanja yang kemudian diproses menggunakan teknologi pengenalan teks di perangkat (On-Device Machine Learning OCR) guna mendeteksi tanggal dan total nominal belanja secara otomatis.
+                  <strong>Penggunaan:</strong> Kamera digunakan untuk mengambil foto struk belanja yang kemudian diproses menggunakan teknologi pengenalan teks di perangkat (On-Device Machine Learning OCR) guna mendeteksi nama toko dan total nominal belanja secara otomatis.
                 </p>
                 <p className="text-xs text-emerald-700 font-medium">
-                  <strong>Privasi:</strong> Foto struk tidak dikirim ke server pengembang mana pun dan hanya diproses langsung di perangkat Anda.
+                  <strong>Privasi:</strong> Foto struk tidak dikirim ke server pengembang mana pun dan teksnya dikenali langsung di perangkat Anda. Foto yang diambil lewat kamera disimpan di cache privat aplikasi dan dapat Anda hapus dengan membersihkan cache aplikasi di pengaturan Android.
                 </p>
               </div>
 
@@ -140,7 +140,7 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
                   <strong>Penggunaan:</strong> Mikrofon digunakan untuk mengenali perintah suara pengguna (misalnya: &quot;Beli kopi dua puluh ribu&quot;).
                 </p>
                 <p className="text-xs text-emerald-700 font-medium">
-                  <strong>Privasi:</strong> Rekaman suara tidak disimpan secara permanen dan tidak dikirim ke server pengembang. Pemrosesan suara dilakukan melalui antarmuka sistem speech-to-text bawaan perangkat Anda.
+                  <strong>Privasi:</strong> Aplikasi tidak menyimpan rekaman suara dan tidak mengirimkannya ke server pengembang. Suara diproses oleh layanan pengenal suara yang terpasang di perangkat Anda (misalnya milik Google). Layanan itu dapat memproses suara melalui internet sesuai kebijakan privasi penyedianya. Aplikasi hanya menerima teks hasilnya.
                 </p>
               </div>
 
@@ -154,7 +154,8 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
                 </p>
                 <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1">
                   <li>Memungkinkan fitur opsional Pencadangan &amp; Pemulihan Google Drive (Google Drive Backup &amp; Restore).</li>
-                  <li>Memeriksa ketersediaan koneksi internet saat proses sinkronisasi Google Drive berlangsung.</li>
+                  <li>Memeriksa ketersediaan koneksi internet.</li>
+                  <li>Memeriksa versi terbaru Aplikasi di halaman Google Play saat layar utama dibuka. Google dapat melihat alamat IP Anda, tetapi data keuangan Anda tidak dikirim.</li>
                   <li>Membuka tautan eksternal jika pengguna memilih untuk mengakses tautan informasi atau apresiasi (misal: Saweria/dukungan pengembang).</li>
                 </ul>
               </div>
@@ -174,10 +175,10 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
                 <h4 className="text-sm font-bold text-slate-900">Google Play Services &amp; Google Drive API</h4>
                 <p className="text-xs text-slate-700">
-                  Digunakan untuk autentikasi akun Google dan pencadangan file backup aplikasi ke folder terisolasi (App Data Folder) di akun Google Drive pribadi Anda.
+                  Digunakan hanya jika Anda memilih masuk dengan akun Google untuk pencadangan. Aplikasi menerima nama, alamat email, dan foto profil akun Anda lalu menyimpannya di perangkat sampai Anda keluar dari akun. Berkas cadangan berisi catatan keuangan Anda dan disimpan di folder terisolasi (App Data Folder) di Google Drive pribadi Anda.
                 </p>
                 <p className="text-xs text-slate-700">
-                  Kami tidak memiliki akses ke berkas lain di Google Drive Anda selain berkas cadangan Kucing Atur Duit.
+                  Izin Google Drive yang diminta hanya mencakup data milik Aplikasi serta berkas yang dibuat atau dibuka dengan Aplikasi, bukan seluruh isi Google Drive Anda.
                 </p>
                 <a
                   href="https://policies.google.com/privacy"
@@ -193,7 +194,24 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1">
                 <h4 className="text-sm font-bold text-slate-900">Google ML Kit (Text Recognition)</h4>
                 <p className="text-xs text-slate-700">
-                  Digunakan untuk memindai teks pada struk belanja secara lokal (on-device).
+                  Digunakan untuk memindai teks pada struk belanja secara lokal (on-device). Google dapat menerima data teknis tentang kinerja dan penggunaan ML Kit, tetapi bukan foto struk Anda.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
+                <h4 className="text-sm font-bold text-slate-900">Pencadangan Bawaan Android</h4>
+                <p className="text-xs text-slate-700">
+                  Jika pencadangan perangkat aktif di pengaturan Android Anda, Android dapat menyertakan data Aplikasi dalam cadangan akun Google Anda. Anda dapat mematikannya di pengaturan Android.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
+                <h4 className="text-sm font-bold text-slate-900">Iklan, Analitik, dan Pembelian</h4>
+                <p className="text-xs text-slate-700">
+                  Aplikasi tidak menampilkan iklan, tidak memuat SDK iklan, dan tidak menggunakan ID Iklan (Advertising ID). Kami juga tidak memasang SDK analitik atau pelaporan crash milik kami sendiri.
+                </p>
+                <p className="text-xs text-slate-700">
+                  Aplikasi tidak memiliki pembelian dalam aplikasi. Dukungan sukarela dilakukan di situs Saweria, yang memproses data Anda sesuai kebijakan privasinya sendiri.
                 </p>
               </div>
             </div>
@@ -211,19 +229,19 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
             <ul className="space-y-2 pl-2">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Data transaksi Anda berada sepenuhnya di perangkat Anda.</span>
+                <span>Data transaksi Anda disimpan di perangkat Anda, kecuali salinan cadangan yang dijelaskan di Bagian 3.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Aplikasi menyediakan fitur Kunci PIN / Biometrik (Sidik Jari) untuk mencegah akses fisik tanpa izin dari orang lain yang memegang perangkat Anda.</span>
+                <span>Aplikasi tidak memiliki kunci PIN atau biometrik sendiri. Gunakan kunci layar perangkat Anda untuk mencegah akses oleh orang lain.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Fitur Mode Privasi dapat menyembunyikan nominal saldo dan angka keuangan Anda di layar utama dengan satu sentuhan.</span>
+                <span>Tombol sembunyikan saldo dapat menutupi nominal saldo Anda di layar dengan satu sentuhan.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Berkas cadangan (backup file) lokal maupun Google Drive diamankan dengan enkripsi untuk mencegah kebocoran data.</span>
+                <span>Berkas cadangan dikirim ke Google Drive melalui koneksi terenkripsi (HTTPS). Aplikasi tidak menambahkan enkripsi sendiri pada isi berkas, sehingga keamanannya bergantung pada akun Google Anda.</span>
               </li>
             </ul>
           </section>
@@ -244,11 +262,11 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Menghapus aplikasi (Uninstall) atau menghapus data aplikasi melalui pengaturan sistem Android akan menghapus seluruh data lokal secara permanen.</span>
+                <span>Menghapus aplikasi (Uninstall) atau menghapus data aplikasi melalui pengaturan sistem Android akan menghapus data lokal. Jika pencadangan Android aktif, data dapat dipulihkan saat Aplikasi dipasang kembali.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Jika Anda menggunakan fitur pencadangan Google Drive, Anda dapat menghapus berkas cadangan kapan saja melalui aplikasi atau langsung dari akun Google Drive Anda.</span>
+                <span>Jika Anda menggunakan fitur pencadangan Google Drive, Anda dapat menghapus berkas cadangan melalui pengaturan Google Drive (Kelola aplikasi, lalu hapus data aplikasi tersembunyi). Menghapus data di Aplikasi tidak menghapus cadangan tersebut.</span>
               </li>
             </ul>
           </section>
@@ -305,7 +323,7 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               Privacy Policy : Kucing Atur Duit
             </h1>
             <p className="text-xs text-slate-500 mt-2">
-              Last Updated: October 8, 2026
+              Last Updated: December 25, 2026
             </p>
             <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
               This Privacy Policy explains how Kucing Atur Duit (&quot;Application&quot;, &quot;we&quot;, &quot;us&quot;) collects, uses, stores, and protects your information when you use our mobile application. We are fully committed to protecting user privacy and ensuring that your financial records remain safe, confidential, and under your own sole control.
@@ -325,7 +343,7 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                 <span>
-                  <strong>Local Data Storage:</strong> All transaction records, expense categories, budgets, shopping notes, target savings, and account balances are stored locally within your device internal storage (Local SQLite Database).
+                  <strong>Local Data Storage:</strong> All transaction records, expense categories, budgets, shopping notes, target savings, and account balances are stored locally within your device internal storage (SQLite database and app preferences). This data leaves your device only through the backups described in Section 3 or when you share a PDF report yourself.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">
@@ -357,10 +375,10 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
                   <strong>Purpose:</strong> Used exclusively for the Receipt Scanner feature.
                 </p>
                 <p className="text-xs text-slate-700">
-                  <strong>Usage:</strong> The camera captures receipt images which are processed via on-device machine learning OCR (Google ML Kit) to automatically identify the purchase date and transaction total.
+                  <strong>Usage:</strong> The camera captures receipt images which are processed via on-device machine learning OCR (Google ML Kit) to automatically identify the store name and transaction total.
                 </p>
                 <p className="text-xs text-emerald-700 font-medium">
-                  <strong>Privacy:</strong> Receipt images are never uploaded to developer servers and are processed purely on your device.
+                  <strong>Privacy:</strong> Receipt images are never uploaded to developer servers, and their text is recognized on your device. Photos taken with the camera are kept in the app&apos;s private cache, which you can clear in your Android settings.
                 </p>
               </div>
 
@@ -376,7 +394,7 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
                   <strong>Usage:</strong> The microphone captures speech commands (for instance: &quot;Coffee twenty thousand&quot;).
                 </p>
                 <p className="text-xs text-emerald-700 font-medium">
-                  <strong>Privacy:</strong> Voice recordings are not permanently stored and are never sent to developer servers. Audio transcription is handled locally via Android built-in speech-to-text system APIs.
+                  <strong>Privacy:</strong> The Application does not store voice recordings or send them to developer servers. Speech is processed by the speech recognition service installed on your device (for example, Google&apos;s). That service may process audio over the internet under its provider&apos;s own privacy policy. The Application receives only the resulting text.
                 </p>
               </div>
 
@@ -390,7 +408,8 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
                 </p>
                 <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1">
                   <li>Enables the optional Google Drive Backup &amp; Restore feature.</li>
-                  <li>Checks internet connectivity during Google Drive synchronization.</li>
+                  <li>Checks whether an internet connection is available.</li>
+                  <li>Checks the Google Play page for a newer version of the Application when the home screen opens. Google can see your IP address, but your financial data is not sent.</li>
                   <li>Opens external informational or support links if you choose to navigate to them.</li>
                 </ul>
               </div>
@@ -410,10 +429,10 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
                 <h4 className="text-sm font-bold text-slate-900">Google Play Services &amp; Google Drive API</h4>
                 <p className="text-xs text-slate-700">
-                  Used for Google Account authentication and saving backup files to an isolated App Data Folder in your personal Google Drive account.
+                  Used only if you choose to sign in with a Google Account for backup. The Application receives your account name, email address, and profile photo and keeps them on your device until you sign out. The backup file contains your financial records and is saved to an isolated App Data Folder in your personal Google Drive.
                 </p>
                 <p className="text-xs text-slate-700">
-                  We have zero access to any other files or folders in your Google Drive besides the Kucing Atur Duit backup file.
+                  The Google Drive permission covers only the Application&apos;s own data and files created or opened with the Application, not the rest of your Google Drive.
                 </p>
                 <a
                   href="https://policies.google.com/privacy"
@@ -429,7 +448,24 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1">
                 <h4 className="text-sm font-bold text-slate-900">Google ML Kit (Text Recognition)</h4>
                 <p className="text-xs text-slate-700">
-                  Used to recognize text on shopping receipts locally on your device.
+                  Used to recognize text on shopping receipts locally on your device. Google may receive technical data about ML Kit performance and usage, but not your receipt images.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
+                <h4 className="text-sm font-bold text-slate-900">Android Built-In Backup</h4>
+                <p className="text-xs text-slate-700">
+                  If device backup is turned on in your Android settings, Android may include the Application&apos;s data in your Google Account backup. You can turn this off in your Android settings.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
+                <h4 className="text-sm font-bold text-slate-900">Ads, Analytics, and Purchases</h4>
+                <p className="text-xs text-slate-700">
+                  The Application shows no ads, includes no advertising SDK, and does not use the Advertising ID. We also do not add our own analytics or crash-reporting SDK.
+                </p>
+                <p className="text-xs text-slate-700">
+                  The Application has no in-app purchases. Voluntary support takes place on the Saweria website, which handles your data under its own privacy policy.
                 </p>
               </div>
             </div>
@@ -447,19 +483,19 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
             <ul className="space-y-2 pl-2">
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Your financial transaction data remains solely on your physical device.</span>
+                <span>Your financial transaction data is stored on your device, except for the backup copies described in Section 3.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>The Application provides PIN / Biometric (Fingerprint) lock to protect against unauthorized physical device access.</span>
+                <span>The Application does not have its own PIN or biometric lock. Use your device screen lock to prevent access by other people.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>A Privacy Mode feature lets you obscure account balances and amounts on the home screen with a single tap.</span>
+                <span>A hide balance button lets you mask your balances on screen with a single tap.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Local and Google Drive backup files are encrypted to prevent data leakage.</span>
+                <span>Backup files are sent to Google Drive over an encrypted connection (HTTPS). The Application does not add its own encryption to the file contents, so their security depends on your Google Account.</span>
               </li>
             </ul>
           </section>
@@ -480,11 +516,11 @@ export const KucingPrivacyContent: React.FC<KucingPrivacyContentProps> = ({ app 
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Uninstalling the application or wiping application data via Android system settings permanently erases all local data.</span>
+                <span>Uninstalling the application or wiping application data via Android system settings erases local data. If Android backup is on, data may be restored when you reinstall the Application.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>If you use Google Drive backup, you may delete the backup file at any time from within the app or directly from your Google Drive account.</span>
+                <span>If you use Google Drive backup, you can delete the backup file in Google Drive settings (Manage apps, then delete hidden app data). Deleting data in the Application does not delete that backup.</span>
               </li>
             </ul>
           </section>

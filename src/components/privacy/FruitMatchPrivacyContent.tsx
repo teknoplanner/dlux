@@ -1,13 +1,5 @@
 import React from "react";
-import {
-  ShieldCheck,
-  CheckCircle2,
-  Mail,
-  ExternalLink,
-  Smartphone,
-  EyeOff,
-  Radio,
-} from "lucide-react";
+import { ShieldCheck, Mail } from "lucide-react";
 import { AppItem, developer } from "@/data/apps";
 
 interface FruitMatchPrivacyContentProps {
@@ -21,146 +13,79 @@ export const FruitMatchPrivacyContent: React.FC<FruitMatchPrivacyContentProps> =
       <div className="border-b border-slate-100 pb-6">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-xs font-semibold text-amber-800 mb-3">
           <ShieldCheck className="w-4 h-4 text-amber-600" />
-          Google Play Verified Policy
+          Official Privacy Policy
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">
           Privacy Policy for Fruit Match Game
         </h1>
         <p className="text-xs text-slate-500 mt-2">
-          Effective Date: December 12, 2025 • Application: {app.name} ({app.packageId})
+          Effective Date: December 25, 2026 • Application: {app.name} ({app.packageId})
         </p>
         <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
-          Fruit Match Game (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our game.
+          Fruit Match Game (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) is committed to protecting your privacy. This Privacy Policy explains what data the game and its partners handle.
         </p>
       </div>
 
       {/* Section 1 */}
-      <section className="space-y-4">
+      <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">1</span>
-          Information We Collect
+          Information the Game Handles
         </h2>
         <p className="text-slate-700">
-          We do not collect personally identifiable information (PII) such as your name, email, address, phone number, or precise location.
+          The game does not ask you to type in your name, email address, or phone number, and we do not run our own servers that collect your data.
         </p>
-        <p className="text-slate-700">
-          However, the game may automatically collect non-personal information, including:
-        </p>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
-          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2">
-            <div className="flex items-center gap-2 text-slate-900 font-bold text-xs">
-              <Smartphone className="w-4 h-4 text-amber-600" />
-              <span>Automatically Collected (Non-Personal):</span>
-            </div>
-            <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1">
-              <li>Device information (model, OS version, language)</li>
-              <li>Usage data (how users interact with the game)</li>
-              <li>Crash logs and performance data</li>
-              <li>General app activity data</li>
-            </ul>
-          </div>
-
-          <div className="p-4 rounded-xl bg-emerald-50/60 border border-emerald-200/80 space-y-2">
-            <div className="flex items-center gap-2 text-emerald-900 font-bold text-xs">
-              <EyeOff className="w-4 h-4 text-emerald-600" />
-              <span>No Personally Identifiable Information:</span>
-            </div>
-            <p className="text-xs text-slate-700">
-              This information helps us improve the game experience and fix bugs without identifying you individually.
-            </p>
-          </div>
-        </div>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Game progress:</strong> Level, coins, score, and settings are stored on your device.</li>
+          <li><strong>Google Play Games:</strong> Signing in is optional. If you are signed in, the app shows your Play Games display name and saves your game progress to your Google account, and it submits your score to a leaderboard. Google handles this data under its own policy.</li>
+        </ul>
       </section>
 
       {/* Section 2 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">2</span>
-          How We Use Your Information
+          How Information Is Used
         </h2>
-        <p className="text-slate-700">We may use collected data to:</p>
-        <ul className="list-disc pl-5 text-slate-700 space-y-1">
-          <li>Improve gameplay performance</li>
-          <li>Identify and fix technical issues</li>
-          <li>Understand user behavior and optimize features</li>
-          <li>Ensure system stability and prevent abuse</li>
-        </ul>
-        <p className="text-xs text-slate-600 font-medium pt-1">
-          We do not sell, rent, or share user data to third parties for personal identification.
+        <p className="text-slate-700">
+          Game progress and Play Games data are used to run the game, restore your progress, and show the leaderboard. Analytics data helps us understand how the game is used. Advertising data is used as described in Section 3.
         </p>
       </section>
 
       {/* Section 3 */}
-      <section className="space-y-4">
+      <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">3</span>
-          Advertising and Analytics (IMPORTANT – Advertising Included)
+          Advertising and Analytics
         </h2>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Ads:</strong> The game shows ads through Google AdMob, with Unity Ads as a mediation partner. To show, limit, and measure ads and to prevent fraud, these partners may collect and share your advertising ID and other device identifiers, IP address (which can indicate approximate location), device and app information, and how you interact with ads.</li>
+          <li><strong>Non-personalized ads:</strong> The game asks Google for non-personalized ads only. These requests can still use device identifiers, for example to limit how often you see an ad and to prevent fraud.</li>
+          <li><strong>Consent:</strong> Where Google requires it, such as in the European Economic Area, the United Kingdom, and Switzerland, the app uses Google&apos;s consent tool at startup to ask for your advertising choice.</li>
+          <li><strong>Analytics:</strong> The app includes Google Analytics for Firebase, which starts when the app opens. It collects app usage events, device and app information, and an app instance identifier. It may also use the advertising ID.</li>
+        </ul>
         <p className="text-slate-700">
-          Our game may display ads through third-party advertising networks such as Google AdMob or similar providers.
+          We do not add a crash-reporting SDK.
         </p>
-
-        <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3">
-          <div className="flex items-center gap-2 text-slate-900 font-bold text-xs">
-            <Radio className="w-4 h-4 text-amber-600" />
-            <span>Data Collected by Advertising Partners:</span>
-          </div>
-          <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1">
-            <li>Device identifiers (e.g., Android Advertising ID)</li>
-            <li>Approximate location (non-precise)</li>
-            <li>App interaction data</li>
-            <li>Ad performance data</li>
-          </ul>
-          <p className="text-xs text-slate-700 pt-2 border-t border-slate-200/60">
-            <strong>This data is used to:</strong> Display non-personalized ads, limit ad frequency, and detect invalid traffic (fraud prevention).
-          </p>
-
-          <div className="p-3 rounded-lg bg-amber-50 border border-amber-200 space-y-1">
-            <h4 className="text-xs font-bold text-amber-900">Non-personalized Ads (NPA)</h4>
-            <p className="text-xs text-amber-800">
-              We may request Google to serve non-personalized ads, which only use contextual information and do not track user activity across apps.
-            </p>
-          </div>
-
-          <div className="pt-2 text-xs text-slate-600 space-y-1">
-            <p className="font-semibold text-slate-800">Third-Party Privacy Policies:</p>
-            <p>Users are encouraged to review the privacy policies of our advertising partners, such as Google AdMob:</p>
-            <div className="flex flex-wrap gap-3 pt-1">
-              <a
-                href="https://policies.google.com/privacy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-amber-700 hover:underline font-semibold inline-flex items-center gap-1"
-              >
-                Google Privacy Policy <ExternalLink className="w-3 h-3" />
-              </a>
-              <a
-                href="https://www.google.com/policies/technologies/ads/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-amber-700 hover:underline font-semibold inline-flex items-center gap-1"
-              >
-                Google Ads Technologies <ExternalLink className="w-3 h-3" />
-              </a>
-            </div>
-          </div>
-        </div>
+        <p className="text-slate-700">
+          Partner policies:
+        </p>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline">How Google uses data from partner apps</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline">Privacy and Security in Firebase</a></li>
+          <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-amber-700 underline">Unity Privacy Policy</a></li>
+        </ul>
       </section>
 
       {/* Section 4 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">4</span>
-          Children’s Privacy
+          Children&apos;s Privacy
         </h2>
         <p className="text-slate-700">
-          Fruit Match Game is designed for general audiences. We do not knowingly collect personal information from children under age 13.
-        </p>
-        <p className="text-slate-700">
-          If you are a parent or guardian and believe your child has provided personal information, please contact us immediately and we will remove any such data.
-        </p>
-        <p className="text-xs text-slate-600">
-          We comply with the <strong>Children’s Online Privacy Protection Act (COPPA)</strong> and <strong>Google Play Families policies</strong>.
+          Fruit Match Game is designed for general audiences. We do not knowingly collect personal information from children under the age of 13. The partners in Section 3 may process device identifiers. If you believe a child has provided personal information, contact us and we will help.
         </p>
       </section>
 
@@ -168,17 +93,30 @@ export const FruitMatchPrivacyContent: React.FC<FruitMatchPrivacyContentProps> =
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">5</span>
-          Data Security
+          Your Choices
         </h2>
-        <p className="text-slate-700">
-          We implement reasonable technical and organizational measures to safeguard data. However, no method of internet transmission or electronic storage is completely secure, and we cannot guarantee absolute security.
-        </p>
+        <ul className="list-disc pl-5 space-y-1.5 text-slate-700">
+          <li><strong>Changing your consent choice:</strong> The app does not currently have a button to reopen the consent form. Clearing the app&apos;s storage in your Android settings resets the choice, but it also deletes game progress stored on the device.</li>
+          <li><strong>Advertising ID:</strong> You can reset or delete your advertising ID in your Android device settings under Privacy &gt; Ads.</li>
+          <li><strong>Game data:</strong> You can remove data on the device by clearing the app&apos;s storage or uninstalling the game. You can manage Play Games data in your Google Play Games settings.</li>
+        </ul>
       </section>
 
       {/* Section 6 */}
       <section className="space-y-3.5">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
           <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">6</span>
+          Data Security
+        </h2>
+        <p className="text-slate-700">
+          Progress is kept in the game&apos;s storage on your device and, if you use Play Games, in your Google account. No method of data transmission or storage is completely secure.
+        </p>
+      </section>
+
+      {/* Section 7 */}
+      <section className="space-y-3.5">
+        <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
+          <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">7</span>
           Changes to This Privacy Policy
         </h2>
         <p className="text-slate-700">
@@ -186,10 +124,10 @@ export const FruitMatchPrivacyContent: React.FC<FruitMatchPrivacyContentProps> =
         </p>
       </section>
 
-      {/* Section 7 */}
+      {/* Section 8 */}
       <section className="space-y-3.5 pt-4 border-t border-slate-100">
         <h2 className="text-lg font-bold text-slate-900 font-display flex items-center gap-2">
-          <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">7</span>
+          <span className="w-6 h-6 rounded-lg bg-amber-100 text-amber-800 flex items-center justify-center text-xs font-bold">8</span>
           Contact Us
         </h2>
         <p className="text-slate-700">
