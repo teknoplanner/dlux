@@ -10,6 +10,7 @@ const partners = [
   { name: "Google AdMob (ads and ad consent)", url: "https://policies.google.com/privacy" },
   { name: "Google Analytics for Firebase (usage statistics)", url: "https://firebase.google.com/support/privacy" },
   { name: "Google Play Billing (purchases)", url: "https://payments.google.com/payments/apis-secure/get_legal_document?ldt=privacynotice" },
+  { name: "Google Play Games (sign-in, leaderboards, saved game)", url: "https://policies.google.com/privacy?hl=en" },
   { name: "Unity (online play and Unity Ads)", url: "https://unity.com/legal/game-player-and-app-user-privacy-policy" },
 ];
 
@@ -35,7 +36,7 @@ export const StickmanPenaltyPrivacyContent: React.FC<StickmanPenaltyPrivacyConte
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">Privacy Policy</h1>
         <p className="text-xs text-slate-500 mt-2">
-          Effective Date: December 24, 2026 • Application: {app.name} ({app.packageId})
+          Effective Date: December 25, 2026 • Application: {app.name} ({app.packageId})
         </p>
         <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
           This policy explains what <strong>{app.name}</strong> (the &quot;Game&quot;) stores, what it sends, and how you can have it deleted. The Game is free to play, shows ads and offers optional purchases. You do not need to give your real name, email address or phone number to play.
@@ -44,7 +45,7 @@ export const StickmanPenaltyPrivacyContent: React.FC<StickmanPenaltyPrivacyConte
 
       <Section n={1} title="What stays on your device">
         <p>
-          Your story progress, coins, items, character, settings and the nickname you type are saved on your device. If your phone&apos;s Android backup is switched on, Google may also keep a copy of this save in your Google account backup. If you never use the online features, we do not receive this data.
+          Your story progress, coins, items, character, settings and the nickname you type are saved on your device. If your phone&apos;s Android backup is switched on, Google may also keep a copy of this save in your Google account backup. If you never use the online features or Google Play Games (see section 2), we do not receive this data.
         </p>
       </Section>
 
@@ -59,7 +60,10 @@ export const StickmanPenaltyPrivacyContent: React.FC<StickmanPenaltyPrivacyConte
           <li><strong>Friend list, friend requests and blocked players.</strong></li>
           <li><strong>Your IP address</strong>, which every internet connection sends and which the service provider receives.</li>
         </ul>
-        <p>There is no chat and no way to send free text, photos or voice to other players, apart from your nickname.</p>
+        <p>In a live duel you can send your friend one of eight fixed stickers, and you can hide the stickers of the other player. There is no chat and no way to send free text, photos or voice to other players, apart from your nickname.</p>
+        <p>
+          <strong>Google Play Games.</strong> If you have a Google Play Games profile, the Game signs you in with it when it starts. The Game then receives your Play Games name and player ID, sends your goals, saves and wins to the Google Play Games leaderboards, and keeps a copy of your progress as a saved game in your own Google account, so that you can continue on another phone. We do not receive your email address. Who can see your scores and activity is set in your Google Play Games settings, and you can delete the saved game and your Play Games data there as well.
+        </p>
       </Section>
 
       <Section n={3} title="Ads">
