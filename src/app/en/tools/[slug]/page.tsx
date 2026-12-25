@@ -34,7 +34,8 @@ export default function ToolPage({ params }: Props) {
   const url = `${developer.website}/en/tools/${t.slug}/`;
   const product = t.product ? getAmazonProductById(t.product) : undefined;
   const app = apps.find((a) => a.slug === (t.app || (t.category === "Gaming" ? "stickman-penalty-rush" : t.category === "Education" ? "monster-math-train-brain" : "")));
-  const related = [...tools.filter((x) => x.category === t.category && x.slug !== t.slug), ...tools.filter((x) => x.category !== t.category)].slice(0, 6);
+  const same = tools.filter((x) => x.category === t.category), at = same.indexOf(t); // the next ones in the list, so every tool page gets links
+  const related = [...same.slice(at + 1), ...same.slice(0, at), ...tools.filter((x) => x.category !== t.category)].slice(0, 6);
   const schema = {
     "@context": "https://schema.org",
     "@graph": [

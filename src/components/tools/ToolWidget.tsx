@@ -1,6 +1,11 @@
 "use client";
 import dynamic from "next/dynamic";
 import React from "react";
+import { widgets as x1 } from "./x1";
+import { widgets as x2 } from "./x2";
+import { widgets as x3 } from "./x3";
+import { widgets as x4 } from "./x4";
+import { widgets as x5 } from "./x5";
 
 // One chunk per tool so a page only loads the code for its own widget.
 const W: Record<string, React.ComponentType> = {
@@ -136,9 +141,11 @@ const W: Record<string, React.ComponentType> = {
   "invoice-generator": dynamic(() => import("./pdf/InvoiceGenerator")),
 };
 
-export const toolSlugsWithWidget = Object.keys(W);
+const ALL = { ...W, ...x1, ...x2, ...x3, ...x4, ...x5 };
+
+export const toolSlugsWithWidget = Object.keys(ALL);
 
 export function ToolWidget({ slug }: { slug: string }) {
-  const C = W[slug];
+  const C = ALL[slug];
   return C ? <C /> : null;
 }

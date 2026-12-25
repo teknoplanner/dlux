@@ -16,6 +16,11 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { fieldClass } from "@/components/ui/form";
+import { icons as x1 } from "./x1/icons";
+import { icons as x2 } from "./x2/icons";
+import { icons as x3 } from "./x3/icons";
+import { icons as x4 } from "./x4/icons";
+import { icons as x5 } from "./x5/icons";
 
 export type ToolCard = { slug: string; name: string; category: string; description: string };
 
@@ -115,8 +120,10 @@ const ICONS: Record<string, LucideIcon> = {
   "invoice-generator": FileSpreadsheet,
 };
 
+const ALL_ICONS = { ...ICONS, ...x1, ...x2, ...x3, ...x4, ...x5 };
+
 const Card: React.FC<{ t: ToolCard; big?: boolean }> = ({ t, big }) => {
-  const Icon = ICONS[t.slug] || Calculator;
+  const Icon = ALL_ICONS[t.slug] || Calculator;
   return (
     <Link
       href={`/en/tools/${t.slug}/`}

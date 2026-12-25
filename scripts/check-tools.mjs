@@ -46,7 +46,7 @@ console.log("tools calc ok");
 // Registry: every tool has a widget, unique slug, sane metadata, no em dashes.
 import fs from "node:fs";
 const { tools } = await import("../src/data/tools.ts");
-const widgets = fs.readFileSync(new URL("../src/components/tools/ToolWidget.tsx", import.meta.url), "utf8");
+const widgets = ["ToolWidget.tsx", ...[1, 2, 3, 4, 5].map((n) => `x${n}/index.ts`)].map((f) => fs.readFileSync(new URL(`../src/components/tools/${f}`, import.meta.url), "utf8")).join("\n");
 const seen = new Set();
 for (const t of tools) {
   assert.ok(!seen.has(t.slug), `duplicate ${t.slug}`); seen.add(t.slug);

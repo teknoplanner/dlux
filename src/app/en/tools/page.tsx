@@ -27,7 +27,7 @@ export default function ToolsIndex() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <h1 className="font-display text-3xl font-bold tracking-tight text-slate-950 sm:text-5xl">Free online tools</h1>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-700 sm:text-lg">
-          Small tools for everyday sums, text, time and games. Most run entirely in your browser, so what you type stays on your device. The AI tools send your text to a free AI service to write the answer.
+          Small tools for everyday sums, text, time and games. Most run entirely in your browser, so what you type stays on your device. Live data and AI tools ask a public service for the answer, and each one says which.
         </p>
         <ToolBrowser
           tools={all.map(({ slug, name, category, description }) => ({ slug, name, category, description }))}

@@ -95,7 +95,12 @@ export default function PrivacyPage() {
             to you. Those shops set their own cookies after you leave this site.
           </p>
           <p>
-            The free tools under /en/tools/ run in your browser. Text and numbers you type into them are not sent to our server. The AI tools (marked AI) send your prompt or text to the free Pollinations.ai API to create the answer; we do not store it, and their own privacy policy applies to that request. The live data tools (weather, air quality, currency, crypto, earthquakes and dictionary) fetch public data straight from Open-Meteo, ExchangeRate-API, CoinGecko, USGS and the Free Dictionary API. If you choose My location, your rough coordinates go only to the weather service, and your last place is saved on your own device.
+            The free tools under /en/tools/ run in your browser. Text and numbers you type into them are not sent to our server. The AI tools (marked AI) send your prompt or text to the free Pollinations.ai API to create the answer; we do not store it, and their own privacy policy applies to that request. Lookup and live data tools send only what the lookup needs (such as a city, a word, a VIN or a domain name) from your browser straight to a public data service, which also sees your IP address, as any website does. Each of those tools names its source. They are: Open-Meteo, ExchangeRate-API, Frankfurter, CoinGecko, Gold-API, USGS, NOAA, NHTSA, the World Bank, Wikipedia, Free Dictionary API, Datamuse, Crossref, Open Library, Open Food Facts, Nager.Date, AlAdhan, Zippopotam.us, Google Public DNS, RDAP domain registries, ipify, GeoJS, Have I Been Pwned, Radio Browser and the radio stations you play, TVmaze, Where the ISS at?, The Space Devs, Open Trivia DB, icanhazdadjoke and YouTube thumbnails. The password leak checker sends only the first five characters of a hash, never your password.
+          </p>
+          <p>
+            If you choose My location, your rough coordinates go only to the service that needs them, such as the weather or prayer time service, and your last place is saved on your own device. Files you open in the image, audio and PDF tools stay on your device. Game scores, game settings and drafts such as a budget are also saved only in your browser.
+          </p>
+          <p>
             If you write to us through the contact form, we use your name and email only to reply.
           </p>
         </section>
