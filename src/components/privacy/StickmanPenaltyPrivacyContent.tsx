@@ -58,6 +58,7 @@ export const StickmanPenaltyPrivacyContent: React.FC<StickmanPenaltyPrivacyConte
           <li><strong>Your nickname</strong>, if you choose one. Your friends see it, and from version 18 of the Game all other players see it in the weekly tournament and its world ranking, after you agree on the join screen. Until then they see a generated name. Please do not use your real name.</li>
           <li><strong>Game data:</strong> points, goals, rank, your recorded kicks, character look, equipment and home pitch. Other players see this when they meet you.</li>
           <li><strong>Friend list, friend requests and blocked players.</strong></li>
+          <li><strong>When you are online</strong>, from version 19 of the Game, if you have a player ID: while the Game is open, your friends can see that you are online, and a friend you invite to a live duel receives the room code. Other players do not see this.</li>
           <li><strong>Your IP address</strong>, which every internet connection sends and which the service provider receives.</li>
         </ul>
         <p>In a live duel you can send your friend one of eight fixed stickers, and you can hide the stickers of the other player. There is no chat and no way to send free text, photos or voice to other players, apart from your nickname. You can report the name of another player in the tournament: this hides it on your phone and opens an email to us with the name and player ID. We review reports and can remove a name.</p>
