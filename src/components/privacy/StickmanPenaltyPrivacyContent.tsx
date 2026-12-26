@@ -36,7 +36,7 @@ export const StickmanPenaltyPrivacyContent: React.FC<StickmanPenaltyPrivacyConte
         </div>
         <h1 className="text-2xl sm:text-3xl font-extrabold font-display text-slate-900">Privacy Policy</h1>
         <p className="text-xs text-slate-500 mt-2">
-          Effective Date: December 25, 2026 • Application: {app.name} ({app.packageId})
+          Effective Date: December 26, 2026 • Application: {app.name} ({app.packageId})
         </p>
         <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-4">
           This policy explains what <strong>{app.name}</strong> (the &quot;Game&quot;) stores, what it sends, and how you can have it deleted. The Game is free to play, shows ads and offers optional purchases. You do not need to give your real name, email address or phone number to play.
@@ -55,12 +55,12 @@ export const StickmanPenaltyPrivacyContent: React.FC<StickmanPenaltyPrivacyConte
         </p>
         <ul className={list}>
           <li><strong>A random player ID.</strong> It is not linked to your Google account.</li>
-          <li><strong>Your nickname</strong>, if you choose one for friends. Please do not use your real name. In the weekly tournament other players see a generated name instead.</li>
+          <li><strong>Your nickname</strong>, if you choose one. Your friends see it, and from version 18 of the Game all other players see it in the weekly tournament and its world ranking, after you agree on the join screen. Until then they see a generated name. Please do not use your real name.</li>
           <li><strong>Game data:</strong> points, goals, rank, your recorded kicks, character look, equipment and home pitch. Other players see this when they meet you.</li>
           <li><strong>Friend list, friend requests and blocked players.</strong></li>
           <li><strong>Your IP address</strong>, which every internet connection sends and which the service provider receives.</li>
         </ul>
-        <p>In a live duel you can send your friend one of eight fixed stickers, and you can hide the stickers of the other player. There is no chat and no way to send free text, photos or voice to other players, apart from your nickname.</p>
+        <p>In a live duel you can send your friend one of eight fixed stickers, and you can hide the stickers of the other player. There is no chat and no way to send free text, photos or voice to other players, apart from your nickname. You can report the name of another player in the tournament: this hides it on your phone and opens an email to us with the name and player ID. We review reports and can remove a name.</p>
         <p>
           <strong>Google Play Games.</strong> If you have a Google Play Games profile, the Game signs you in with it when it starts. The Game then receives your Play Games name and player ID, sends your goals, saves and wins to the Google Play Games leaderboards, and keeps a copy of your progress as a saved game in your own Google account, so that you can continue on another phone. We do not receive your email address. Who can see your scores and activity is set in your Google Play Games settings, and you can delete the saved game and your Play Games data there as well.
         </p>
