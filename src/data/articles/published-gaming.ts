@@ -45307,5 +45307,235 @@ export const publishedGamingArticles: ArticleItem[] = [
     ],
     "coverImage": "/images/apps/milo-cat-adventure/screenshot-1.webp",
     "author": "D Lucky X Editorial"
+  },
+  {
+    "slug": "mengenal-istilah-audio-pitch-tempo-reverb-dan-echo-dijelaskan-dengan-sederhana",
+    "slugEn": "audio-terms-explained-simply-pitch-tempo-reverb-and-echo",
+    "targetAppSlug": "soundfx-studio",
+    "category": "lifestyle",
+    "affiliateCategory": "gaming",
+    "affiliateProductIds": [
+      "gaming-tws"
+    ],
+    "publishedDate": "2026-12-26T09:45:00+07:00",
+    "title": "Mengenal Istilah Audio: Pitch, Tempo, Reverb, dan Echo Dijelaskan dengan Sederhana",
+    "metaTitle": "Pitch, Tempo, Reverb, Echo: Istilah Audio Simpel",
+    "metaDescription": "Mau mulai mengedit suara tapi bingung dengan istilahnya? Pahami arti pitch, tempo, reverb, echo, gain, dan equalizer dengan bahasa sederhana, contoh penggunaannya, dan cara mencobanya langsung di HP.",
+    "keywords": [
+      "apa itu pitch",
+      "beda pitch dan tempo",
+      "apa itu reverb",
+      "beda reverb dan echo",
+      "istilah edit audio untuk pemula"
+    ],
+    "readTime": "10 menit baca",
+    "sections": [
+      {
+        "id": "pengantar",
+        "title": "Istilah yang sering membingungkan pemula",
+        "content": [
+          "Saat pertama kali membuka aplikasi pengolah suara, banyak orang langsung disambut tombol dan penggeser dengan nama seperti pitch, tempo, reverb, atau EQ. Tanpa memahami artinya, mengedit suara terasa seperti menebak-nebak.",
+          "Padahal konsep di balik istilah-istilah itu cukup sederhana dan bisa dijelaskan dengan contoh sehari-hari. Setelah memahaminya, Anda bisa mengubah suara dengan sengaja, bukan sekadar mencoba-coba sampai terdengar bagus."
+        ]
+      },
+      {
+        "id": "pitch",
+        "title": "Pitch: tinggi rendahnya suara",
+        "content": [
+          "Pitch adalah tinggi atau rendahnya nada suara. Suara anak kecil atau burung memiliki pitch tinggi, sedangkan suara pria dewasa atau gajah memiliki pitch rendah. Dalam musik, pitch berkaitan dengan nada seperti do, re, mi.",
+          "Saat menaikkan pitch rekaman suara, suara terdengar lebih tinggi seperti tokoh kartun yang kecil. Saat menurunkannya, suara terdengar lebih berat dan dalam, cocok untuk tokoh raksasa atau monster. Efek suara chipmunk yang populer pada dasarnya adalah pitch yang dinaikkan cukup tinggi."
+        ]
+      },
+      {
+        "id": "tempo",
+        "title": "Tempo: cepat lambatnya suara",
+        "content": [
+          "Tempo adalah kecepatan suara atau musik diputar. Menaikkan tempo membuat ucapan atau lagu terdengar lebih cepat, sedangkan menurunkannya membuat lebih lambat.",
+          "Dulu, saat kaset atau piringan hitam diputar lebih cepat, pitch dan tempo berubah bersamaan, sehingga suara menjadi cepat sekaligus tinggi. Teknologi modern memungkinkan keduanya diatur terpisah. Artinya, Anda bisa membuat suara lebih tinggi tanpa membuatnya lebih cepat, atau memperlambat ucapan tanpa membuatnya terdengar berat."
+        ],
+        "tipBox": {
+          "title": "Kenapa pengaturan terpisah penting",
+          "text": "Dengan pitch dan tempo terpisah, suara yang diubah tetap mudah dimengerti. Ini sangat berguna untuk dongeng, video edukasi, atau suara karakter.",
+          "type": "highlight"
+        }
+      },
+      {
+        "id": "reverb",
+        "title": "Reverb: kesan ruangan",
+        "content": [
+          "Reverb, kependekan dari reverberation, adalah pantulan suara yang sangat banyak dan rapat sehingga menyatu menjadi dengungan halus. Reverb memberi kesan di mana suara itu berada. Suara di kamar mandi atau aula besar terdengar \"bergaung\" karena reverb, sedangkan suara di kamar penuh kasur dan gorden terdengar kering karena sedikit pantulan.",
+          "Dalam pengeditan, reverb dipakai untuk memberi kesan ruangan tertentu, misalnya suara tokoh di dalam gua, katedral, atau stadion. Sedikit reverb juga bisa membuat suara nyanyian terdengar lebih lembut dan penuh."
+        ]
+      },
+      {
+        "id": "echo",
+        "title": "Echo: pantulan yang terdengar jelas",
+        "content": [
+          "Echo atau gema adalah pantulan suara yang terdengar terpisah dan jelas, seperti saat Anda berteriak di lembah lalu mendengar suara Anda kembali beberapa saat kemudian. Berbeda dengan reverb yang menyatu, echo terdengar sebagai pengulangan yang bisa dihitung.",
+          "Echo sering dipakai untuk efek dramatis, misalnya pada pengumuman ala penyiar, pembuka video, atau suara yang seolah datang dari tempat yang sangat jauh."
+        ]
+      },
+      {
+        "id": "lain",
+        "title": "Istilah lain yang sering ditemui",
+        "content": [
+          "Selain empat istilah utama di atas, ada beberapa istilah lain yang berguna diketahui:"
+        ],
+        "bulletPoints": [
+          "Gain atau volume: seberapa keras suara. Menaikkan gain terlalu tinggi bisa membuat suara pecah.",
+          "Clipping: suara pecah atau kasar karena terlalu keras melebihi batas.",
+          "Equalizer atau EQ: mengatur keseimbangan suara rendah (bass), tengah, dan tinggi (treble).",
+          "Noise: suara latar yang tidak diinginkan, seperti dengung kipas atau desis.",
+          "Fade in dan fade out: suara yang perlahan muncul atau perlahan menghilang.",
+          "Sample rate: seberapa rinci suara direkam, biasanya ditulis dalam kHz."
+        ],
+        "tipBox": {
+          "title": "Hindari clipping saat merekam",
+          "text": "Suara yang sudah pecah saat direkam sulit diperbaiki. Lebih baik merekam sedikit lebih pelan, lalu naikkan volumenya saat mengedit.",
+          "type": "warning"
+        }
+      },
+      {
+        "id": "coba",
+        "title": "Mencoba langsung dengan SoundFX Studio",
+        "content": [
+          "Cara terbaik memahami istilah-istilah ini adalah mendengarnya langsung. Dengan **SoundFX Studio**, rekam satu kalimat pendek, lalu coba ubah satu pengaturan pada satu waktu. Naikkan pitch dan dengarkan perbedaannya, lalu kembalikan dan ubah tempo. Setelah itu, coba tambahkan reverb dan echo untuk mendengar bedanya.",
+          "Mode manual di aplikasi ini menyediakan pengaturan pitch dan tempo yang terpisah, sehingga Anda bisa langsung merasakan perbedaan keduanya. Tersedia juga lebih dari 100 efek suara siap pakai yang bisa dipelajari satu per satu. Semua pemrosesan berjalan di HP tanpa koneksi internet. Dengarkan dengan earphone agar perbedaan halus, terutama pada reverb, lebih mudah terdengar."
+        ]
+      },
+      {
+        "id": "latihan",
+        "title": "Latihan sederhana untuk melatih telinga",
+        "content": [
+          "Rekam kalimat yang sama, lalu buat lima versi: pitch tinggi, pitch rendah, tempo cepat, dengan reverb, dan dengan echo. Dengarkan kelimanya berurutan dan tebak efek apa yang dipakai tanpa melihat. Latihan sederhana ini membantu telinga Anda mengenali setiap efek, sehingga saat mengedit proyek sungguhan, Anda tahu persis pengaturan apa yang perlu diubah."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Apa beda pitch dan tempo?",
+        "a": "Pitch adalah tinggi rendahnya nada, sedangkan tempo adalah cepat lambatnya suara diputar. Aplikasi modern bisa mengatur keduanya secara terpisah."
+      },
+      {
+        "q": "Apa beda reverb dan echo?",
+        "a": "Reverb adalah pantulan rapat yang menyatu dan memberi kesan ruangan, sedangkan echo adalah pantulan yang terdengar jelas sebagai pengulangan."
+      },
+      {
+        "q": "Kenapa suara rekaman saya pecah?",
+        "a": "Kemungkinan terjadi clipping karena suara terlalu keras saat direkam. Rekam lebih pelan atau jauhkan sedikit HP dari mulut."
+      },
+      {
+        "q": "Apakah perlu earphone untuk mengedit suara?",
+        "a": "Sangat disarankan agar detail seperti reverb, desis, atau noise lebih mudah terdengar."
+      }
+    ],
+    "titleEn": "Audio Terms Explained Simply: Pitch, Tempo, Reverb, and Echo",
+    "metaTitleEn": "Pitch, Tempo, Reverb, Echo Explained Simply",
+    "metaDescriptionEn": "Want to start editing sound but confused by the jargon? Understand pitch, tempo, reverb, echo, gain, and EQ in plain language, with examples and ways to try them on your phone.",
+    "keywordsEn": [
+      "what is pitch",
+      "pitch vs tempo",
+      "what is reverb",
+      "reverb vs echo",
+      "audio editing terms for beginners"
+    ],
+    "readTimeEn": "8 min read",
+    "englishSummary": "Explains pitch, tempo (and why separate control matters), reverb, echo, and related terms like gain, clipping, EQ, noise, and fades, then suggests hands-on experiments in SoundFX Studio and an ear-training exercise.",
+    "sectionsEn": [
+      {
+        "id": "intro",
+        "title": "Confusing beginner terms",
+        "content": [
+          "The concepts behind audio jargon are simple, and understanding them lets you edit on purpose."
+        ]
+      },
+      {
+        "id": "pitch",
+        "title": "Pitch: high or low",
+        "content": [
+          "Raising pitch makes cartoon-like voices; lowering it creates giants. The chipmunk effect is raised pitch."
+        ]
+      },
+      {
+        "id": "tempo",
+        "title": "Tempo: fast or slow",
+        "content": [
+          "Old tapes changed pitch and tempo together; modern tools separate them so you can raise pitch without speeding up."
+        ],
+        "tipBox": {
+          "title": "Why separate controls matter",
+          "text": "Changed voices stay intelligible for stories and characters.",
+          "type": "highlight"
+        }
+      },
+      {
+        "id": "reverb",
+        "title": "Reverb: the sense of a room",
+        "content": [
+          "Dense reflections that blend into a soft wash, used to place a voice in a cave, cathedral, or stadium."
+        ]
+      },
+      {
+        "id": "echo",
+        "title": "Echo: distinct reflections",
+        "content": [
+          "Separate, countable repeats, used for dramatic announcements or distant voices."
+        ]
+      },
+      {
+        "id": "more",
+        "title": "Other common terms",
+        "content": [
+          "Also useful:"
+        ],
+        "bulletPoints": [
+          "Gain or volume.",
+          "Clipping: distortion from excess level.",
+          "EQ: bass, mids, treble balance.",
+          "Noise: unwanted background sound.",
+          "Fade in and out.",
+          "Sample rate in kHz."
+        ],
+        "tipBox": {
+          "title": "Avoid clipping when recording",
+          "text": "Record slightly quieter and raise volume later.",
+          "type": "warning"
+        }
+      },
+      {
+        "id": "try",
+        "title": "Try it in SoundFX Studio",
+        "content": [
+          "Record one line in **SoundFX Studio** and change one setting at a time: pitch, tempo, reverb, echo. Separate pitch and tempo controls and 100+ effects make comparisons easy offline; use earphones."
+        ]
+      },
+      {
+        "id": "practice",
+        "title": "Ear-training exercise",
+        "content": [
+          "Make five versions of the same line and guess each effect blind."
+        ]
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "Pitch versus tempo?",
+        "a": "Pitch is how high or low; tempo is how fast. Modern apps control them separately."
+      },
+      {
+        "q": "Reverb versus echo?",
+        "a": "Reverb blends into room ambience; echo repeats distinctly."
+      },
+      {
+        "q": "Why does my recording distort?",
+        "a": "Likely clipping; record quieter or farther away."
+      },
+      {
+        "q": "Do I need earphones to edit?",
+        "a": "Strongly recommended."
+      }
+    ],
+    "coverImage": "/images/apps/soundfx-studio/screenshot-1.webp",
+    "author": "D Lucky X Editorial"
   }
 ];
