@@ -103,7 +103,7 @@ export const apps: AppItem[] = [
       "/images/apps/stickman-penalty-rush/screenshot-5.webp"
     ],
     "reviewsCount": null,
-    "downloads": "50+",
+    "downloads": "100+",
     "contentRating": "Everyone",
     "hasAds": true,
     "playUrl": "https://play.google.com/store/apps/details?id=com.stickmanpenaltyrush.game",
