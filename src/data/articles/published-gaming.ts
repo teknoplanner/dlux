@@ -45537,5 +45537,252 @@ export const publishedGamingArticles: ArticleItem[] = [
     ],
     "coverImage": "/images/apps/soundfx-studio/screenshot-1.webp",
     "author": "D Lucky X Editorial"
+  },
+  {
+    "slug": "cara-berhenti-doomscrolling-ganti-dengan-kebiasaan-ringan-yang-lebih-menyegarkan",
+    "slugEn": "how-to-stop-doomscrolling-and-replace-it-with-lighter-habits",
+    "targetAppSlug": "fruity-merge-3d-match-puzzle",
+    "category": "lifestyle",
+    "publishedDate": "2026-12-27T09:45:00+07:00",
+    "title": "Cara Berhenti Doomscrolling: Ganti dengan Kebiasaan Ringan yang Lebih Menyegarkan",
+    "metaTitle": "Cara Berhenti Doomscrolling di HP",
+    "metaDescription": "Niat membuka HP sebentar, tahu-tahu satu jam habis untuk menggulir berita dan media sosial? Pahami kenapa doomscrolling sulit dihentikan, kenali pemicunya, dan ganti dengan kebiasaan ringan yang lebih menyegarkan.",
+    "keywords": [
+      "cara berhenti doomscrolling",
+      "kecanduan scroll media sosial",
+      "mengurangi main hp",
+      "digital detox",
+      "kebiasaan sehat memakai hp"
+    ],
+    "readTime": "10 menit baca",
+    "sections": [
+      {
+        "id": "apa",
+        "title": "Apa itu doomscrolling",
+        "content": [
+          "Doomscrolling adalah kebiasaan terus menggulir layar, terutama berita buruk atau konten media sosial, meskipun hal itu membuat kita merasa cemas, lelah, atau tidak nyaman. Banyak orang mengalaminya di malam hari sebelum tidur: niatnya mengecek HP sebentar, tapi tiba-tiba sudah lewat tengah malam.",
+          "Kebiasaan ini bukan semata soal kurang disiplin. Aplikasi media sosial dirancang dengan umpan yang tidak pernah habis dan konten yang terus berganti, sehingga otak selalu penasaran dengan apa yang muncul berikutnya. Memahami mekanisme ini adalah langkah pertama untuk keluar dari lingkarannya."
+        ]
+      },
+      {
+        "id": "dampak",
+        "title": "Dampak yang sering tidak disadari",
+        "content": [
+          "Menggulir tanpa henti memengaruhi lebih dari sekadar waktu yang hilang:"
+        ],
+        "bulletPoints": [
+          "Tidur menjadi lebih larut dan kualitasnya menurun.",
+          "Perasaan cemas atau sedih meningkat setelah terpapar banyak berita buruk.",
+          "Konsentrasi menurun karena otak terbiasa dengan rangsangan cepat.",
+          "Waktu untuk keluarga, hobi, dan istirahat berkurang.",
+          "Muncul perasaan membandingkan diri dengan kehidupan orang lain di media sosial."
+        ]
+      },
+      {
+        "id": "pemicu",
+        "title": "Langkah 1: Kenali pemicunya",
+        "content": [
+          "Doomscrolling biasanya dipicu oleh situasi tertentu. Perhatikan kapan Anda paling sering terjebak: saat bosan menunggu, setelah bangun tidur, saat menunda pekerjaan, atau sebelum tidur. Mengetahui pemicu membantu Anda menyiapkan kebiasaan pengganti tepat di momen itu.",
+          "Fitur pemantau waktu layar di pengaturan HP bisa menunjukkan aplikasi mana yang paling banyak memakan waktu dan di jam berapa. Data ini sering mengejutkan, tapi sangat membantu."
+        ],
+        "tipBox": {
+          "title": "Tanyakan pada diri sendiri",
+          "text": "Sebelum membuka aplikasi media sosial, tanyakan: \"Apa yang sedang saya cari?\" Jika tidak ada jawaban yang jelas, kemungkinan itu dorongan kebiasaan, bukan kebutuhan.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "hambatan",
+        "title": "Langkah 2: Tambahkan sedikit hambatan",
+        "content": [
+          "Semakin mudah sebuah kebiasaan dilakukan, semakin sering kita melakukannya. Tambahkan sedikit hambatan pada aplikasi yang paling sering membuat Anda terjebak:"
+        ],
+        "bulletPoints": [
+          "Pindahkan aplikasi media sosial dari layar utama ke dalam folder.",
+          "Keluar dari akun setelah selesai, sehingga harus masuk lagi setiap kali membuka.",
+          "Matikan notifikasi yang tidak penting.",
+          "Atur batas waktu harian untuk aplikasi tertentu di pengaturan kesejahteraan digital.",
+          "Letakkan HP di luar kamar tidur saat malam, dan gunakan jam alarm biasa."
+        ]
+      },
+      {
+        "id": "ganti",
+        "title": "Langkah 3: Siapkan kebiasaan pengganti",
+        "content": [
+          "Menghentikan kebiasaan lama tanpa pengganti biasanya gagal, karena kebutuhan di baliknya, seperti mengisi waktu atau mencari hiburan, tetap ada. Siapkan kegiatan ringan yang bisa dilakukan di momen pemicu:"
+        ],
+        "bulletPoints": [
+          "Saat menunggu: membaca beberapa halaman buku digital atau memainkan satu ronde game puzzle singkat.",
+          "Setelah bangun tidur: minum air, membuka jendela, dan meregangkan badan sebelum menyentuh HP.",
+          "Saat menunda pekerjaan: berjalan sebentar atau merapikan meja selama lima menit.",
+          "Sebelum tidur: membaca buku fisik, menulis jurnal singkat, atau mendengarkan musik yang menenangkan."
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Game singkat sebagai pengganti yang lebih ringan",
+        "content": [
+          "Tidak semua waktu di HP sama dampaknya. Satu ronde game puzzle dengan awal dan akhir yang jelas berbeda dengan umpan media sosial yang tidak pernah berakhir. **Fruit Match: Memory Puzzle** adalah game mencocokkan kartu buah di mana Anda harus mengingat posisi gambar untuk menemukan pasangannya.",
+          "Setiap ronde selesai dalam waktu singkat, sehingga ada titik berhenti yang alami. Game ini juga melatih daya ingat dan fokus, bukan sekadar menyerap konten secara pasif, dan bisa dimainkan offline tanpa notifikasi yang menarik Anda kembali ke media sosial. Tetapkan batas, misalnya dua ronde, lalu letakkan HP."
+        ],
+        "tipBox": {
+          "title": "Tetap tetapkan batas",
+          "text": "Game pun bisa menjadi kebiasaan yang berlebihan. Gunakan sebagai pengganti singkat, bukan pelarian baru.",
+          "type": "warning"
+        }
+      },
+      {
+        "id": "berita",
+        "title": "Mengonsumsi berita dengan lebih sehat",
+        "content": [
+          "Tetap mengikuti berita itu penting, tapi tidak perlu setiap jam. Tentukan satu atau dua waktu dalam sehari untuk membaca berita dari sumber yang tepercaya, misalnya pagi dan sore. Pilih membaca ringkasan berita daripada menggulir komentar yang sering memancing emosi."
+        ]
+      },
+      {
+        "id": "pelan",
+        "title": "Berubah secara bertahap",
+        "content": [
+          "Tidak perlu langsung menghapus semua media sosial. Mulailah dari satu perubahan kecil, misalnya tidak membuka HP di 30 menit pertama setelah bangun tidur. Setelah terbiasa, tambahkan perubahan berikutnya. Perhatikan bagaimana perasaan dan kualitas tidur Anda membaik seiring waktu, dan jadikan itu motivasi untuk terus melanjutkan."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Apa itu doomscrolling?",
+        "a": "Kebiasaan terus menggulir layar, terutama berita buruk atau media sosial, meskipun membuat cemas atau lelah."
+      },
+      {
+        "q": "Bagaimana cara cepat mengurangi waktu media sosial?",
+        "a": "Matikan notifikasi, pindahkan aplikasi dari layar utama, dan atur batas waktu harian di pengaturan HP."
+      },
+      {
+        "q": "Apakah main game lebih baik daripada scroll media sosial?",
+        "a": "Game singkat dengan titik berhenti yang jelas bisa menjadi pengganti yang lebih ringan, asalkan tetap dibatasi."
+      },
+      {
+        "q": "Perlukah menghapus akun media sosial?",
+        "a": "Tidak harus. Banyak orang berhasil mengurangi waktu layar dengan perubahan kecil yang bertahap."
+      }
+    ],
+    "titleEn": "How to Stop Doomscrolling: Replace It with Lighter, More Refreshing Habits",
+    "metaTitleEn": "How to Stop Doomscrolling",
+    "metaDescriptionEn": "Meant to check your phone for a minute and lost an hour scrolling? Learn why doomscrolling is hard to stop, identify your triggers, and replace it with lighter habits.",
+    "keywordsEn": [
+      "how to stop doomscrolling",
+      "social media scrolling addiction",
+      "reduce phone use",
+      "digital detox",
+      "healthy phone habits"
+    ],
+    "readTimeEn": "8 min read",
+    "englishSummary": "Defines doomscrolling and why infinite feeds hook us, lists hidden effects, and gives steps: identify triggers, add friction, prepare replacement habits, use short games with natural stopping points, consume news deliberately, and change gradually.",
+    "sectionsEn": [
+      {
+        "id": "what",
+        "title": "What doomscrolling is",
+        "content": [
+          "Endless scrolling through bad news or social feeds despite feeling anxious, driven by feeds designed never to end."
+        ]
+      },
+      {
+        "id": "effects",
+        "title": "Hidden effects",
+        "content": [
+          "It affects:"
+        ],
+        "bulletPoints": [
+          "Sleep timing and quality.",
+          "Anxiety and low mood.",
+          "Concentration.",
+          "Time for family and hobbies.",
+          "Social comparison."
+        ]
+      },
+      {
+        "id": "triggers",
+        "title": "Step 1: Identify triggers",
+        "content": [
+          "Notice when it happens and check screen-time stats."
+        ],
+        "tipBox": {
+          "title": "Ask yourself",
+          "text": "\"What am I looking for?\" No answer usually means habit.",
+          "type": "tip"
+        }
+      },
+      {
+        "id": "friction",
+        "title": "Step 2: Add friction",
+        "content": [
+          "Make scrolling harder:"
+        ],
+        "bulletPoints": [
+          "Move apps into folders.",
+          "Log out after use.",
+          "Disable non-essential notifications.",
+          "Set daily app limits.",
+          "Keep the phone out of the bedroom."
+        ]
+      },
+      {
+        "id": "replace",
+        "title": "Step 3: Prepare replacements",
+        "content": [
+          "Match a light activity to each trigger:"
+        ],
+        "bulletPoints": [
+          "Waiting: a few pages or one short puzzle round.",
+          "Waking: water, light, and a stretch first.",
+          "Procrastinating: a short walk or tidy-up.",
+          "Bedtime: a paper book, journal, or calm music."
+        ]
+      },
+      {
+        "id": "game",
+        "title": "Short games as a lighter substitute",
+        "content": [
+          "**Fruit Match: Memory Puzzle** rounds end quickly, exercise memory, and work offline without social notifications. Set a limit like two rounds."
+        ],
+        "tipBox": {
+          "title": "Still set limits",
+          "text": "Do not trade one habit for another.",
+          "type": "warning"
+        }
+      },
+      {
+        "id": "news",
+        "title": "Healthier news habits",
+        "content": [
+          "Read trusted summaries at set times instead of hourly comment-scrolling."
+        ]
+      },
+      {
+        "id": "gradual",
+        "title": "Change gradually",
+        "content": [
+          "Start with one change, like no phone for 30 minutes after waking, then build."
+        ]
+      }
+    ],
+    "faqEn": [
+      {
+        "q": "What is doomscrolling?",
+        "a": "Compulsive scrolling through negative or social content despite feeling worse."
+      },
+      {
+        "q": "Quickest way to cut social media time?",
+        "a": "Disable notifications, hide apps, and set daily limits."
+      },
+      {
+        "q": "Are games better than scrolling?",
+        "a": "Short games with clear endpoints can be a lighter substitute if limited."
+      },
+      {
+        "q": "Must I delete my accounts?",
+        "a": "No; gradual changes work for many people."
+      }
+    ],
+    "coverImage": "/images/apps/fruity-merge-3d-match-puzzle/screenshot-1.webp",
+    "author": "D Lucky X Editorial"
   }
 ];
