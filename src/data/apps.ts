@@ -417,7 +417,7 @@ export const apps: AppItem[] = [
     ],
     "rating": null,
     "reviewsCount": null,
-    "downloads": "100+",
+    "downloads": "500+",
     "contentRating": "Everyone",
     "hasAds": false,
     "playUrl": "https://play.google.com/store/apps/details?id=com.koswarisan.simulator",
