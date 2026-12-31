@@ -23,10 +23,21 @@ export const youtubeChannel = {
 
 export const shorts: ShortVideo[] = [
   {
+    "id": "TVW4gez6vLY",
+    "title": "Dikhianati ketua guild, pedang karatku nyala! ⚡",
+    "views": "",
+    "thumbnail": "https://i.ytimg.com/vi/TVW4gez6vLY/hq2.jpg?sqp=-oaymwEdCMoBEOgCSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLCm_2XUmyaUlHfwd77A9OV9IzQRtQ",
+    "category": "trivia",
+    "tags": [
+      "Gaming"
+    ],
+    "youtubeUrl": "https://www.youtube.com/shorts/TVW4gez6vLY"
+  },
+  {
     "id": "w-7p237WSVE",
     "title": "Di server Roblox ini keranjang berat malah ngebut😱",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/w-7p237WSVE/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCgJ5jrzOmjHbERCJGAmDtOlEBq6g",
+    "thumbnail": "https://i.ytimg.com/vi/w-7p237WSVE/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB91OC3iRvo2eVaW2EbLmRosp_WCA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -37,7 +48,7 @@ export const shorts: ShortVideo[] = [
     "id": "LdEJnqoxBc0",
     "title": "Apa jadinya kalau tim Arka Adu Masak di Roblox?! 🍳",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/LdEJnqoxBc0/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAy4SwoOaWKr3hcbUJ2BUJi-iJcmw",
+    "thumbnail": "https://i.ytimg.com/vi/LdEJnqoxBc0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAuO4-SfNmMB8EeUQWAf1X7NA0ebw",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -48,7 +59,7 @@ export const shorts: ShortVideo[] = [
     "id": "mq4D-Z9CZPw",
     "title": "Apa jadinya kalau salah pilih pintu di Labirin Roblox?! 🚪",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/mq4D-Z9CZPw/hq720_1.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLBPoqqFkz0bMt2xo-xhwgQJ6-MbaQ",
+    "thumbnail": "https://i.ytimg.com/vi/mq4D-Z9CZPw/hq720_2.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLAu-_nNIYH-t3FZl9q2Pm3f-QeA_A",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -103,7 +114,7 @@ export const shorts: ShortVideo[] = [
     "id": "F3WzSMJQQCs",
     "title": "Pupuk Sultan Roblox kalah sama biji Arka?! 😳",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/F3WzSMJQQCs/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLA-aGGY02Yb2cc637jjqRNmwg1nqA",
+    "thumbnail": "https://i.ytimg.com/vi/F3WzSMJQQCs/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAeSN6bucn3WsajFual6nEVAn957w",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -125,7 +136,7 @@ export const shorts: ShortVideo[] = [
     "id": "MRAJKK9_9Gw",
     "title": "Cuma bawa telur batu, kok menang di lomba salju?! 😳",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/MRAJKK9_9Gw/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB81NIxZgbLBIJQu8UM12DRn7BMzg",
+    "thumbnail": "https://i.ytimg.com/vi/MRAJKK9_9Gw/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBrFyLlyLSQuRyOUu1Ca2DEw1Gqjg",
     "category": "trivia",
     "tags": [
       "Gaming"
@@ -180,7 +191,7 @@ export const shorts: ShortVideo[] = [
     "id": "0EDhKxJRbXA",
     "title": "Pemain Roblox ini cuma bawa joran kayu ke spot Mythic😏",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/0EDhKxJRbXA/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAvttcGuLyGKHh0_54fW6TB8OCw6g",
+    "thumbnail": "https://i.ytimg.com/vi/0EDhKxJRbXA/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBXtDyuDfuhENvvsor_gnuv4FlnfQ",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -213,7 +224,7 @@ export const shorts: ShortVideo[] = [
     "id": "FUWn0o0qfek",
     "title": "Jebakan Lantai Cermin Roblox Ini Bikin Squad Panik!",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/FUWn0o0qfek/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCNEF2J8tqZ6m4gMAkdvfpkf31PfQ",
+    "thumbnail": "https://i.ytimg.com/vi/FUWn0o0qfek/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAKZx52woSGvUlaZ9CBgJa1ujrVxg",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -279,7 +290,7 @@ export const shorts: ShortVideo[] = [
     "id": "xUws3Eywpfg",
     "title": "Jam Pasirku di Roblox Membeku… Sampai Jembatan Runtuh! ⏳",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/xUws3Eywpfg/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCo7rvk1gvMlnzd5OY2FSndIFNvsQ",
+    "thumbnail": "https://i.ytimg.com/vi/xUws3Eywpfg/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDMeFJvg4-U4gvnmmQeXkKmYCl0Ng",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -301,7 +312,7 @@ export const shorts: ShortVideo[] = [
     "id": "CtY-GfWko2s",
     "title": "Lenteraku Mati Total di Kota Gelap Roblox! 🏮",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/CtY-GfWko2s/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAddR2-MKWV-xrwmP2xRx3ilC3l_A",
+    "thumbnail": "https://i.ytimg.com/vi/CtY-GfWko2s/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAdFH6oFcMHChW4syeq1CsjodxySA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -334,7 +345,7 @@ export const shorts: ShortVideo[] = [
     "id": "WoJvKzuW6q8",
     "title": "Apa jadinya kalau semut kayak Ant Evolution Roblox? 🐜",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/WoJvKzuW6q8/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCRBRbKoTe7npbfY5RhgGu-sPYKRA",
+    "thumbnail": "https://i.ytimg.com/vi/WoJvKzuW6q8/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCBU92JnFcl651UjnOm2TmaxBSTcA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -345,7 +356,7 @@ export const shorts: ShortVideo[] = [
     "id": "qnCpuXRLvKY",
     "title": "Apa jadinya kalau kentutmu kayak Fart Obby Roblox? 💨",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/qnCpuXRLvKY/hq720_1.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLCxVcw54y_ByDQ_9NCSInn5tMSZfA",
+    "thumbnail": "https://i.ytimg.com/vi/qnCpuXRLvKY/hq720_3.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLBFo-XK6o0tYsD6bOI2Gz1_QLg_uA",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -356,7 +367,7 @@ export const shorts: ShortVideo[] = [
     "id": "VZ1c3PqTMSA",
     "title": "Apa jadinya kalau Name Tag Minecraft nempel di kamu? 🏷️",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/VZ1c3PqTMSA/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAf2QHFBjUekQ_KuoVpKyVAgvjXmg",
+    "thumbnail": "https://i.ytimg.com/vi/VZ1c3PqTMSA/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDaxi3wU59Q3mMV3nynKZ-oJhttcQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -389,7 +400,7 @@ export const shorts: ShortVideo[] = [
     "id": "btFGdoam_OI",
     "title": "Apa jadinya Spider Arm Roblox Beneran Ada",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/btFGdoam_OI/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAkXeSQRmrKaGp0kt04oAY0DJh6_Q",
+    "thumbnail": "https://i.ytimg.com/vi/btFGdoam_OI/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAPUFbBXLdcWh90TLMoojRfnUG_0g",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -400,7 +411,7 @@ export const shorts: ShortVideo[] = [
     "id": "DH2ldCLBzcs",
     "title": "Apa jadinya kalau kamu muncak di gunung Roblox ?",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/DH2ldCLBzcs/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBNC29IjrGlAaYTTEGfk6yQ101WRg",
+    "thumbnail": "https://i.ytimg.com/vi/DH2ldCLBzcs/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBiHK_ylEYHiAItTULrKpWgBmNPxg",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -411,7 +422,7 @@ export const shorts: ShortVideo[] = [
     "id": "Sum_hxLZfq0",
     "title": "Apa jadinya kalau ada steal an egg Roblox di dapurmu ?",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/Sum_hxLZfq0/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDUwNo7dZjHknQnYEXOHAEzRHmYXg",
+    "thumbnail": "https://i.ytimg.com/vi/Sum_hxLZfq0/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCVRjYS8gcNPqItNEYrYi8gSNffHQ",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -444,7 +455,7 @@ export const shorts: ShortVideo[] = [
     "id": "H6u8D16quac",
     "title": "Apa jadinya kalau napasmu kayak di Minecraft? 🫧",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/H6u8D16quac/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBkz_AUjzm1L1XD2yG1nE75x3JnJg",
+    "thumbnail": "https://i.ytimg.com/vi/H6u8D16quac/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAPRBzQmPPJPm6jaRBBZ60mz8jp7Q",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -466,7 +477,7 @@ export const shorts: ShortVideo[] = [
     "id": "yznxAreIUQA",
     "title": "Apa jadinya kalau kamu gerak kayak avatar Roblox? 🏃",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/yznxAreIUQA/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDV4XPhqT61RJNbPWbFiPCL5tFdLw",
+    "thumbnail": "https://i.ytimg.com/vi/yznxAreIUQA/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCbBJju6sXGxX-vFaWAUvncsI772g",
     "category": "trivia",
     "tags": [
       "Roblox"
@@ -477,7 +488,7 @@ export const shorts: ShortVideo[] = [
     "id": "QHBG59Et5EE",
     "title": "Apa jadinya kalau kucingmu kayak kucing Minecraft? 🐱",
     "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/QHBG59Et5EE/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAGXv8hRR2z7n3aTLywOOAbg96iaw",
+    "thumbnail": "https://i.ytimg.com/vi/QHBG59Et5EE/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCKbA0sfiuqc4miDg5FGYAOIKBZiQ",
     "category": "trivia",
     "tags": [
       "Minecraft"
@@ -538,16 +549,5 @@ export const shorts: ShortVideo[] = [
       "Minecraft"
     ],
     "youtubeUrl": "https://www.youtube.com/shorts/X8vYMC-bQlc"
-  },
-  {
-    "id": "a4RXz1ddAac",
-    "title": "Apa jadinya kalau hujan kayak di Minecraft? ⚡",
-    "views": "",
-    "thumbnail": "https://i.ytimg.com/vi/a4RXz1ddAac/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDmB03dnUQ7tGYZhVK9NRDuAPVVOw",
-    "category": "trivia",
-    "tags": [
-      "Minecraft"
-    ],
-    "youtubeUrl": "https://www.youtube.com/shorts/a4RXz1ddAac"
   }
 ];
